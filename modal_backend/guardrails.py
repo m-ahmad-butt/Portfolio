@@ -12,6 +12,7 @@ INJECTION_PATTERNS = [
 SECRET_OUTPUT_PATTERNS = [
     r"ghp_[A-Za-z0-9]{20,}",
     r"github_pat_[A-Za-z0-9_]{20,}",
+    r"gsk_[A-Za-z0-9_-]{20,}",
     r"sk-[A-Za-z0-9_-]{20,}",
     r"AKIA[0-9A-Z]{16}",
     r"(?i)(api_key|secret|token|password)\s*[:=]\s*['\"]?[A-Za-z0-9_\-./]{12,}['\"]?",

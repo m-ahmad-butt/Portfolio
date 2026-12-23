@@ -39,6 +39,12 @@ MODEL_API_MAP = {
     "deepseek-v4.1-flash": "deepseek-ai/DeepSeek-V4.1-Flash",
 }
 
+GROQ_MODEL_MAP = {
+    "gpt-oss-120b": "openai/gpt-oss-120b",
+    "gpt-oss-20b": "openai/gpt-oss-20b",
+    "qwen3.8-27b": "qwen/qwen3.8-27b",
+}
+
 
 class ChatRequest(BaseModel):
     message: str
@@ -119,6 +125,23 @@ def chat(req: ChatRequest, x_worker_secret: str | None = Header(default=None)):
         if item.get("role") in ("user", "assistant") and item.get("content"):
             messages.append({"role": item["role"], "content": item["content"][:800]})
     messages.append({"role": "user", "content": cleaned_or_err})
+
+    groq_api_key = os.environ.get("GROQ_API_KEY")
+    if req.model in GROQ_MODEL_MAP and groq_api_key:
+        from openai import OpenAI
+
+        client = OpenAI(
+            api_key=groq_api_key,
+            base_url="https://api.groq.com/openai/v1",
+        )
+        resp = client.chat.completions.create(
+            model=GROQ_MODEL_MAP[req.model],
+            messages=messages,
+            temperature=0.3,
+            max_tokens=700,
+        )
+        raw_reply = resp.choices[0].message.content or ""
+        return {"reply": redact_secrets(raw_reply), "model": req.model}
 
     modal_api_key = os.environ.get("MODAL_API_KEY")
     if req.model == "ahmad-3b-qlora" or not modal_api_key:
