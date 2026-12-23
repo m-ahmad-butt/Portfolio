@@ -99,6 +99,7 @@ export const PROJECTS = [
     githubUrl: 'https://github.com/m-ahmad-butt/JudgeX',
     liveUrl: null,
     demoImage: '/demos/JUDGEX-1.png',
+    demoImages: ['/demos/JUDGEX-1.png', '/demos/JUDGEX-2.png', '/demos/JUDEGX-3.png'],
   },
   {
     id: 'no-cap',
@@ -120,6 +121,7 @@ export const PROJECTS = [
     githubUrl: 'https://github.com/m-ahmad-butt/no-cap',
     liveUrl: 'https://no-cap.duckdns.org',
     demoImage: '/demos/nocap-v2.jpeg',
+    demoImages: ['/demos/nocap-v2.jpeg', '/demos/nocap.jpeg'],
   },
   {
     id: 'flops-vs-fps',
@@ -161,6 +163,7 @@ export const PROJECTS = [
     githubUrl: 'https://github.com/m-ahmad-butt/SWE-Agents',
     liveUrl: null,
     demoImage: '/demos/potfolio-01.png',
+    demoImages: ['/demos/potfolio-01.png', '/demos/portfolio-2.png'],
   },
   {
     id: 'municipal-lien',
@@ -223,6 +226,7 @@ export const PROJECTS = [
     githubUrl: null,
     liveUrl: 'https://vytal-peptides.com',
     demoImage: '/demos/vytal-2.png',
+    demoImages: ['/demos/vytal-2.png', '/demos/vytal-3.png', '/demos/toppeak.png'],
   },
   {
     id: 'ai-wrapped',

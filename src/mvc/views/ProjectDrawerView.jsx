@@ -45,13 +45,17 @@ export function ProjectDrawerView({ project, onClose, onAskAboutProject }) {
         </div>
 
         <div className="mt-5 space-y-6">
-          {project.demoImage && (
-            <div className="overflow-hidden rounded-xl border border-zinc-200 bg-zinc-50">
-              <img
-                src={project.demoImage}
-                alt={`${project.title} demo preview`}
-                className="max-h-64 w-full object-cover object-top"
-              />
+          {(project.demoImages?.length ? project.demoImages : project.demoImage ? [project.demoImage] : []).length > 0 && (
+            <div className="space-y-2.5">
+              {(project.demoImages?.length ? project.demoImages : [project.demoImage]).map((src, idx) => (
+                <div key={src} className="overflow-hidden rounded-xl border border-zinc-200 bg-zinc-50">
+                  <img
+                    src={src}
+                    alt={`${project.title} demo preview ${idx + 1}`}
+                    className="max-h-64 w-full object-cover object-top"
+                  />
+                </div>
+              ))}
             </div>
           )}
 
