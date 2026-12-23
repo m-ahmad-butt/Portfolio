@@ -49,9 +49,11 @@ class ChatRequest(BaseModel):
     image=vllm_image,
     gpu="T4",
     volumes={"/vol": volume},
-    scaledown_window=60,
+    max_containers=1,
+    scaledown_window=300,
     timeout=300,
 )
+@modal.concurrent(max_inputs=8)
 class StudentVLLM:
     @modal.enter()
     def load(self):
@@ -141,8 +143,10 @@ def chat(req: ChatRequest, x_worker_secret: str | None = Header(default=None)):
 @app.function(
     image=api_image,
     secrets=[modal.Secret.from_name("portfolio-secrets")],
-    scaledown_window=120,
+    max_containers=1,
+    scaledown_window=300,
 )
+@modal.concurrent(max_inputs=20)
 @modal.asgi_app()
 def fastapi_app():
     return web_app

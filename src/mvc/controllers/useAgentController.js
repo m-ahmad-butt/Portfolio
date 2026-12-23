@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { AGENT_MODELS } from '../models/agentModel';
 import { PROJECTS } from '../models/projectsModel';
 import { PROFILE, EXPERIENCE, RESEARCH, SKILLS, CLIENT_REVENUE_BREAKDOWN } from '../models/portfolioModel';
@@ -41,6 +41,7 @@ export function useAgentController() {
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [rateLimitRemaining, setRateLimitRemaining] = useState(null);
+  const inFlightRef = useRef(false);
   const [messages, setMessages] = useState([
     {
       id: 'welcome',
@@ -53,8 +54,9 @@ export function useAgentController() {
 
   const sendMessage = async (customText) => {
     const text = (customText ?? input).trim();
-    if (!text || isLoading) return;
+    if (!text || isLoading || inFlightRef.current) return;
 
+    inFlightRef.current = true;
     const userMsg = {
       id: `u-${Date.now()}`,
       role: 'user',
@@ -64,6 +66,9 @@ export function useAgentController() {
     setMessages((prev) => [...prev, userMsg]);
     if (!customText) setInput('');
     setIsLoading(true);
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 90000);
 
     try {
       if (!API_URL) {
@@ -78,6 +83,7 @@ export function useAgentController() {
       const response = await fetch(`${API_URL.replace(/\/$/, '')}/chat`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
+        signal: controller.signal,
         body: JSON.stringify({
           message: text,
           model: selectedModel,
@@ -115,6 +121,8 @@ export function useAgentController() {
         },
       ]);
     } finally {
+      clearTimeout(timer);
+      inFlightRef.current = false;
       setIsLoading(false);
     }
   };
