@@ -116,13 +116,20 @@ export function HomePageView({ onNavigate }) {
             </span>
           ))}
           <a
-            href={PROFILE.resumes[0].url}
+            href="/resume.pdf"
             target="_blank"
             rel="noreferrer"
-            className="rounded-full bg-zinc-950 px-3 py-1 text-[10px] text-white hover:bg-zinc-800"
+            className="rounded-full bg-zinc-950 px-3.5 py-1 text-[10px] text-white transition-colors hover:bg-zinc-800"
           >
             RESUME
           </a>
+          <button
+            type="button"
+            onClick={() => setSummaryOpen(true)}
+            className="rounded-full border border-zinc-950 bg-white px-3.5 py-1 text-[10px] text-zinc-950 transition-colors hover:bg-zinc-950 hover:text-white"
+          >
+            ME
+          </button>
         </div>
       </div>
 
