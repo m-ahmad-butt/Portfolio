@@ -18,13 +18,12 @@ const PORTFOLIO_TREE = [
 ];
 
 const AVATAR_COLORS = [
-  '#84cc16',
-  '#38bdf8',
-  '#a78bfa',
-  '#f59e0b',
-  '#fb7185',
-  '#34d399',
-  '#60a5fa',
+  '#09090b',
+  '#27272a',
+  '#3f3f46',
+  '#52525b',
+  '#71717a',
+  '#18181b',
 ];
 
 function buildTreeHierarchy(entries) {
@@ -81,9 +80,9 @@ function TreeNode({ node, depth, expanded, toggleFolder }) {
               <ChevronRight className="h-3 w-3 shrink-0 text-zinc-400" />
             )}
             {isOpen ? (
-              <FolderOpen className="h-3.5 w-3.5 shrink-0 text-blue-600" />
+              <FolderOpen className="h-3.5 w-3.5 shrink-0 text-zinc-950" />
             ) : (
-              <Folder className="h-3.5 w-3.5 shrink-0 text-blue-500" />
+              <Folder className="h-3.5 w-3.5 shrink-0 text-zinc-700" />
             )}
           </>
         ) : (
@@ -112,12 +111,12 @@ function TreeNode({ node, depth, expanded, toggleFolder }) {
   );
 }
 
-function AgentAvatar({ color = '#84cc16', size = 28 }) {
+function AgentAvatar({ color = '#09090b', size = 28 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 36 36" className="shrink-0">
       <rect x="3" y="3" width="30" height="30" rx="10" fill={color} />
-      <rect x="12" y="13" width="3.5" height="6.5" rx="1.75" fill="#18181b" />
-      <rect x="20.5" y="13" width="3.5" height="6.5" rx="1.75" fill="#18181b" />
+      <rect x="12" y="13" width="3.5" height="6.5" rx="1.75" fill="#ffffff" />
+      <rect x="20.5" y="13" width="3.5" height="6.5" rx="1.75" fill="#ffffff" />
     </svg>
   );
 }
@@ -332,9 +331,9 @@ export function AgentChatView({
             {messages.length <= 1 && (
               <div className="flex flex-col items-center justify-center py-6 text-center">
                 <div className="flex items-center -space-x-2">
-                  <AgentAvatar color="#84cc16" size={34} />
-                  <AgentAvatar color="#38bdf8" size={38} />
-                  <AgentAvatar color="#a78bfa" size={34} />
+                  <AgentAvatar color="#09090b" size={34} />
+                  <AgentAvatar color="#3f3f46" size={38} />
+                  <AgentAvatar color="#71717a" size={34} />
                 </div>
                 <p className="mt-3 text-sm font-semibold text-zinc-950">
                   One workspace. Every project.
@@ -484,7 +483,7 @@ export function AgentChatView({
 
           <div className="shrink-0 rounded-xl border border-zinc-200 bg-white p-3 text-[11px] text-zinc-600">
             <div className="flex items-center gap-1.5 font-semibold text-zinc-900">
-              <Bot className="h-3.5 w-3.5 text-blue-600" />
+              <Bot className="h-3.5 w-3.5 text-zinc-950" />
               <span>Guardrails Active</span>
             </div>
             <p className="mt-1 text-[10px] text-zinc-500">

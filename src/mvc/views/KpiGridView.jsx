@@ -3,17 +3,17 @@ import { TrendingUp, X } from 'lucide-react';
 import { CLIENT_REVENUE_BREAKDOWN, CLIENT_TIMELINE, KPIS } from '../models/portfolioModel';
 
 const KPI_COLORS = {
-  revenue: { badge: 'bg-sky-50 text-sky-700', bar: 'bg-sky-500' },
-  students: { badge: 'bg-zinc-100 text-zinc-800', bar: 'bg-zinc-950' },
-  contributions: { badge: 'bg-violet-50 text-violet-700', bar: 'bg-violet-600' },
-  awards: { badge: 'bg-emerald-50 text-emerald-700', bar: 'bg-emerald-600' },
+  revenue: { badge: 'bg-zinc-950 text-white', bar: 'bg-zinc-950' },
+  students: { badge: 'bg-zinc-200 text-zinc-900', bar: 'bg-zinc-800' },
+  contributions: { badge: 'bg-zinc-100 text-zinc-800', bar: 'bg-zinc-600' },
+  awards: { badge: 'bg-zinc-100 text-zinc-700', bar: 'bg-zinc-500' },
 };
 
 const STACK_DISTRIBUTION = [
   { label: 'Full Stack & Web', count: 10, color: '#09090b' },
-  { label: 'AI, ML & Agentic', count: 8, color: '#0ea5e9' },
-  { label: 'DevOps & Security', count: 4, color: '#7c3aed' },
-  { label: 'XR & Unity 3D', count: 3, color: '#10b981' },
+  { label: 'AI, ML & Agentic', count: 8, color: '#27272a' },
+  { label: 'DevOps & Security', count: 4, color: '#52525b' },
+  { label: 'XR & Unity 3D', count: 3, color: '#a1a1aa' },
 ];
 
 export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
@@ -178,14 +178,14 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
               <path
                 d={baselinePath}
                 fill="none"
-                stroke="#94a3b8"
+                stroke="#a1a1aa"
                 strokeWidth="1.75"
                 strokeDasharray="3 4"
               />
               <path
                 d={primaryPath}
                 fill="none"
-                stroke="#0ea5e9"
+                stroke="#09090b"
                 strokeWidth="2.5"
                 strokeLinecap="round"
               />
@@ -211,7 +211,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                       cx={pt.x}
                       cy={pt.y}
                       r={isHovered ? 5.5 : 3.5}
-                      fill="#0ea5e9"
+                      fill="#09090b"
                       stroke="#ffffff"
                       strokeWidth="1.75"
                     />
@@ -258,11 +258,11 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
 
           <div className="mt-3 flex items-center justify-center gap-6 text-[11px] text-zinc-500">
             <span className="inline-flex items-center gap-2">
-              <span className="h-0.5 w-4 bg-sky-500" />
+              <span className="h-0.5 w-4 bg-zinc-950" />
               <span>Jun to Nov 2026 Delivery</span>
             </span>
             <span className="inline-flex items-center gap-2">
-              <span className="h-0.5 w-4 border-t-2 border-dashed border-slate-400" />
+              <span className="h-0.5 w-4 border-t-2 border-dashed border-zinc-400" />
               <span>Baseline Trend</span>
             </span>
           </div>
@@ -275,7 +275,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                 <p className="text-xs font-medium text-zinc-500">Freelance Revenue by Engagement</p>
                 <div className="mt-1 flex items-center gap-2">
                   <span className="text-xl font-bold text-zinc-950">US$1,500+</span>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-sky-50 px-2 py-0.5 font-mono text-[10px] font-semibold text-sky-700">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-zinc-100 px-2 py-0.5 font-mono text-[10px] font-semibold text-zinc-800">
                     <TrendingUp className="h-3 w-3" />
                     9 US Engagements
                   </span>
@@ -306,7 +306,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                     </span>
                     <div
                       style={{ height: `${heightPct}%` }}
-                      className="w-full rounded-t-lg bg-zinc-900 transition-all group-hover:bg-sky-500"
+                      className="w-full rounded-t-lg bg-zinc-950 transition-all group-hover:bg-zinc-600"
                     />
                     <span className="w-full truncate text-center text-[10px] font-medium text-zinc-500">
                       {shortName}
