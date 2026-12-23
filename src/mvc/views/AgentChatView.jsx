@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Bot, Lock, Plus, RotateCcw, Search, Send, ShieldCheck } from 'lucide-react';
+import { ArrowLeft, Bot, Lock, Plus, RotateCcw, Search, Send } from 'lucide-react';
 import { SUGGESTED_PROMPTS } from '../models/agentModel';
 import { PROJECTS } from '../models/projectsModel';
 
@@ -36,6 +36,7 @@ export function AgentChatView({
   messages,
   sendMessage,
   resetChat,
+  onBackHome,
 }) {
   const [agentSearch, setAgentSearch] = useState('');
   const activeProject = selectedScope === 'about' ? null : PROJECTS.find((p) => p.id === selectedScope);
@@ -52,28 +53,20 @@ export function AgentChatView({
   }, [agentSearch]);
 
   return (
-    <section className="mx-auto flex h-[calc(100vh-9.5rem)] max-w-6xl flex-col bg-white px-6 py-6 sm:px-10">
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <h1 className="text-2xl font-extrabold tracking-tight text-zinc-950 sm:text-3xl">
-            AI Portfolio Agent
-          </h1>
-        </div>
-
-        <div className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-3 py-1 text-[11px] text-zinc-700">
-          <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
-          <span>Client code &amp; .env secrets isolated</span>
-          {rateLimitRemaining !== null && (
-            <span className="border-l border-zinc-200 pl-2 font-mono text-zinc-500">
-              {rateLimitRemaining} req left
-            </span>
-          )}
-        </div>
-      </div>
-
-      <div className="grid min-h-0 flex-1 grid-cols-1 overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-sm lg:grid-cols-12">
+    <section className="flex h-screen w-full flex-col overflow-hidden bg-white">
+      <div className="grid min-h-0 flex-1 grid-cols-1 overflow-hidden bg-white lg:grid-cols-12">
         <aside className="flex min-h-0 flex-col border-b border-zinc-200 bg-zinc-50/80 lg:col-span-3 lg:border-b-0 lg:border-r">
           <div className="flex items-center gap-2 border-b border-zinc-200 p-3">
+            {onBackHome && (
+              <button
+                type="button"
+                onClick={onBackHome}
+                title="Back to Home"
+                className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-zinc-200 bg-white text-zinc-700 transition-colors hover:border-zinc-950 hover:bg-zinc-950 hover:text-white"
+              >
+                <ArrowLeft className="h-4 w-4" />
+              </button>
+            )}
             <div className="relative flex-1">
               <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-400" />
               <input

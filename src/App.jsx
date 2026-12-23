@@ -22,7 +22,7 @@ export default function App() {
 
   return (
     <div className="flex min-h-screen flex-col bg-white text-zinc-950">
-      {portfolio.activePage !== 'home' && (
+      {portfolio.activePage !== 'home' && portfolio.activePage !== 'agent' && (
         <EditorialHeaderView
           activePage={portfolio.activePage}
           onNavigate={portfolio.setActivePage}
@@ -60,10 +60,12 @@ export default function App() {
 
         {portfolio.activePage === 'experience' && <ExperienceSkillsView />}
 
-        {portfolio.activePage === 'agent' && <AgentChatView {...agent} />}
+        {portfolio.activePage === 'agent' && (
+          <AgentChatView {...agent} onBackHome={() => portfolio.setActivePage('home')} />
+        )}
       </main>
 
-      {portfolio.activePage !== 'home' && <FooterView />}
+      {portfolio.activePage !== 'home' && portfolio.activePage !== 'agent' && <FooterView />}
 
       <ProjectDrawerView
         project={portfolio.activeProject}
