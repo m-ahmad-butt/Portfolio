@@ -23,7 +23,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
 
   return (
     <section id="kpis" className="border-b border-zinc-200 bg-white">
-      <div className="mx-auto max-w-6xl px-6 py-10 sm:px-10">
+      <div className="w-full px-6 py-10 sm:px-10">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-400">

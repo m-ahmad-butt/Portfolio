@@ -4,7 +4,7 @@ import { ACHIEVEMENTS, EXPERIENCE, RESEARCH, SKILLS } from '../models/portfolioM
 export function ExperienceSkillsView() {
   return (
     <section id="experience" className="border-b border-zinc-200 bg-white">
-      <div className="mx-auto max-w-6xl space-y-12 px-6 py-10 sm:px-10">
+      <div className="w-full space-y-12 px-6 py-10 sm:px-10">
         <div>
           <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-400">
             Background &amp; Stack

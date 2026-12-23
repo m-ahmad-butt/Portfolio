@@ -17,7 +17,7 @@ export function EditorialHeaderView({ activePage, onNavigate }) {
 
   return (
     <>
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 pt-6 sm:px-10">
+      <div className="flex w-full items-center justify-between px-6 pt-6 sm:px-10">
         <div className="flex items-center gap-3">
           <button
             type="button"

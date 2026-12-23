@@ -14,7 +14,7 @@ export function ProjectsView({
 }) {
   return (
     <section id="projects" className="border-b border-zinc-200 bg-white">
-      <div className="mx-auto max-w-6xl px-6 py-10 sm:px-10">
+      <div className="w-full px-6 py-10 sm:px-10">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-400">

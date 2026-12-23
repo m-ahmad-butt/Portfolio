@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ArrowLeft, Bot, FileCode2, Folder, Lock, Plus, RotateCcw, Search, Send } from 'lucide-react';
+import { ArrowLeft, Bot, ChevronDown, ChevronRight, FileCode2, Folder, FolderOpen, Lock, Plus, RotateCcw, Search, Send } from 'lucide-react';
 import { SUGGESTED_PROMPTS } from '../models/agentModel';
 import { PROJECTS } from '../models/projectsModel';
 import projectTrees from '../../data/projectTrees.json';
@@ -27,6 +27,91 @@ const AVATAR_COLORS = [
   '#60a5fa',
 ];
 
+function buildTreeHierarchy(entries) {
+  const root = { name: '', path: '', type: 'tree', children: new Map() };
+  for (const item of entries) {
+    const parts = item.path.split('/');
+    let current = root;
+    let acc = '';
+    for (let i = 0; i < parts.length; i++) {
+      const part = parts[i];
+      acc = acc ? `${acc}/${part}` : part;
+      const isLast = i === parts.length - 1;
+      const nodeType = isLast ? item.type : 'tree';
+      if (!current.children.has(part)) {
+        current.children.set(part, {
+          name: part,
+          path: acc,
+          type: nodeType,
+          children: new Map(),
+        });
+      }
+      current = current.children.get(part);
+    }
+  }
+  const toArray = (node) =>
+    Array.from(node.children.values())
+      .sort((a, b) => {
+        if (a.type !== b.type) return a.type === 'tree' ? -1 : 1;
+        return a.name.localeCompare(b.name);
+      })
+      .map((child) => ({ ...child, items: toArray(child) }));
+  return toArray(root);
+}
+
+function TreeNode({ node, depth, expanded, toggleFolder }) {
+  const isFolder = node.type === 'tree';
+  const isOpen = !!expanded[node.path];
+
+  return (
+    <div>
+      <button
+        type="button"
+        onClick={() => isFolder && toggleFolder(node.path)}
+        style={{ paddingLeft: `${depth * 12 + 4}px` }}
+        className={`flex w-full items-center gap-1.5 rounded-md py-1 pr-2 text-left transition-colors ${
+          isFolder ? 'cursor-pointer font-medium text-zinc-900 hover:bg-zinc-100' : 'cursor-default text-zinc-600'
+        }`}
+      >
+        {isFolder ? (
+          <>
+            {isOpen ? (
+              <ChevronDown className="h-3 w-3 shrink-0 text-zinc-400" />
+            ) : (
+              <ChevronRight className="h-3 w-3 shrink-0 text-zinc-400" />
+            )}
+            {isOpen ? (
+              <FolderOpen className="h-3.5 w-3.5 shrink-0 text-blue-600" />
+            ) : (
+              <Folder className="h-3.5 w-3.5 shrink-0 text-blue-500" />
+            )}
+          </>
+        ) : (
+          <>
+            <span className="w-3 shrink-0" />
+            <FileCode2 className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
+          </>
+        )}
+        <span className="truncate">{node.name}</span>
+      </button>
+
+      {isFolder && isOpen && node.items?.length > 0 && (
+        <div>
+          {node.items.map((child) => (
+            <TreeNode
+              key={child.path}
+              node={child}
+              depth={depth + 1}
+              expanded={expanded}
+              toggleFolder={toggleFolder}
+            />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 function AgentAvatar({ color = '#84cc16', size = 28 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 36 36" className="shrink-0">
@@ -53,6 +138,7 @@ export function AgentChatView({
   onBackHome,
 }) {
   const [agentSearch, setAgentSearch] = useState('');
+  const [expandedFolders, setExpandedFolders] = useState({});
   const activeProject = selectedScope === 'about' ? null : PROJECTS.find((p) => p.id === selectedScope);
   const activeIndex = selectedScope === 'about' ? 0 : PROJECTS.findIndex((p) => p.id === selectedScope) + 1;
   const activeColor = AVATAR_COLORS[Math.max(0, activeIndex) % AVATAR_COLORS.length];
@@ -67,6 +153,16 @@ export function AgentChatView({
       (p) => p.title.toLowerCase().includes(q) || p.category.toLowerCase().includes(q)
     );
   }, [agentSearch, publicProjects]);
+
+  const treeNodes = useMemo(() => {
+    const raw =
+      selectedScope === 'about' ? PORTFOLIO_TREE : projectTrees[selectedScope] || [];
+    return buildTreeHierarchy(raw);
+  }, [selectedScope]);
+
+  const toggleFolder = (path) => {
+    setExpandedFolders((prev) => ({ ...prev, [path]: !prev[path] }));
+  };
 
   return (
     <section className="flex h-screen w-full flex-col overflow-hidden bg-white">
@@ -318,35 +414,22 @@ export function AgentChatView({
             <p className="shrink-0 text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
               Project Tree
             </p>
-            <div className="mt-2 min-h-0 flex-1 space-y-1 overflow-y-auto pr-1 font-mono text-[11px]">
+            <div className="mt-2 min-h-0 flex-1 space-y-0.5 overflow-y-auto pr-1 font-mono text-[11px]">
               {activeProject?.isPrivateClient ? (
                 <div className="flex items-center gap-2 rounded-lg border border-zinc-200 bg-zinc-50 p-2.5 text-zinc-500">
                   <Lock className="h-3.5 w-3.5 shrink-0" />
                   <span>Source tree hidden under NDA</span>
                 </div>
               ) : (
-                (selectedScope === 'about'
-                  ? PORTFOLIO_TREE
-                  : projectTrees[selectedScope] || []
-                ).map((entry) => {
-                  const parts = entry.path.split('/');
-                  const name = parts[parts.length - 1];
-                  const depth = parts.length - 1;
-                  return (
-                    <div
-                      key={entry.path}
-                      style={{ paddingLeft: `${depth * 12}px` }}
-                      className="flex items-center gap-1.5 truncate py-0.5 text-zinc-700"
-                    >
-                      {entry.type === 'tree' ? (
-                        <Folder className="h-3.5 w-3.5 shrink-0 text-blue-500" />
-                      ) : (
-                        <FileCode2 className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
-                      )}
-                      <span className="truncate">{name}</span>
-                    </div>
-                  );
-                })
+                treeNodes.map((node) => (
+                  <TreeNode
+                    key={node.path}
+                    node={node}
+                    depth={0}
+                    expanded={expandedFolders}
+                    toggleFolder={toggleFolder}
+                  />
+                ))
               )}
             </div>
           </div>

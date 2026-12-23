@@ -18,6 +18,7 @@ train_image = (
         "accelerate>=0.34.0",
         "openai>=1.50.0",
     )
+    .add_local_python_source("knowledge_base")
 )
 
 BASE_MODEL = "Qwen/Qwen2.5-3B-Instruct"

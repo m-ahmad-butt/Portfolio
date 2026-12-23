@@ -30,7 +30,7 @@ export function ContributionGraphView() {
 
   return (
     <section className="border-b border-zinc-200 bg-white">
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-4 px-4 py-10 sm:px-6 lg:grid-cols-12">
+      <div className="grid w-full grid-cols-1 gap-4 px-6 py-10 sm:px-10 lg:grid-cols-12">
         <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs sm:p-6 lg:col-span-8">
           <div className="mb-4 flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
             <div className="flex items-center gap-2.5">

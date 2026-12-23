@@ -10,15 +10,23 @@ from knowledge_base import build_system_prompt
 app = modal.App("ahmad-portfolio-agent")
 volume = modal.Volume.from_name("ahmad-lora-vol", create_if_missing=True)
 
-api_image = modal.Image.debian_slim(python_version="3.11").pip_install(
-    "fastapi>=0.115.0",
-    "pydantic>=2.9.0",
-    "openai>=1.50.0",
+api_image = (
+    modal.Image.debian_slim(python_version="3.11")
+    .pip_install(
+        "fastapi>=0.115.0",
+        "pydantic>=2.9.0",
+        "openai>=1.50.0",
+    )
+    .add_local_python_source("guardrails", "knowledge_base")
 )
 
-vllm_image = modal.Image.debian_slim(python_version="3.11").pip_install(
-    "vllm>=0.6.3",
-    "huggingface_hub>=0.25.0",
+vllm_image = (
+    modal.Image.debian_slim(python_version="3.11")
+    .pip_install(
+        "vllm>=0.6.3",
+        "huggingface_hub>=0.25.0",
+    )
+    .add_local_python_source("guardrails", "knowledge_base")
 )
 
 BASE_MODEL = "Qwen/Qwen2.5-3B-Instruct"
