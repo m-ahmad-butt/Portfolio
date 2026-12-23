@@ -1,51 +1,148 @@
-import { ArrowUpRight, BarChart3, X } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowUpRight, BarChart3, TrendingUp, X } from 'lucide-react';
 import { CLIENT_REVENUE_BREAKDOWN, KPIS } from '../models/portfolioModel';
 
+const KPI_COLORS = {
+  revenue: { badge: 'bg-lime-100 text-lime-800', bar: 'bg-lime-500' },
+  students: { badge: 'bg-blue-100 text-blue-800', bar: 'bg-blue-500' },
+  contributions: { badge: 'bg-violet-100 text-violet-800', bar: 'bg-violet-500' },
+  awards: { badge: 'bg-amber-100 text-amber-800', bar: 'bg-amber-500' },
+};
+
+const STACK_DISTRIBUTION = [
+  { label: 'Full Stack & Web', count: 10, color: '#2563eb' },
+  { label: 'AI, ML & Agentic', count: 8, color: '#8b5cf6' },
+  { label: 'DevOps & Security', count: 4, color: '#84cc16' },
+  { label: 'XR & Unity 3D', count: 3, color: '#f59e0b' },
+];
+
 export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
+  const [hoveredClient, setHoveredClient] = useState(null);
+  const maxAmount = Math.max(...CLIENT_REVENUE_BREAKDOWN.map((c) => c.amount));
+  const totalStack = STACK_DISTRIBUTION.reduce((acc, s) => acc + s.count, 0);
+
   return (
-    <section id="kpis" className="border-b border-zinc-200 bg-zinc-50/50">
+    <section id="kpis" className="border-b border-zinc-200 bg-zinc-50/70">
       <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         <div className="mb-5 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <BarChart3 className="h-4 w-4 text-zinc-900" />
+            <BarChart3 className="h-4 w-4 text-blue-600" />
             <h2 className="text-sm font-semibold uppercase tracking-wider text-zinc-900">
-              Engineering & Delivery KPIs
+              Engineering & Delivery Dashboard
             </h2>
           </div>
           <button
             type="button"
             onClick={() => setShowRevenueModal(true)}
-            className="text-xs font-medium text-zinc-600 underline underline-offset-4 transition-colors hover:text-zinc-950"
+            className="text-xs font-medium text-blue-600 underline underline-offset-4 transition-colors hover:text-blue-800"
           >
-            View Client Revenue Breakdown
+            View Client Revenue Ledger
           </button>
         </div>
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {KPIS.map((kpi) => {
             const isRevenue = kpi.id === 'revenue';
+            const theme = KPI_COLORS[kpi.id] || KPI_COLORS.revenue;
             return (
               <div
                 key={kpi.id}
                 onClick={isRevenue ? () => setShowRevenueModal(true) : undefined}
-                className={`rounded-xl border border-zinc-200 bg-white p-5 transition-all ${
-                  isRevenue ? 'cursor-pointer hover:border-zinc-950 hover:shadow-sm' : ''
+                className={`rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs transition-all ${
+                  isRevenue ? 'cursor-pointer hover:border-lime-500 hover:shadow-sm' : ''
                 }`}
               >
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-medium text-zinc-500">{kpi.label}</span>
-                  {isRevenue && (
-                    <span className="rounded border border-zinc-200 bg-zinc-50 px-1.5 py-0.5 font-mono text-[10px] text-zinc-700">
-                      Breakdown
-                    </span>
-                  )}
+                  <span className={`rounded-full px-2 py-0.5 font-mono text-[10px] font-semibold ${theme.badge}`}>
+                    {kpi.delta.split('·')[0].trim()}
+                  </span>
                 </div>
-                <p className="mt-2 text-2xl font-bold tracking-tight text-zinc-950">{kpi.value}</p>
-                <p className="mt-1 font-mono text-[11px] font-medium text-zinc-700">{kpi.delta}</p>
-                <p className="mt-2 text-xs text-zinc-500">{kpi.detail}</p>
+                <p className="mt-2.5 text-2xl font-bold tracking-tight text-zinc-950">{kpi.value}</p>
+                <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-zinc-100">
+                  <div className={`h-full w-4/5 rounded-full ${theme.bar}`} />
+                </div>
+                <p className="mt-2.5 text-xs text-zinc-500">{kpi.detail}</p>
               </div>
             );
           })}
+        </div>
+
+        <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-12">
+          <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs lg:col-span-8">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p className="text-xs font-medium text-zinc-500">Freelance Revenue by Engagement</p>
+                <div className="mt-1 flex items-center gap-2">
+                  <span className="text-xl font-bold text-zinc-950">US$1,500+</span>
+                  <span className="inline-flex items-center gap-1 rounded-full bg-lime-100 px-2 py-0.5 font-mono text-[10px] font-semibold text-lime-800">
+                    <TrendingUp className="h-3 w-3" />
+                    9 US Engagements
+                  </span>
+                </div>
+              </div>
+              <p className="font-mono text-[11px] text-zinc-500">
+                {hoveredClient
+                  ? `${hoveredClient.client}: $${hoveredClient.amount} (${hoveredClient.scope})`
+                  : 'Hover bars to inspect client scope'}
+              </p>
+            </div>
+
+            <div className="mt-6 flex h-44 items-end gap-2 sm:gap-3">
+              {CLIENT_REVENUE_BREAKDOWN.map((item) => {
+                const heightPct = Math.max(12, Math.round((item.amount / maxAmount) * 100));
+                const shortName = item.client.split(' ')[0];
+                return (
+                  <button
+                    key={item.client}
+                    type="button"
+                    onMouseEnter={() => setHoveredClient(item)}
+                    onFocus={() => setHoveredClient(item)}
+                    onClick={() => setShowRevenueModal(true)}
+                    className="group flex h-full flex-1 flex-col items-center justify-end gap-1.5"
+                  >
+                    <span className="font-mono text-[10px] font-semibold text-zinc-600 opacity-0 transition-opacity group-hover:opacity-100">
+                      ${item.amount}
+                    </span>
+                    <div
+                      style={{ height: `${heightPct}%` }}
+                      className="w-full rounded-t-lg bg-lime-400 transition-all group-hover:bg-lime-500"
+                    />
+                    <span className="w-full truncate text-center text-[10px] font-medium text-zinc-500">
+                      {shortName}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs lg:col-span-4">
+            <p className="text-xs font-medium text-zinc-500">Portfolio Domain Mix</p>
+            <p className="mt-1 text-xl font-bold text-zinc-950">{totalStack} Flagship Builds</p>
+
+            <div className="mt-5 space-y-3.5">
+              {STACK_DISTRIBUTION.map((seg) => {
+                const pct = Math.round((seg.count / totalStack) * 100);
+                return (
+                  <div key={seg.label}>
+                    <div className="flex items-center justify-between text-xs">
+                      <span className="font-medium text-zinc-800">{seg.label}</span>
+                      <span className="font-mono text-[11px] text-zinc-500">
+                        {seg.count} ({pct}%)
+                      </span>
+                    </div>
+                    <div className="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-zinc-100">
+                      <div
+                        style={{ width: `${pct}%`, backgroundColor: seg.color }}
+                        className="h-full rounded-full transition-all"
+                      />
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
         </div>
       </div>
 
@@ -87,7 +184,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                           href={item.url}
                           target="_blank"
                           rel="noreferrer"
-                          className="text-zinc-400 hover:text-zinc-950"
+                          className="text-blue-600 hover:text-blue-800"
                         >
                           <ArrowUpRight className="h-3 w-3" />
                         </a>
@@ -95,7 +192,9 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                     </div>
                     <p className="text-[11px] text-zinc-500">{item.scope}</p>
                   </div>
-                  <span className="font-mono font-semibold text-zinc-950">${item.amount}</span>
+                  <span className="rounded-md bg-lime-50 px-2 py-0.5 font-mono font-semibold text-lime-800">
+                    ${item.amount}
+                  </span>
                 </div>
               ))}
             </div>
