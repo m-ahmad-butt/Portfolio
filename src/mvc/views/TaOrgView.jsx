@@ -5,6 +5,7 @@ import taOrgData from '../../data/taOrgData.json';
 export function TaOrgView() {
   const [repoQuery, setRepoQuery] = useState('');
   const [memberQuery, setMemberQuery] = useState('');
+  const [mobileTab, setMobileTab] = useState('repos');
 
   const { org, members, repos } = taOrgData;
 
@@ -38,12 +39,12 @@ export function TaOrgView() {
             className="h-14 w-14 rounded-xl border border-zinc-200 object-cover"
           />
           <div>
-            <div className="flex items-center gap-2.5">
-              <h1 className="text-2xl font-extrabold tracking-tight text-zinc-950 sm:text-3xl">
+            <div className="flex flex-wrap items-center gap-2">
+              <h1 className="whitespace-nowrap text-xl font-extrabold tracking-tight text-zinc-950 sm:text-3xl">
                 {org.login}
               </h1>
-              <span className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-0.5 font-mono text-[10px] font-medium text-zinc-600">
-                FAST NUCES TA Organization
+              <span className="whitespace-nowrap rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-0.5 font-mono text-[10px] font-medium text-zinc-600">
+                FAST NUCES TA Org
               </span>
             </div>
             <p className="mt-1 text-xs text-zinc-500">
@@ -63,8 +64,37 @@ export function TaOrgView() {
         </a>
       </div>
 
+      <div className="mb-4 flex gap-2 lg:hidden">
+        <button
+          type="button"
+          onClick={() => setMobileTab('repos')}
+          className={`flex-1 rounded-xl border py-2 text-xs font-semibold transition-colors ${
+            mobileTab === 'repos'
+              ? 'border-zinc-950 bg-zinc-950 text-white'
+              : 'border-zinc-200 bg-white text-zinc-700'
+          }`}
+        >
+          Repositories ({filteredRepos.length})
+        </button>
+        <button
+          type="button"
+          onClick={() => setMobileTab('members')}
+          className={`flex-1 rounded-xl border py-2 text-xs font-semibold transition-colors ${
+            mobileTab === 'members'
+              ? 'border-zinc-950 bg-zinc-950 text-white'
+              : 'border-zinc-200 bg-white text-zinc-700'
+          }`}
+        >
+          Members ({filteredMembers.length})
+        </button>
+      </div>
+
       <div className="flex flex-col gap-6 lg:flex-row">
-        <div className="w-full rounded-2xl border border-zinc-200 bg-white p-5 lg:w-[70%]">
+        <div
+          className={`w-full rounded-2xl border border-zinc-200 bg-white p-5 lg:block lg:w-[70%] ${
+            mobileTab === 'repos' ? 'block' : 'hidden'
+          }`}
+        >
           <div className="mb-4 flex flex-col justify-between gap-3 border-b border-zinc-100 pb-4 sm:flex-row sm:items-center">
             <h2 className="text-sm font-bold text-zinc-950">
               All Repositories <span className="font-mono text-zinc-400">({filteredRepos.length})</span>
@@ -118,7 +148,11 @@ export function TaOrgView() {
           </div>
         </div>
 
-        <aside className="w-full self-start rounded-2xl border border-zinc-200 bg-zinc-50/60 p-5 lg:w-[30%]">
+        <aside
+          className={`w-full self-start rounded-2xl border border-zinc-200 bg-zinc-50/60 p-5 lg:block lg:w-[30%] ${
+            mobileTab === 'members' ? 'block' : 'hidden'
+          }`}
+        >
           <div className="mb-4 flex items-center justify-between border-b border-zinc-200 pb-3">
             <div className="flex items-center gap-2">
               <Users className="h-4 w-4 text-zinc-950" />
