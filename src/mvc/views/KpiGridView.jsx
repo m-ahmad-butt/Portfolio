@@ -120,7 +120,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
 
             <p className="font-mono text-[11px] text-zinc-500">
               {hoveredPoint
-                ? `${hoveredPoint.date} · ${hoveredPoint.label} ($${hoveredPoint.revenue})`
+                ? `${hoveredPoint.date} · ${hoveredPoint.label} (US$${hoveredPoint.revenue})`
                 : 'Hover timeline points to inspect client delivery'}
             </p>
           </div>
@@ -140,7 +140,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                       strokeWidth="1"
                     />
                     <text x="2" y={y + 3} fontSize="10" fill="#a1a1aa" fontFamily="monospace">
-                      ${val}
+                      US${val}
                     </text>
                   </g>
                 );
@@ -163,7 +163,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
 
               {primaryPts.map((pt) => {
                 const isHovered = hoveredPoint?.date === pt.date;
-                const tooltipX = Math.min(Math.max(pt.x, 95), chartW - 95);
+                const tooltipX = Math.min(Math.max(pt.x, 105), chartW - 105);
                 const tooltipY = Math.max(pt.y - 34, 8);
                 return (
                   <g
@@ -184,9 +184,9 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                     {isHovered && (
                       <g>
                         <rect
-                          x={tooltipX - 88}
+                          x={tooltipX - 98}
                           y={tooltipY}
-                          width="176"
+                          width="196"
                           height="24"
                           rx="6"
                           fill="#09090b"
@@ -200,7 +200,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                           fill="#ffffff"
                           fontFamily="monospace"
                         >
-                          {`${pt.date} · $${pt.revenue} · ${pt.label.split(' ')[0]}`}
+                          {`${pt.date} · US$${pt.revenue} · ${pt.label.split(' ')[0]}`}
                         </text>
                       </g>
                     )}
@@ -248,7 +248,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
               </div>
               <p className="font-mono text-[11px] text-zinc-500">
                 {hoveredClient
-                  ? `${hoveredClient.client}: $${hoveredClient.amount} (${hoveredClient.scope})`
+                  ? `${hoveredClient.client}: US$${hoveredClient.amount} (${hoveredClient.scope})`
                   : 'Hover bars to inspect client scope'}
               </p>
             </div>
@@ -267,7 +267,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                     className="group flex h-full flex-1 flex-col items-center justify-end gap-1.5"
                   >
                     <span className="font-mono text-[10px] font-semibold text-zinc-600 opacity-0 transition-opacity group-hover:opacity-100">
-                      ${item.amount}
+                      US${item.amount}
                     </span>
                     <div
                       style={{ height: `${heightPct}%` }}
