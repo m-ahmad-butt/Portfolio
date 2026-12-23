@@ -115,18 +115,16 @@ def chat(req: ChatRequest, x_worker_secret: str | None = Header(default=None)):
             messages.append({"role": item["role"], "content": item["content"][:800]})
     messages.append({"role": "user", "content": cleaned_or_err})
 
-    if req.model == "ahmad-3b-qlora":
-        try:
-            reply = StudentVLLM().generate.remote(messages)
-            return {"reply": redact_secrets(reply), "model": "ahmad-3b-qlora"}
-        except Exception:
-            req.model = "qwen4-35b-a3b"
+    modal_api_key = os.environ.get("MODAL_API_KEY")
+    if req.model == "ahmad-3b-qlora" or not modal_api_key:
+        reply = StudentVLLM().generate.remote(messages)
+        return {"reply": redact_secrets(reply), "model": "ahmad-3b-qlora"}
 
     from openai import OpenAI
 
     target_model = MODEL_API_MAP.get(req.model, MODEL_API_MAP["qwen4-35b-a3b"])
     client = OpenAI(
-        api_key=os.environ["MODAL_API_KEY"],
+        api_key=modal_api_key,
         base_url="https://api.modal.com/v1",
     )
     resp = client.chat.completions.create(
