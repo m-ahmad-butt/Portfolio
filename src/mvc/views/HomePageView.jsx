@@ -126,86 +126,99 @@ export function HomePageView({ onNavigate }) {
         </div>
       </div>
 
-      {summaryOpen && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-zinc-950/50 p-4 backdrop-blur-xs"
-          onClick={() => setSummaryOpen(false)}
-        >
-          <div
-            className="w-full max-w-xl rounded-2xl border border-zinc-200 bg-white p-6 shadow-2xl sm:p-8"
-            onClick={(e) => e.stopPropagation()}
+      <div
+        className={`fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-zinc-950 px-6 py-8 text-white transition-transform duration-300 ease-out sm:px-10 sm:py-10 ${
+          summaryOpen ? 'translate-x-0' : 'pointer-events-none translate-x-full'
+        }`}
+      >
+        <div className="flex items-start justify-between border-b border-zinc-800 pb-6">
+          <div className="flex items-center gap-4">
+            <img
+              src={PROFILE.avatar}
+              alt={PROFILE.name}
+              className="h-14 w-14 rounded-xl border border-zinc-700 object-cover grayscale"
+            />
+            <div>
+              <h2 className="text-xl font-bold tracking-tight text-white sm:text-2xl">
+                {PROFILE.name}
+              </h2>
+              <p className="font-mono text-xs uppercase tracking-wider text-zinc-400">
+                {PROFILE.title} · {PROFILE.education.institution}
+              </p>
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={() => setSummaryOpen(false)}
+            aria-label="Close summary"
+            className="inline-flex items-center gap-2 rounded-full border border-zinc-700 px-4 py-2 font-mono text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:border-white hover:bg-white hover:text-zinc-950"
           >
-            <div className="flex items-start justify-between border-b border-zinc-200 pb-4">
-              <div className="flex items-center gap-3.5">
-                <img
-                  src={PROFILE.avatar}
-                  alt={PROFILE.name}
-                  className="h-12 w-12 rounded-xl border border-zinc-200 object-cover grayscale"
-                />
-                <div>
-                  <h2 className="text-lg font-bold tracking-tight text-zinc-950">
-                    {PROFILE.name}
-                  </h2>
-                  <p className="font-mono text-[11px] uppercase tracking-wider text-zinc-500">
-                    {PROFILE.title} · {PROFILE.education.institution}
-                  </p>
-                </div>
-              </div>
-              <button
-                type="button"
-                onClick={() => setSummaryOpen(false)}
-                className="rounded-lg p-1.5 text-zinc-400 hover:bg-zinc-950 hover:text-white"
-              >
-                <X className="h-4 w-4" />
-              </button>
+            <span>Close</span>
+            <X className="h-4 w-4" />
+          </button>
+        </div>
+
+        <div className="my-auto max-w-4xl py-10">
+          <p className="font-mono text-xs uppercase tracking-widest text-zinc-400">
+            Executive Summary
+          </p>
+          <p className="mt-4 text-xl font-medium leading-relaxed text-zinc-100 sm:text-3xl">
+            {PROFILE.intro}
+          </p>
+
+          <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
+            <div className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5">
+              <p className="font-mono text-[10px] uppercase tracking-wider text-zinc-400">
+                Education
+              </p>
+              <p className="mt-2 text-sm font-semibold text-white">{PROFILE.education.degree}</p>
+              <p className="mt-1 text-xs text-zinc-400">
+                {PROFILE.education.period} · CGPA {PROFILE.education.cgpa}
+              </p>
             </div>
-
-            <p className="mt-5 text-sm leading-relaxed text-zinc-700">{PROFILE.intro}</p>
-
-            <div className="mt-5 grid grid-cols-2 gap-3 rounded-xl border border-zinc-200 bg-zinc-50 p-4 text-xs">
-              <div>
-                <p className="font-mono text-[10px] uppercase tracking-wider text-zinc-400">
-                  Education
-                </p>
-                <p className="mt-1 font-semibold text-zinc-950">{PROFILE.education.degree}</p>
-                <p className="text-zinc-500">
-                  {PROFILE.education.period} · CGPA {PROFILE.education.cgpa}
-                </p>
-              </div>
-              <div>
-                <p className="font-mono text-[10px] uppercase tracking-wider text-zinc-400">
-                  Track Record
-                </p>
-                <p className="mt-1 font-semibold text-zinc-950">US$1,500+ Freelance</p>
-                <p className="text-zinc-500">40+ Students · 2,689 Commits</p>
-              </div>
+            <div className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5">
+              <p className="font-mono text-[10px] uppercase tracking-wider text-zinc-400">
+                Freelance Delivery
+              </p>
+              <p className="mt-2 text-sm font-semibold text-white">US$1,500+ Delivered</p>
+              <p className="mt-1 text-xs text-zinc-400">9 US Client Engagements</p>
             </div>
-
-            <div className="mt-6 flex flex-wrap items-center gap-2.5">
-              <button
-                type="button"
-                onClick={() => {
-                  setSummaryOpen(false);
-                  onNavigate('experience');
-                }}
-                className="inline-flex items-center gap-2 rounded-full bg-zinc-950 px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-zinc-800"
-              >
-                <span>Experience &amp; Skills</span>
-                <ArrowRight className="h-3.5 w-3.5" />
-              </button>
-              <a
-                href={PROFILE.resumes[0].url}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-zinc-300 px-5 py-2.5 text-xs font-semibold text-zinc-950 transition-colors hover:border-zinc-950"
-              >
-                <span>Resume (PDF)</span>
-                <ArrowRight className="h-3.5 w-3.5" />
-              </a>
+            <div className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5">
+              <p className="font-mono text-[10px] uppercase tracking-wider text-zinc-400">
+                Engineering Impact
+              </p>
+              <p className="mt-2 text-sm font-semibold text-white">40+ Students · 2,689 Commits</p>
+              <p className="mt-1 text-xs text-zinc-400">FAST NUCES TA · 3× Hackathon Podiums</p>
             </div>
           </div>
         </div>
-      )}
+
+        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-zinc-800 pt-6">
+          <div className="flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={() => {
+                setSummaryOpen(false);
+                onNavigate('experience');
+              }}
+              className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-xs font-semibold text-zinc-950 transition-colors hover:bg-zinc-200"
+            >
+              <span>Experience &amp; Skills</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </button>
+            <a
+              href={PROFILE.resumes[0].url}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-zinc-700 px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:border-white hover:bg-white hover:text-zinc-950"
+            >
+              <span>Resume (PDF)</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </a>
+          </div>
+          <span className="font-mono text-xs text-zinc-500">{PROFILE.email}</span>
+        </div>
+      </div>
 
       {menuOpen && (
         <div
