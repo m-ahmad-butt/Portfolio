@@ -7843,728 +7843,6 @@
                                "type":  "tree"
                            }
                        ],
-    "xr-suite":  [
-                     {
-                         "path":  ".gitattributes",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  ".gitignore",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  ".vscode",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  ".vscode/extensions.json",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  ".vscode/launch.json",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  ".vscode/settings.json",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/Animations.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/Animations",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/Animations/PlayCanvas.controller",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/Animations/PlayCanvas.controller.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/Animations/PlaybtnHover.anim",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/Animations/PlaybtnHover.anim.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/Animations/PlaybtnIdle.anim",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/Animations/PlaybtnIdle.anim.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/BNG HandPoseID.asmdef",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/BNG HandPoseID.asmdef.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/Golves_low 1.controller",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/Golves_low 1.controller.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/Golves_low.controller",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/Golves_low.controller.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/HandPoseDefinitions.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/HandPoseDefinitions.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/LeftHandAnimator.controller",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/LeftHandAnimator.controller.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/PistolLeft.anim",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/PistolLeft.anim.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/PistolRight.anim",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/PistolRight.anim.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/RightHandAnimator.controller",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/RightHandAnimator.controller.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/RockLeft.anim",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/RockLeft.anim.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/RockRight.anim",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Animation/RockRight.anim.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Documentation.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Documentation",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Documentation/Documentation.txt",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Documentation/Documentation.txt.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/ButtonEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/ButtonEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/ClimbableEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/ClimbableEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/ExplosiveEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/ExplosiveEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/GrabPointEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/GrabPointEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/GrabPointTriggerEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/GrabPointTriggerEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/GrabbableEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/GrabbableEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/InputBridgeEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/InputBridgeEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/IntegrationsEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/IntegrationsEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/LeverEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/LeverEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Plugins.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/PluginsEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/PluginsEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/DefaultEventSystem.prefab",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/DefaultEventSystem.prefab.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/DefaultGrabPointItem.prefab",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/DefaultGrabPointItem.prefab.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/DefaultGrabbableItem.prefab",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/DefaultGrabbableItem.prefab.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/LeftHandModelsEditorPreview.prefab",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/LeftHandModelsEditorPreview.prefab.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/RightHandModelsEditorPreview.prefab",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/RightHandModelsEditorPreview.prefab.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/handIcon.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/handIcon.png.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/handIconRight.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/handIconRight.png.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/handIconSelected.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/handIconSelected.png.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/handIconSelectedRight.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/handIconSelectedRight.png.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/v.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/v.png.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/v_64.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/Resources/v_64.png.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/TrackedDeviceEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/TrackedDeviceEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/VRIFGrabpointUpdaterEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Editor/VRIFGrabpointUpdaterEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Fonts.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Fonts",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Fonts/Montserrat-Light.ttf",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Fonts/Montserrat-Light.ttf.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Fonts/license.txt",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/Fonts/license.txt.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Documentation.txt",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Documentation.txt.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Editor.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Editor",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Editor/AutoPoserEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Editor/AutoPoserEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Editor/HandPoseEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Editor/HandPoseEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Editor/HandPoseSaveAs.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Editor/HandPoseSaveAs.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Editor/HandPoserEditor.cs",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Editor/HandPoserEditor.cs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/HandPoser.unity",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/HandPoser.unity.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/DebugMaterial1.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/DebugMaterial1.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/DebugMaterial2.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/DebugMaterial2.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/DebugMaterial3.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/DebugMaterial3.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/DefaultHandPose.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/DefaultHandPose.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/ToonColor 1.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/ToonColor 1.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/ToonColor.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/ToonColor.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/fully_gloved_SHD.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/fully_gloved_SHD.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/fully_gloved_solid 1.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/fully_gloved_solid 1.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/fully_gloved_solid.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/fully_gloved_solid.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/gloved_SHD 1.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/gloved_SHD 1.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/gloved_SHD.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/gloved_SHD.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/gloved_solid.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/gloved_solid.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/gloves_half.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/gloves_half.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/skin_dark.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/skin_dark.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/skin_light.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/skin_light.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/skin_mid.mat",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Materials/skin_mid.mat.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Models.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Models",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Models/fully_gloved.fbx",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Models/fully_gloved.fbx.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Models/fully_gloved_white.fbx",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Models/fully_gloved_white.fbx.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Models/half_gloves.fbx",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Models/half_gloves.fbx.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Models/half_gloves_white.fbx",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Models/half_gloves_white.fbx.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Poses.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Poses",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Poses/Resources.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Poses/Resources",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs",
-                         "type":  "tree"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs/Example Hand.prefab",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs/Example Hand.prefab.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs/Full Gloves 1.prefab",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs/Full Gloves 1.prefab.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs/Full Gloves.prefab",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs/Full Gloves.prefab.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs/Half Gloves 1.prefab",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs/Half Gloves 1.prefab.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs/Half Gloves.prefab",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Prefabs/Half Gloves.prefab.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Quest Hand Tracking.unity",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Quest Hand Tracking.unity.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Scenes.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "Assets/BNG Framework/HandPoser/Scenes",
-                         "type":  "tree"
-                     }
-                 ],
     "quizify":  [
                     {
                         "path":  ".gitignore",
@@ -12752,5 +12030,875 @@
                         "path":  "model/inference",
                         "type":  "tree"
                     }
-                ]
+                ],
+    "xr-suite":  [
+                     {
+                         "path":  "AR-IKEA",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/.gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/.gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/.idea",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/.idea/.idea.WearOn",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/.idea/.idea.WearOn/.idea",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assembly-CSharp-Editor.csproj",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/AR.unity",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/AR.unity.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/Editor Default Resources.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/Editor Default Resources",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/Editor Default Resources/Firebase.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/Editor Default Resources/Firebase",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/ExternalDependencyManager.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/ExternalDependencyManager",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/ExternalDependencyManager/Editor.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/ExternalDependencyManager/Editor",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/Firebase.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/ForgotPassword_README.txt",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/ForgotPassword_README.txt.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/GeneratedLocalRepo.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/GeneratedLocalRepo",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/GeneratedLocalRepo/Firebase.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/GeneratedLocalRepo/Firebase",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/Materials.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/Materials",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/Materials/91102d31581005.5656faf2814ab-modified.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/Materials/91102d31581005.5656faf2814ab-modified.png.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/Materials/Admin.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-IKEA/Assets/Materials/Admin",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants/.gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/.gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Assets.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Assets",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Assets/Models.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Assets/Models",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Materials.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Materials",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Materials/Trans.mat",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Materials/Trans.mat.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Prefabs.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Prefabs",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Prefabs/AR Default Plane.prefab",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Prefabs/AR Default Plane.prefab.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Scenes.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Scenes",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Scenes/ARPlants.unity",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Scenes/ARPlants.unity.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Scripts.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Scripts",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Scripts/Plants.cs",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/Scripts/Plants.cs.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/XR.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/XR",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/XR/Loaders.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/XR/Loaders",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/XR/Resources.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/XR/Resources",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-Plants/Assets/XR/Settings.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/.gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/.gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/A.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/A.png.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/B.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/B.png.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/C.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/C.png.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/D.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/D.png.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/L.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/L.png.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/P.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/P.png.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/apple2.jpg",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/apple2.jpg.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/bag2.jpg",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/bag2.jpg.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/cat2.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/cat2.png.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/dog2.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Images/dog2.png.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Marker.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Marker",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Marker/ReferenceImageLibrary.asset",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Marker/ReferenceImageLibrary.asset.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-ImageTracking/Assets/Material.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/.gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/.gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/.vscode",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/.vscode/extensions.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/.vscode/launch.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/.vscode/settings.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Editor.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Editor",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Editor/Vuforia.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Editor/Vuforia",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/GabrielAguiarProductions.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/GabrielAguiarProductions",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/GabrielAguiarProductions/Documentation - Free Quick Effects.pdf",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/GabrielAguiarProductions/Documentation - Free Quick Effects.pdf.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/GabrielAguiarProductions/FreeQuickEffectsVol1.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/GabrielAguiarProductions/FreeQuickEffectsVol1",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material/Card.mat",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material/Card.mat.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material/Dance.controller",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material/Dance.controller.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material/Front(1).jpg",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material/Front(1).jpg.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material/gesture_1.anim",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material/gesture_1.anim.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material/icons8-github-64.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material/icons8-github-64.png.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "AR-PortfolioCard/Assets/Material/icons8-gmail-48.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/.gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/.gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/.vscode",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/.vscode/extensions.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/.vscode/launch.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/.vscode/settings.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/Animations.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/Animations",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/Animations/PlayCanvas.controller",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/Animations/PlayCanvas.controller.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/Animations/PlaybtnHover.anim",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/Animations/PlaybtnHover.anim.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/Animations/PlaybtnIdle.anim",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/Animations/PlaybtnIdle.anim.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/Animation.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/Animation",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/Documentation.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/Documentation",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/Editor.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/Editor",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/Fonts.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/Fonts",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/HandPoser.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/HandPoser",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/Input.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/Input",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "VR-MetaQuest3/Assets/BNG Framework/Integrations.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/.gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/.gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/.idea",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/.idea/.idea.freeCodeCampUnity",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/.idea/.idea.freeCodeCampUnity/.idea",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/.vscode",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/.vscode/extensions.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/.vscode/launch.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/.vscode/settings.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Animations.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Animations",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Animations/Enemies Animations.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Animations/Enemies Animations",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Animations/Player Animations.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Animations/Player Animations",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Fonts.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Fonts",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Fonts/FEASFBI_.TTF",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Fonts/FEASFBI_.TTF.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Fonts/FEASFBRG.TTF",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Fonts/FEASFBRG.TTF.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Fonts/font info.txt",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Fonts/font info.txt.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Prefabs.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Prefabs",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Prefabs/Coin.prefab",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Prefabs/Coin.prefab.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Prefabs/Enemy 1.prefab",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "2D-Game-Dev/Assets/Prefabs/Enemy 1.prefab.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/.gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/.gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/.idea",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/.idea/.idea.EndlessGame",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/.idea/.idea.EndlessGame/.idea",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assembly-CSharp-Editor.csproj",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assembly-CSharp.csproj",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Animations.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Animations",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Animations/FadeOut.anim",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Animations/FadeOut.anim.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Animations/RawImage.controller",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Animations/RawImage.controller.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Audios.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Audios",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Audios/CoinSFX.wav",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Audios/CoinSFX.wav.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Audios/Collision.wav",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Audios/Collision.wav.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Audios/Desert Dreams.mp3",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Audios/Desert Dreams.mp3.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Joystick Pack.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Joystick Pack",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Joystick Pack/Documentaion.pdf",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Joystick Pack/Documentaion.pdf.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Joystick Pack/Examples.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Joystick Pack/Examples",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Joystick Pack/Prefabs.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "3D-Game-Dev/Assets/Joystick Pack/Prefabs",
+                         "type":  "tree"
+                     }
+                 ]
 }

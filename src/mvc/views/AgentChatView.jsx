@@ -139,6 +139,14 @@ export function AgentChatView({
 }) {
   const [agentSearch, setAgentSearch] = useState('');
   const [expandedFolders, setExpandedFolders] = useState({});
+  const [expandedCategories, setExpandedCategories] = useState({
+    'DevOps & Security': true,
+    'AI & Agentic': true,
+    'Hackathons': true,
+    'Semester': true,
+    'TA Supervision': true,
+    'XR & Games': true,
+  });
   const activeProject = selectedScope === 'about' ? null : PROJECTS.find((p) => p.id === selectedScope);
   const activeIndex = selectedScope === 'about' ? 0 : PROJECTS.findIndex((p) => p.id === selectedScope) + 1;
   const activeColor = AVATAR_COLORS[Math.max(0, activeIndex) % AVATAR_COLORS.length];
@@ -153,6 +161,19 @@ export function AgentChatView({
       (p) => p.title.toLowerCase().includes(q) || p.category.toLowerCase().includes(q)
     );
   }, [agentSearch, publicProjects]);
+
+  const groupedProjects = useMemo(() => {
+    const groups = new Map();
+    filteredProjects.forEach((p, idx) => {
+      if (!groups.has(p.category)) groups.set(p.category, []);
+      groups.get(p.category).push({ project: p, idx });
+    });
+    return Array.from(groups.entries());
+  }, [filteredProjects]);
+
+  const toggleCategory = (cat) => {
+    setExpandedCategories((prev) => ({ ...prev, [cat]: !prev[cat] }));
+  };
 
   const treeNodes = useMemo(() => {
     const raw =
@@ -216,33 +237,60 @@ export function AgentChatView({
               </div>
             </button>
 
-            {filteredProjects.map((project, idx) => {
-              const active = selectedScope === project.id;
-              const color = AVATAR_COLORS[(idx + 1) % AVATAR_COLORS.length];
+            {groupedProjects.map(([category, items]) => {
+              const isOpen = agentSearch.trim() ? true : !!expandedCategories[category];
               return (
-                <button
-                  key={project.id}
-                  type="button"
-                  onClick={() => setSelectedScope(project.id)}
-                  className={`flex w-full items-center gap-2.5 rounded-xl px-2.5 py-2 text-left transition-colors ${
-                    active
-                      ? 'bg-white shadow-2xs ring-1 ring-zinc-200'
-                      : 'hover:bg-zinc-200/50'
-                  }`}
-                >
-                  <AgentAvatar color={color} size={28} />
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-center gap-1">
-                      <p className="truncate text-xs font-semibold text-zinc-900">
-                        {project.title}
-                      </p>
-                      {project.isPrivateClient && (
-                        <Lock className="h-2.5 w-2.5 shrink-0 text-zinc-400" />
+                <div key={category} className="pt-1">
+                  <button
+                    type="button"
+                    onClick={() => toggleCategory(category)}
+                    className="flex w-full items-center justify-between rounded-lg px-2 py-1.5 text-left text-[10px] font-semibold uppercase tracking-wider text-zinc-500 transition-colors hover:bg-zinc-200/50 hover:text-zinc-900"
+                  >
+                    <span className="flex items-center gap-1.5">
+                      {isOpen ? (
+                        <ChevronDown className="h-3 w-3 text-zinc-400" />
+                      ) : (
+                        <ChevronRight className="h-3 w-3 text-zinc-400" />
                       )}
+                      <span>{category}</span>
+                    </span>
+                    <span className="font-mono text-[10px] text-zinc-400">{items.length}</span>
+                  </button>
+
+                  {isOpen && (
+                    <div className="mt-0.5 space-y-0.5 pl-2">
+                      {items.map(({ project, idx }) => {
+                        const active = selectedScope === project.id;
+                        const color = AVATAR_COLORS[(idx + 1) % AVATAR_COLORS.length];
+                        return (
+                          <button
+                            key={project.id}
+                            type="button"
+                            onClick={() => setSelectedScope(project.id)}
+                            className={`flex w-full items-center gap-2.5 rounded-xl px-2.5 py-2 text-left transition-colors ${
+                              active
+                                ? 'bg-white shadow-2xs ring-1 ring-zinc-200'
+                                : 'hover:bg-zinc-200/50'
+                            }`}
+                          >
+                            <AgentAvatar color={color} size={26} />
+                            <div className="min-w-0 flex-1">
+                              <div className="flex items-center gap-1">
+                                <p className="truncate text-xs font-semibold text-zinc-900">
+                                  {project.title}
+                                </p>
+                                {project.isPrivateClient && (
+                                  <Lock className="h-2.5 w-2.5 shrink-0 text-zinc-400" />
+                                )}
+                              </div>
+                              <p className="truncate text-[10px] text-zinc-500">{project.roleType}</p>
+                            </div>
+                          </button>
+                        );
+                      })}
                     </div>
-                    <p className="truncate text-[11px] text-zinc-500">{project.category}</p>
-                  </div>
-                </button>
+                  )}
+                </div>
               );
             })}
           </div>
