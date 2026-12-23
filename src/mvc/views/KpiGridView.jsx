@@ -3,17 +3,17 @@ import { ArrowUpRight, TrendingUp, X } from 'lucide-react';
 import { CLIENT_REVENUE_BREAKDOWN, CLIENT_TIMELINE, KPIS } from '../models/portfolioModel';
 
 const KPI_COLORS = {
-  revenue: { badge: 'bg-lime-100 text-lime-800', bar: 'bg-lime-500' },
-  students: { badge: 'bg-blue-100 text-blue-800', bar: 'bg-blue-500' },
-  contributions: { badge: 'bg-violet-100 text-violet-800', bar: 'bg-violet-500' },
-  awards: { badge: 'bg-amber-100 text-amber-800', bar: 'bg-amber-500' },
+  revenue: { badge: 'bg-sky-50 text-sky-700', bar: 'bg-sky-500' },
+  students: { badge: 'bg-zinc-100 text-zinc-800', bar: 'bg-zinc-950' },
+  contributions: { badge: 'bg-violet-50 text-violet-700', bar: 'bg-violet-600' },
+  awards: { badge: 'bg-emerald-50 text-emerald-700', bar: 'bg-emerald-600' },
 };
 
 const STACK_DISTRIBUTION = [
-  { label: 'Full Stack & Web', count: 10, color: '#2563eb' },
-  { label: 'AI, ML & Agentic', count: 8, color: '#8b5cf6' },
-  { label: 'DevOps & Security', count: 4, color: '#84cc16' },
-  { label: 'XR & Unity 3D', count: 3, color: '#f59e0b' },
+  { label: 'Full Stack & Web', count: 10, color: '#09090b' },
+  { label: 'AI, ML & Agentic', count: 8, color: '#0ea5e9' },
+  { label: 'DevOps & Security', count: 4, color: '#7c3aed' },
+  { label: 'XR & Unity 3D', count: 3, color: '#10b981' },
 ];
 
 export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
@@ -240,7 +240,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                 <p className="text-xs font-medium text-zinc-500">Freelance Revenue by Engagement</p>
                 <div className="mt-1 flex items-center gap-2">
                   <span className="text-xl font-bold text-zinc-950">US$1,500+</span>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-lime-100 px-2 py-0.5 font-mono text-[10px] font-semibold text-lime-800">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-sky-50 px-2 py-0.5 font-mono text-[10px] font-semibold text-sky-700">
                     <TrendingUp className="h-3 w-3" />
                     9 US Engagements
                   </span>
@@ -271,7 +271,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                     </span>
                     <div
                       style={{ height: `${heightPct}%` }}
-                      className="w-full rounded-t-lg bg-lime-400 transition-all group-hover:bg-lime-500"
+                      className="w-full rounded-t-lg bg-zinc-900 transition-all group-hover:bg-sky-500"
                     />
                     <span className="w-full truncate text-center text-[10px] font-medium text-zinc-500">
                       {shortName}
@@ -357,8 +357,8 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                     </div>
                     <p className="text-[11px] text-zinc-500">{item.scope}</p>
                   </div>
-                  <span className="rounded-md bg-lime-50 px-2 py-0.5 font-mono font-semibold text-lime-800">
-                    ${item.amount}
+                  <span className="rounded-md bg-zinc-100 px-2 py-0.5 font-mono font-semibold text-zinc-950">
+                    US${item.amount}
                   </span>
                 </div>
               ))}
