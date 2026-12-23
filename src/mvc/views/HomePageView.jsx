@@ -16,7 +16,7 @@ export function HomePageView({ onNavigate }) {
     <div className="relative flex min-h-screen flex-col justify-between bg-white px-6 py-8 text-zinc-950 sm:px-10 sm:py-10">
       <div className="flex items-start justify-between gap-4">
         <div className="space-y-4">
-          <p className="max-w-xs text-sm font-medium leading-snug tracking-tight text-zinc-950 sm:text-base">
+          <p className="max-w-sm text-base font-semibold leading-snug tracking-tight text-zinc-950 sm:text-xl">
             Not just code, production systems.
             <br />
             Full Stack, DevOps &amp; Agentic AI.
@@ -49,8 +49,8 @@ export function HomePageView({ onNavigate }) {
         </button>
       </div>
 
-      <div className="my-auto py-8">
-        <h1 className="select-none text-center font-extrabold uppercase leading-[0.85] tracking-[-0.055em] text-zinc-950 text-[18vw] sm:text-[15.5vw]">
+      <div className="my-auto py-4">
+        <h1 className="select-none text-center font-extrabold uppercase leading-[0.8] tracking-[-0.06em] text-zinc-950 text-[22vw] sm:text-[21vw]">
           AHMAD.
         </h1>
         <div className="mt-6 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
