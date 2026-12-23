@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+﻿import { useRef, useState } from 'react';
 import { AGENT_MODELS } from '../models/agentModel';
 import { PROJECTS } from '../models/projectsModel';
 import { PROFILE, EXPERIENCE, RESEARCH, SKILLS, CLIENT_REVENUE_BREAKDOWN } from '../models/portfolioModel';
@@ -13,7 +13,7 @@ function buildLocalFallback(question, scopeId, modelId) {
     const project = PROJECTS.find((p) => p.id === scopeId);
     if (project) {
       const privacyNote = project.isPrivateClient
-        ? '\n\nNote: This is a private client engagement — source code and internal configs are protected and excluded from model training.'
+        ? '\n\nNote: This is a private client engagement: source code and internal configs are protected and excluded from model training.'
         : '';
       return `[Local Preview · ${modelLabel}]\n\n**${project.title}** (${project.roleType})\n${project.summary}\n\n**Architecture:** ${project.architecture}\n**Stack:** ${project.tags.join(', ')}\n**Key Outcomes:**\n${project.highlights.map((h) => `• ${h}`).join('\n')}${privacyNote}`;
     }
@@ -32,7 +32,7 @@ function buildLocalFallback(question, scopeId, modelId) {
     return `[Local Preview · ${modelLabel}]\n\n**${RESEARCH.title}** (${RESEARCH.status})\n${RESEARCH.summary}`;
   }
 
-  return `[Local Preview · ${modelLabel}]\n\n**${PROFILE.name}** — ${PROFILE.title} (${PROFILE.subtitle}).\n${PROFILE.intro}\n\n**Core Skills:** ${SKILLS.map((s) => `${s.group}: ${s.items.slice(0, 5).join(', ')}`).join(' | ')}\n\nConfigure \`VITE_AGENT_API_URL\` to connect to the live Modal + Cloudflare Worker backend.`;
+  return `[Local Preview · ${modelLabel}]\n\n**${PROFILE.name}**: ${PROFILE.title} (${PROFILE.subtitle}).\n${PROFILE.intro}\n\n**Core Skills:** ${SKILLS.map((s) => `${s.group}: ${s.items.slice(0, 5).join(', ')}`).join(' | ')}\n\nConfigure \`VITE_AGENT_API_URL\` to connect to the live Modal + Cloudflare Worker backend.`;
 }
 
 export function useAgentController() {

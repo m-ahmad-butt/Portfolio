@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+﻿import { useMemo, useState } from 'react';
 import { ArrowUpRight, Maximize2, X } from 'lucide-react';
 import { PROJECTS } from '../models/projectsModel';
 
@@ -11,13 +11,13 @@ const DEMO_GROUPS = [
   },
   {
     id: 'park-planet',
-    title: 'Park Planet — US Storefront',
+    title: 'Park Planet: US Storefront',
     category: 'Client Work',
     images: [{ src: '/demos/park-planet.png', label: 'Storefront' }],
   },
   {
     id: 'us-peptide-suite',
-    title: 'Vytal Peptides — Storefront',
+    title: 'Vytal Peptides: Storefront',
     category: 'Client Work',
     images: [
       { src: '/demos/vytal-2.png', label: 'Home' },
@@ -27,13 +27,13 @@ const DEMO_GROUPS = [
   {
     id: 'us-peptide-suite-toppeak',
     projectId: 'us-peptide-suite',
-    title: 'Top Peak Bio — Storefront',
+    title: 'Top Peak Bio: Storefront',
     category: 'Client Work',
     images: [{ src: '/demos/toppeak.png', label: 'Storefront' }],
   },
   {
     id: 'judgex',
-    title: 'JudgeX — Multi-Agent Hackathon Judging',
+    title: 'JudgeX: Multi-Agent Hackathon Judging',
     category: 'AI & Agentic',
     images: [
       { src: '/demos/JUDGEX-1.png', label: 'Dashboard' },
@@ -43,7 +43,7 @@ const DEMO_GROUPS = [
   },
   {
     id: 'swe-agents',
-    title: 'SWE Agents — Multi-Agent SDLC',
+    title: 'SWE Agents: Multi-Agent SDLC',
     category: 'AI & Agentic',
     images: [
       { src: '/demos/potfolio-01.png', label: 'View 1' },
@@ -53,7 +53,7 @@ const DEMO_GROUPS = [
   },
   {
     id: 'ai-wrapped',
-    title: 'AI Wrapped — Prompt Recap',
+    title: 'AI Wrapped: Prompt Recap',
     category: 'AI & Agentic',
     images: [{ src: '/demos/ai-wrapped.png', label: 'Recap' }],
   },
@@ -65,25 +65,25 @@ const DEMO_GROUPS = [
   },
   {
     id: 'mbti-co',
-    title: 'MBTI Co. — WhatsApp Personality',
+    title: 'MBTI Co.: WhatsApp Personality',
     category: 'AI & Agentic',
     images: [{ src: '/demos/mbti-co.png', label: 'Timeline' }],
   },
   {
     id: 'uncooked',
-    title: 'UnCooked — AWS 2-AZ Microservices',
+    title: 'UnCooked: AWS 2-AZ Microservices',
     category: 'DevOps & Security',
     images: [{ src: '/demos/uncooked.png', label: 'Live App' }],
   },
   {
     id: 'veto',
-    title: 'VETO: WP Spectra — Security Scanner',
+    title: 'VETO: WP Spectra: Security Scanner',
     category: 'DevOps & Security',
     images: [{ src: '/demos/vetoimage.png', label: 'Report' }],
   },
   {
     id: 'no-cap',
-    title: 'No Cap — Coursework Evaluation',
+    title: 'No Cap: Coursework Evaluation',
     category: 'TA Supervision',
     images: [
       { src: '/demos/nocap-v2.jpeg', label: 'v2 Portal' },
@@ -92,13 +92,13 @@ const DEMO_GROUPS = [
   },
   {
     id: 'awaz-e-khidmat',
-    title: 'Awaz-e-Khidmat — Urdu Edge AI',
+    title: 'Awaz-e-Khidmat: Urdu Edge AI',
     category: 'Hackathons',
     images: [{ src: '/demos/awaz-e-khidmat.png', label: 'Mobile UI' }],
   },
   {
     id: 'car-pooling',
-    title: 'FAST Car Pooling — Microservices',
+    title: 'FAST Car Pooling: Microservices',
     category: 'Semester',
     images: [{ src: '/demos/car-pooling.png', label: 'App' }],
   },
@@ -110,25 +110,25 @@ const DEMO_GROUPS = [
   },
   {
     id: 'quizify',
-    title: 'Quizify — Spring Boot Platform',
+    title: 'Quizify: Spring Boot Platform',
     category: 'Semester',
     images: [{ src: '/demos/quizify.jpg', label: 'Quiz UI' }],
   },
   {
     id: 'logisim',
-    title: 'LogiSim — Logic Circuit Simulator',
+    title: 'LogiSim: Logic Circuit Simulator',
     category: 'Semester',
     images: [{ src: '/demos/logisim.png', label: 'Circuit' }],
   },
   {
     id: 'codigram',
-    title: 'Codigram — JavaFX UML & ERD',
+    title: 'Codigram: JavaFX UML & ERD',
     category: 'Semester',
     images: [{ src: '/demos/codigram.png', label: 'Diagrammer' }],
   },
   {
     id: 'coal-ping-pong',
-    title: 'COAL Ping Pong — 8088 Assembly',
+    title: 'COAL Ping Pong: 8088 Assembly',
     category: 'Semester',
     images: [{ src: '/demos/ping-pong.gif', label: 'Gameplay' }],
   },
@@ -193,7 +193,7 @@ export function DemosGalleryView({ onSelectProject }) {
                 type="button"
                 onClick={() =>
                   setLightbox({
-                    title: `${group.title} — ${currentImg.label}`,
+                    title: `${group.title}: ${currentImg.label}`,
                     category: group.category,
                     src: currentImg.src,
                   })

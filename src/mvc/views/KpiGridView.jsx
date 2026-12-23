@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { ArrowUpRight, TrendingUp, X } from 'lucide-react';
 import { CLIENT_REVENUE_BREAKDOWN, CLIENT_TIMELINE, KPIS } from '../models/portfolioModel';
 
@@ -114,7 +114,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
               </div>
               <div>
                 <p className="text-[11px] font-medium text-zinc-500">Period</p>
-                <p className="mt-0.5 text-sm font-bold text-zinc-950">Jun – Nov 2026</p>
+                <p className="mt-0.5 text-sm font-bold text-zinc-950">Jun to Nov 2026</p>
               </div>
             </div>
 
@@ -268,7 +268,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
           <div className="mt-3 flex items-center justify-center gap-6 text-[11px] text-zinc-500">
             <span className="inline-flex items-center gap-2">
               <span className="h-0.5 w-4 bg-sky-500" />
-              <span>Jun – Nov 2026 Delivery</span>
+              <span>Jun to Nov 2026 Delivery</span>
             </span>
             <span className="inline-flex items-center gap-2">
               <span className="h-0.5 w-4 border-t-2 border-dashed border-slate-400" />

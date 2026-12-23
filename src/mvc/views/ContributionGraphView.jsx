@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+﻿import { useMemo, useState } from 'react';
 import { ArrowUpRight, GitCommitHorizontal } from 'lucide-react';
 import calendarData from '../../data/githubContributions.json';
 
@@ -39,7 +39,7 @@ export function ContributionGraphView() {
               </span>
               <div>
                 <h2 className="text-sm font-semibold text-zinc-950">
-                  Contributions this year —{' '}
+                  Contributions this year: {' '}
                   <span className="font-mono text-violet-700">{total.toLocaleString()}</span>
                 </h2>
                 <p className="text-xs text-zinc-500">

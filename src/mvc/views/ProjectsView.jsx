@@ -1,4 +1,4 @@
-import { ArrowUpRight, Bot, GitBranch, Lock, Search, Sparkles } from 'lucide-react';
+﻿import { ArrowUpRight, Bot, GitBranch, Lock, Search, Sparkles } from 'lucide-react';
 import { TA_ORG_REPOS } from '../models/projectsModel';
 
 export function ProjectsView({
@@ -176,7 +176,7 @@ export function ProjectsView({
                 </span>
                 <div>
                   <h3 className="text-sm font-bold text-zinc-950">
-                    SCD-5B-9A Organization — Supervised Student Repositories ({TA_ORG_REPOS.length})
+                    SCD-5B-9A Organization: Supervised Student Repositories ({TA_ORG_REPOS.length})
                   </h3>
                   <p className="text-xs text-zinc-500">
                     Software Construction &amp; Development (FAST NUCES Lahore) · Evaluated via No Cap

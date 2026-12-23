@@ -1,4 +1,4 @@
-export const PROFILE = {
+﻿export const PROFILE = {
   name: 'Muhammad Ahmad Butt',
   handle: 'm-ahmad-butt',
   title: 'Associate Software Engineer',
@@ -13,7 +13,7 @@ export const PROFILE = {
   education: {
     degree: 'BS Software Engineering',
     institution: 'FAST NUCES Lahore',
-    period: 'Aug 2023 – Present',
+    period: 'Aug 2023 to Present',
     cgpa: '3.1',
   },
   socials: [
@@ -75,7 +75,7 @@ export const CLIENT_TIMELINE = [
   { date: 'Jun 12', label: 'Municipal Lien (Kickoff)', revenue: 110, baseline: 60 },
   { date: 'Jul 04', label: 'Municipal Lien (Phase 2)', revenue: 120, baseline: 95 },
   { date: 'Jul 21', label: 'Prime Peptide Sample Fixes', revenue: 40, baseline: 80 },
-  { date: 'Aug 08', label: 'Accelpeptides (Aug 8–9)', revenue: 40, baseline: 110 },
+  { date: 'Aug 08', label: 'Accelpeptides (Aug 8 to 9)', revenue: 40, baseline: 110 },
   { date: 'Aug 18', label: 'Municipal Final + NuvuScience + Vytal', revenue: 260, baseline: 140 },
   { date: 'Sep 05', label: 'Pilar Coffee + Thrive Biologic + African', revenue: 220, baseline: 190 },
   { date: 'Sep 22', label: 'Top Peak Bio + Park Planet + Nuvu', revenue: 240, baseline: 210 },
@@ -85,9 +85,9 @@ export const CLIENT_TIMELINE = [
 
 export const EXPERIENCE = [
   {
-    role: 'Teaching Assistant — Software Construction & Development',
+    role: 'Teaching Assistant: Software Construction & Development',
     org: 'FAST NUCES Lahore (SCD-5B-9A)',
-    period: 'Aug 2026 – Present',
+    period: 'Aug 2026 to Present',
     points: [
       'Built and deployed No Cap (no-cap.duckdns.org) to evaluate coursework and manage marks for up to 40 students.',
       'Integrated multi-agent code quality review, test case generation, GitHub analysis, and voice-based proposal approval via Uplift AI and Groq.',
@@ -97,7 +97,7 @@ export const EXPERIENCE = [
   {
     role: 'Freelance Software Engineer',
     org: 'Independent · US Clients',
-    period: 'Jun 2026 – Present',
+    period: 'Jun 2026 to Present',
     points: [
       'Delivered US$1,500+ across web, WordPress, Shopify, DevOps, and full-stack projects for US-based clients.',
       'Architected and delivered the Municipal Lien Search platform end-to-end for Magnolia Research Group.',
@@ -107,7 +107,7 @@ export const EXPERIENCE = [
   {
     role: 'XR Developer Intern',
     org: 'EggyStudio',
-    period: 'Jun 2025 – Aug 2025',
+    period: 'Jun 2025 to Aug 2025',
     points: [
       'Shipped 2+ features per week for Android and Meta Quest 3 AR/VR applications using Unity and C#.',
       'Implemented ARCore plane detection, Vuforia image tracking, and VR interaction flows.',
@@ -125,17 +125,17 @@ export const RESEARCH = {
 
 export const ACHIEVEMENTS = [
   {
-    title: '3rd Place — COMSATS Technoverse 5.0 Web Hackathon',
+    title: '3rd Place: COMSATS Technoverse 5.0 Web Hackathon',
     meta: 'Web Engineering · National Competition',
     image: null,
   },
   {
-    title: '3rd Place — UCP TAAKRA Web Hackathon',
+    title: '3rd Place: UCP TAAKRA Web Hackathon',
     meta: 'Led team of 3 · Verified by competition judge',
     image: '/ucp.jpeg',
   },
   {
-    title: '2nd Place — Riphah RC3 Speed Programming',
+    title: '2nd Place: Riphah RC3 Speed Programming',
     meta: 'Competitive Programming · 2025 Archive',
     image: '/riphah.jpeg',
   },
