@@ -4,6 +4,7 @@ import { EditorialHeaderView } from './mvc/views/EditorialHeaderView';
 import { HomePageView } from './mvc/views/HomePageView';
 import { KpiGridView } from './mvc/views/KpiGridView';
 import { ContributionGraphView } from './mvc/views/ContributionGraphView';
+import { DemosGalleryView } from './mvc/views/DemosGalleryView';
 import { ProjectsView } from './mvc/views/ProjectsView';
 import { ProjectDrawerView } from './mvc/views/ProjectDrawerView';
 import { ExperienceSkillsView } from './mvc/views/ExperienceSkillsView';
@@ -42,6 +43,10 @@ export default function App() {
             />
             <ContributionGraphView />
           </>
+        )}
+
+        {portfolio.activePage === 'demos' && (
+          <DemosGalleryView onSelectProject={portfolio.setActiveProject} />
         )}
 
         {portfolio.activePage === 'projects' && (

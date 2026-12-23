@@ -5,6 +5,7 @@ import { PROFILE } from '../models/portfolioModel';
 const MENU_LINKS = [
   { id: 'home', label: 'Home' },
   { id: 'kpis', label: 'Client' },
+  { id: 'demos', label: 'Demos' },
   { id: 'projects', label: 'Projects' },
   { id: 'ta-org', label: 'TA-Organization' },
   { id: 'experience', label: 'Experience & Skills' },
