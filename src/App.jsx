@@ -1,6 +1,6 @@
 import { usePortfolioController } from './mvc/controllers/usePortfolioController';
 import { useAgentController } from './mvc/controllers/useAgentController';
-import { SidebarView } from './mvc/views/SidebarView';
+import { EditorialHeaderView } from './mvc/views/EditorialHeaderView';
 import { HomePageView } from './mvc/views/HomePageView';
 import { KpiGridView } from './mvc/views/KpiGridView';
 import { ContributionGraphView } from './mvc/views/ContributionGraphView';
@@ -8,6 +8,7 @@ import { ProjectsView } from './mvc/views/ProjectsView';
 import { ProjectDrawerView } from './mvc/views/ProjectDrawerView';
 import { ExperienceSkillsView } from './mvc/views/ExperienceSkillsView';
 import { AgentChatView } from './mvc/views/AgentChatView';
+import { FooterView } from './mvc/views/FooterView';
 
 export default function App() {
   const portfolio = usePortfolioController();
@@ -20,11 +21,11 @@ export default function App() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-zinc-50/40 text-zinc-950 lg:flex-row">
+    <div className="flex min-h-screen flex-col bg-white text-zinc-950">
       {portfolio.activePage !== 'home' && (
-        <SidebarView
+        <EditorialHeaderView
           activePage={portfolio.activePage}
-          setActivePage={portfolio.setActivePage}
+          onNavigate={portfolio.setActivePage}
         />
       )}
 
@@ -61,6 +62,8 @@ export default function App() {
 
         {portfolio.activePage === 'agent' && <AgentChatView {...agent} />}
       </main>
+
+      {portfolio.activePage !== 'home' && <FooterView />}
 
       <ProjectDrawerView
         project={portfolio.activeProject}

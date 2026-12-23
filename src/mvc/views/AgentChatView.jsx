@@ -52,11 +52,11 @@ export function AgentChatView({
   }, [agentSearch]);
 
   return (
-    <section className="mx-auto flex h-[calc(100vh-2rem)] max-w-6xl flex-col px-4 py-4 sm:px-6">
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+    <section className="mx-auto flex h-[calc(100vh-9.5rem)] max-w-6xl flex-col bg-white px-6 py-6 sm:px-10">
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h1 className="text-xl font-bold tracking-tight text-zinc-950">
-            Portfolio AI Agent Workspace
+          <h1 className="text-2xl font-extrabold tracking-tight text-zinc-950 sm:text-3xl">
+            AI Portfolio Agent
           </h1>
         </div>
 

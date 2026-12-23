@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowUpRight, BarChart3, TrendingUp, X } from 'lucide-react';
+import { ArrowUpRight, TrendingUp, X } from 'lucide-react';
 import { CLIENT_REVENUE_BREAKDOWN, KPIS } from '../models/portfolioModel';
 
 const KPI_COLORS = {
@@ -22,19 +22,21 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
   const totalStack = STACK_DISTRIBUTION.reduce((acc, s) => acc + s.count, 0);
 
   return (
-    <section id="kpis" className="border-b border-zinc-200 bg-zinc-50/70">
-      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-        <div className="mb-5 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <BarChart3 className="h-4 w-4 text-blue-600" />
-            <h2 className="text-sm font-semibold uppercase tracking-wider text-zinc-900">
-              Engineering & Delivery Dashboard
-            </h2>
+    <section id="kpis" className="border-b border-zinc-200 bg-white">
+      <div className="mx-auto max-w-6xl px-6 py-10 sm:px-10">
+        <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-400">
+              Telemetry &amp; Delivery
+            </p>
+            <h1 className="mt-1 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
+              KPIs &amp; Revenue Analytics
+            </h1>
           </div>
           <button
             type="button"
             onClick={() => setShowRevenueModal(true)}
-            className="text-xs font-medium text-blue-600 underline underline-offset-4 transition-colors hover:text-blue-800"
+            className="rounded-full bg-zinc-950 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-zinc-800"
           >
             View Client Revenue Ledger
           </button>

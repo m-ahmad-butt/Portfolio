@@ -13,16 +13,16 @@ export function ProjectsView({
   onAskAboutProject,
 }) {
   return (
-    <section id="projects" className="border-b border-zinc-200 bg-zinc-50/40">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <section id="projects" className="border-b border-zinc-200 bg-white">
+      <div className="mx-auto max-w-6xl px-6 py-10 sm:px-10">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-500">
+            <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-400">
               Engineering Catalog
             </p>
-            <h2 className="mt-1 text-2xl font-bold tracking-tight text-zinc-950">
-              Projects, Systems & Case Studies
-            </h2>
+            <h1 className="mt-1 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
+              Projects, Systems &amp; TA Org
+            </h1>
           </div>
 
           <div className="relative w-full sm:w-72">
