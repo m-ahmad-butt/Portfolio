@@ -19,25 +19,18 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const handleHomeSearch = (query) => {
-    portfolio.setSearchQuery(query);
-    portfolio.setSelectedCategory('All');
-    portfolio.setActivePage('projects');
-  };
-
   return (
     <div className="flex min-h-screen flex-col bg-zinc-50/40 text-zinc-950 lg:flex-row">
-      <SidebarView
-        activePage={portfolio.activePage}
-        setActivePage={portfolio.setActivePage}
-      />
+      {portfolio.activePage !== 'home' && (
+        <SidebarView
+          activePage={portfolio.activePage}
+          setActivePage={portfolio.setActivePage}
+        />
+      )}
 
       <main className="min-w-0 flex-1">
         {portfolio.activePage === 'home' && (
-          <HomePageView
-            onNavigate={portfolio.setActivePage}
-            onSearchProjects={handleHomeSearch}
-          />
+          <HomePageView onNavigate={portfolio.setActivePage} />
         )}
 
         {portfolio.activePage === 'kpis' && (
