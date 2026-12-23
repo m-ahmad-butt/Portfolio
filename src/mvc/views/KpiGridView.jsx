@@ -126,26 +126,45 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
           </div>
 
           <div className="mt-5 grid grid-cols-1 items-center gap-6 lg:grid-cols-12">
-            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:col-span-4 lg:grid-cols-2">
-              {CLIENT_REVENUE_BREAKDOWN.map((item) => (
-                <button
-                  key={item.client}
-                  type="button"
-                  onClick={() => setShowRevenueModal(true)}
-                  className="flex flex-col justify-between rounded-xl border border-zinc-200 bg-zinc-50/60 p-3 text-left transition-colors hover:border-zinc-950 hover:bg-white"
-                >
-                  <span className="truncate text-[11px] font-medium text-zinc-600">
-                    {item.client}
-                  </span>
-                  <span className="mt-1 font-mono text-sm font-bold text-zinc-950">
-                    US${item.amount}
-                  </span>
-                </button>
-              ))}
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:col-span-5 lg:grid-cols-3">
+              {CLIENT_REVENUE_BREAKDOWN.map((item) => {
+                const keyword = item.client.split(' ')[0].toLowerCase();
+                const isMatched =
+                  hoveredClient?.client === item.client ||
+                  (hoveredPoint &&
+                    (hoveredPoint.label.toLowerCase().includes(keyword) ||
+                      (keyword === 'additional' &&
+                        hoveredPoint.label.toLowerCase().includes('prime'))));
+                return (
+                  <button
+                    key={item.client}
+                    type="button"
+                    onMouseEnter={() => setHoveredClient(item)}
+                    onMouseLeave={() => setHoveredClient(null)}
+                    onClick={() => setShowRevenueModal(true)}
+                    className={`flex flex-col justify-between rounded-xl border p-3 text-left transition-all ${
+                      isMatched
+                        ? 'border-zinc-950 bg-zinc-950 text-white shadow-sm'
+                        : 'border-zinc-200 bg-zinc-50/60 text-zinc-950 hover:border-zinc-950 hover:bg-white'
+                    }`}
+                  >
+                    <span
+                      className={`truncate text-[11px] font-medium ${
+                        isMatched ? 'text-zinc-300' : 'text-zinc-600'
+                      }`}
+                    >
+                      {item.client}
+                    </span>
+                    <span className="mt-1 font-mono text-sm font-bold">
+                      US${item.amount}
+                    </span>
+                  </button>
+                );
+              })}
             </div>
 
-            <div className="w-full overflow-x-auto lg:col-span-8">
-              <svg viewBox={`0 0 ${chartW} ${chartH + 24}`} className="h-56 w-full min-w-[540px]">
+            <div className="w-full overflow-x-auto lg:col-span-7">
+              <svg viewBox={`0 0 ${chartW} ${chartH + 24}`} className="h-56 w-full">
               {[0, 100, 200, 300].map((val) => {
                 const y = chartH - padY - (val / maxRev) * (chartH - padY * 2);
                 return (
@@ -181,7 +200,12 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
               />
 
               {primaryPts.map((pt) => {
-                const isHovered = hoveredPoint?.date === pt.date;
+                const clientMatch =
+                  hoveredClient &&
+                  (pt.label.toLowerCase().includes(hoveredClient.client.split(' ')[0].toLowerCase()) ||
+                    (hoveredClient.client.startsWith('Additional') &&
+                      pt.label.toLowerCase().includes('prime')));
+                const isHovered = hoveredPoint?.date === pt.date || clientMatch;
                 const tooltipX = Math.min(Math.max(pt.x, 105), chartW - 105);
                 const tooltipY = Math.max(pt.y - 34, 8);
                 return (
