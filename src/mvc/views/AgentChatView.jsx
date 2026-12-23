@@ -435,7 +435,7 @@ export function AgentChatView({
                 value={selectedModel}
                 onChange={(e) => setSelectedModel(e.target.value)}
                 aria-label="Select AI Model"
-                className="mt-1.5 w-full rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1.5 text-xs font-medium text-zinc-900 focus:border-blue-500 focus:outline-none"
+                className="mt-1.5 w-full rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1.5 text-xs font-medium text-zinc-900 focus:border-zinc-950 focus:outline-none"
               >
                 {models.map((m) => (
                   <option key={m.id} value={m.id}>
@@ -443,17 +443,6 @@ export function AgentChatView({
                   </option>
                 ))}
               </select>
-            </div>
-
-            <div className="border-t border-zinc-100 pt-2">
-              <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
-                Context
-              </p>
-              <p className="mt-1 line-clamp-2 text-[11px] leading-relaxed text-zinc-600">
-                {activeProject
-                  ? activeProject.summary
-                  : 'Resume, US$1,500+ freelance delivery, TA work & public repos.'}
-              </p>
             </div>
           </div>
 
