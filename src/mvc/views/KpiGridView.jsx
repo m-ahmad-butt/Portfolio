@@ -125,8 +125,27 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
             </p>
           </div>
 
-          <div className="mt-4 w-full overflow-x-auto">
-            <svg viewBox={`0 0 ${chartW} ${chartH + 24}`} className="h-52 w-full min-w-[600px]">
+          <div className="mt-5 grid grid-cols-1 items-center gap-6 lg:grid-cols-12">
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:col-span-4 lg:grid-cols-2">
+              {CLIENT_REVENUE_BREAKDOWN.map((item) => (
+                <button
+                  key={item.client}
+                  type="button"
+                  onClick={() => setShowRevenueModal(true)}
+                  className="flex flex-col justify-between rounded-xl border border-zinc-200 bg-zinc-50/60 p-3 text-left transition-colors hover:border-zinc-950 hover:bg-white"
+                >
+                  <span className="truncate text-[11px] font-medium text-zinc-600">
+                    {item.client}
+                  </span>
+                  <span className="mt-1 font-mono text-sm font-bold text-zinc-950">
+                    US${item.amount}
+                  </span>
+                </button>
+              ))}
+            </div>
+
+            <div className="w-full overflow-x-auto lg:col-span-8">
+              <svg viewBox={`0 0 ${chartW} ${chartH + 24}`} className="h-56 w-full min-w-[540px]">
               {[0, 100, 200, 300].map((val) => {
                 const y = chartH - padY - (val / maxRev) * (chartH - padY * 2);
                 return (
@@ -219,9 +238,10 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                 );
               })}
             </svg>
+            </div>
           </div>
 
-          <div className="mt-2 flex items-center justify-center gap-6 text-[11px] text-zinc-500">
+          <div className="mt-3 flex items-center justify-center gap-6 text-[11px] text-zinc-500">
             <span className="inline-flex items-center gap-2">
               <span className="h-0.5 w-4 bg-sky-500" />
               <span>Jun – Nov 2026 Delivery</span>
