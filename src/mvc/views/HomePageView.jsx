@@ -101,9 +101,9 @@ export function HomePageView({ onNavigate }) {
           Software Engineer in {PROFILE.location} · US$1,500+ Delivered
         </p>
 
-        <div className="flex flex-wrap items-center gap-4 font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-950">
+        <div className="flex flex-nowrap items-center gap-2 overflow-x-auto whitespace-nowrap font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-950 sm:gap-4 sm:text-[11px]">
           {PROFILE.socials.slice(0, 3).map((s, idx) => (
-            <span key={s.label} className="inline-flex items-center gap-4">
+            <span key={s.label} className="inline-flex shrink-0 items-center gap-2 sm:gap-4">
               {idx > 0 && <span className="text-zinc-300">/</span>}
               <a
                 href={s.url}
@@ -119,14 +119,14 @@ export function HomePageView({ onNavigate }) {
             href="/resume.pdf"
             target="_blank"
             rel="noreferrer"
-            className="rounded-full bg-zinc-950 px-3.5 py-1 text-[10px] text-white transition-colors hover:bg-zinc-800"
+            className="shrink-0 rounded-full bg-zinc-950 px-3 py-1 text-[10px] text-white transition-colors hover:bg-zinc-800 sm:px-3.5"
           >
             RESUME
           </a>
           <button
             type="button"
             onClick={() => setSummaryOpen(true)}
-            className="rounded-full bg-zinc-950 px-3.5 py-1 text-[10px] text-white transition-colors hover:bg-zinc-800"
+            className="shrink-0 rounded-full bg-zinc-950 px-3 py-1 text-[10px] text-white transition-colors hover:bg-zinc-800 sm:px-3.5"
           >
             ME
           </button>
@@ -134,7 +134,7 @@ export function HomePageView({ onNavigate }) {
       </div>
 
       <div
-        className={`fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-zinc-950 px-6 py-8 text-white transition-transform duration-300 ease-out sm:px-10 sm:py-10 ${
+        className={`dark-scroll fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-zinc-950 px-6 py-8 text-white transition-transform duration-300 ease-out sm:px-10 sm:py-10 ${
           summaryOpen ? 'translate-x-0' : 'pointer-events-none translate-x-full'
         }`}
       >

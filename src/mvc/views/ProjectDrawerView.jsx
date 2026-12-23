@@ -15,7 +15,7 @@ export function ProjectDrawerView({ project, onClose, onAskAboutProject }) {
       onClick={onClose}
     >
       <div
-        className="flex h-full w-full max-w-2xl flex-col overflow-y-auto border-l border-zinc-800 bg-zinc-950 p-6 text-white shadow-2xl sm:p-8"
+        className="dark-scroll flex h-full w-full max-w-2xl flex-col overflow-y-auto border-l border-zinc-800 bg-zinc-950 p-6 text-white shadow-2xl sm:p-8"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between border-b border-zinc-800 pb-5">
