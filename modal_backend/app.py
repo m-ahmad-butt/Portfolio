@@ -25,7 +25,9 @@ vllm_image = (
     .pip_install(
         "vllm>=0.6.3",
         "huggingface_hub>=0.25.0",
+        "hf_transfer>=0.1.8",
     )
+    .env({"HF_HOME": "/vol/hf_cache", "HF_HUB_ENABLE_HF_TRANSFER": "1"})
     .add_local_python_source("guardrails", "knowledge_base")
 )
 
