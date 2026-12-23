@@ -1,0 +1,150 @@
+export const PROFILE = {
+  name: 'Muhammad Ahmad Butt',
+  handle: 'm-ahmad-butt',
+  title: 'Associate Software Engineer',
+  subtitle: 'Full Stack · DevOps & Cloud · Agentic AI',
+  location: 'Lahore, Pakistan',
+  email: 'm.ahmad.software.engineer@gmail.com',
+  phone: '+92 326 4616031',
+  website: 'https://www.m-ahmad-butt.me',
+  avatar: '/avatar.png',
+  intro:
+    'Software Engineering undergraduate at FAST NUCES Lahore building production web platforms, AWS/Terraform infrastructure, and multi-agent AI systems. Delivered US$1,500+ in outsourced engineering for US clients and built live coursework evaluation tooling for 40+ university students.',
+  education: {
+    degree: 'BS Software Engineering',
+    institution: 'FAST NUCES Lahore',
+    period: 'Aug 2023 – Present',
+    cgpa: '3.1',
+  },
+  socials: [
+    { label: 'GitHub', url: 'https://github.com/m-ahmad-butt' },
+    { label: 'LinkedIn', url: 'https://linkedin.com/in/m-ahmad-butt' },
+    { label: 'LeetCode', url: 'https://leetcode.com/u/A-leetcode-nerd' },
+    { label: 'Hugging Face', url: 'https://huggingface.co/m-ahmad-butt' },
+  ],
+  resumes: [
+    { label: 'General Resume', url: '/resume/web-resume.pdf' },
+    { label: 'AI / ML Resume', url: '/resume/ai-resume.pdf' },
+    { label: 'Internship Letter', url: '/resume/exp-letter.pdf' },
+  ],
+};
+
+export const KPIS = [
+  {
+    id: 'revenue',
+    label: 'Freelance Revenue',
+    value: 'US$1,500+',
+    delta: '8+ US client engagements',
+    detail: 'Full-stack builds, production bug fixes & DevOps',
+  },
+  {
+    id: 'students',
+    label: 'Students Evaluated',
+    value: '40+',
+    delta: 'FAST NUCES TA · No Cap',
+    detail: 'Live coursework grading & agentic code review',
+  },
+  {
+    id: 'contributions',
+    label: 'GitHub Contributions',
+    value: '2,689',
+    delta: 'Past 12 months',
+    detail: 'Public & private engineering repositories',
+  },
+  {
+    id: 'awards',
+    label: 'Competition Podiums',
+    value: '3× Top 3',
+    delta: '2nd RC3 · 3rd TAAKRA · 3rd Technoverse',
+    detail: 'Speed programming & web hackathons',
+  },
+];
+
+export const CLIENT_REVENUE_BREAKDOWN = [
+  { client: 'Park Planet', scope: 'Production Bugs & DevOps', amount: 400, url: 'https://park-planet-own.duckdns.org' },
+  { client: 'Municipal Lien (Magnolia)', scope: 'Complete Full-Stack Build', amount: 350, url: 'https://www.magnoliaresearchgroup.com' },
+  { client: 'Vytal Peptides', scope: 'Production Bugs & DevOps', amount: 200, url: 'https://vytal-peptides.com' },
+  { client: 'NuvuScience', scope: 'Production Bugs & DevOps', amount: 150, url: 'https://nuvuscience.com' },
+  { client: 'Thrive Biologic', scope: 'Production Bugs & DevOps', amount: 100, url: null },
+  { client: 'Shopify African', scope: 'Production Bugs & DevOps', amount: 100, url: null },
+  { client: 'Top Peak Bio', scope: 'Production Bugs & DevOps', amount: 80, url: 'https://toppeakbio.com' },
+  { client: 'Accelpeptides', scope: 'Production Bugs & DevOps', amount: 40, url: null },
+  { client: 'Additional Samples & Fixes', scope: 'Prime Peptide, Pilar Coffee & Peptide Sites', amount: 80, url: null },
+];
+
+export const EXPERIENCE = [
+  {
+    role: 'Teaching Assistant — Software Construction & Development',
+    org: 'FAST NUCES Lahore (SCD-5B-9A)',
+    period: 'Aug 2026 – Present',
+    points: [
+      'Built and deployed No Cap (no-cap.duckdns.org) to evaluate coursework and manage marks for up to 40 students.',
+      'Integrated multi-agent code quality review, test case generation, GitHub analysis, and voice-based proposal approval via Uplift AI and Groq.',
+      'Supervised student engineering teams under the SCD-5B-9A GitHub organization (FYPMatch, Java Swing/JavaFX systems).',
+    ],
+  },
+  {
+    role: 'Freelance Software Engineer',
+    org: 'Independent · US Clients',
+    period: 'Jun 2026 – Present',
+    points: [
+      'Delivered US$1,500+ across web, WordPress, Shopify, DevOps, and full-stack projects for US-based clients.',
+      'Architected and delivered the Municipal Lien Search platform end-to-end for Magnolia Research Group.',
+      'Maintained production uptime, resolved critical bugs, and handled deployment pipelines across 7+ client storefronts.',
+    ],
+  },
+  {
+    role: 'XR Developer Intern',
+    org: 'EggyStudio',
+    period: 'Jun 2025 – Aug 2025',
+    points: [
+      'Shipped 2+ features per week for Android and Meta Quest 3 AR/VR applications using Unity and C#.',
+      'Implemented ARCore plane detection, Vuforia image tracking, and VR interaction flows.',
+    ],
+  },
+];
+
+export const RESEARCH = {
+  title: 'From FLOPs to FPS: An Empirical Study of Vision Transformer Efficiency Under GPU Constraints',
+  status: 'Unpublished Manuscript · Co-author',
+  summary:
+    'Benchmarked DeiT-S and DeiT-B on Mini-ImageNet (5,000-image test set) across NVIDIA RTX 4050 and NVIDIA L4 GPUs to measure whether lower theoretical FLOPs translate into real-world FPS throughput.',
+  repoUrl: 'https://github.com/m-ahmad-butt/FLOPS-vs-FPS',
+};
+
+export const ACHIEVEMENTS = [
+  {
+    title: '3rd Place — COMSATS Technoverse 5.0 Web Hackathon',
+    meta: 'Web Engineering · National Competition',
+    image: null,
+  },
+  {
+    title: '3rd Place — UCP TAAKRA Web Hackathon',
+    meta: 'Led team of 3 · Verified by competition judge',
+    image: '/ucp.jpeg',
+  },
+  {
+    title: '2nd Place — Riphah RC3 Speed Programming',
+    meta: 'Competitive Programming · 2025 Archive',
+    image: '/riphah.jpeg',
+  },
+];
+
+export const SKILLS = [
+  {
+    group: 'Languages & Frameworks',
+    items: ['JavaScript', 'TypeScript', 'Python', 'Java', 'C++', 'C#', 'React', 'Next.js', 'Node.js', 'Express', 'FastAPI', 'Tailwind CSS'],
+  },
+  {
+    group: 'Cloud, DevOps & Security',
+    items: ['AWS', 'Terraform', 'Ansible', 'Docker', 'Kubernetes', 'GitHub Actions', 'GitLab CI', 'Argo CD', 'Cloudflare', 'Nginx', 'YARA'],
+  },
+  {
+    group: 'Data & Messaging',
+    items: ['PostgreSQL', 'MongoDB', 'Redis', 'Kafka', 'RabbitMQ', 'Supabase', 'MySQL', 'ChromaDB', 'FAISS'],
+  },
+  {
+    group: 'AI, NLP & Fine-Tuning',
+    items: ['LangChain', 'LangGraph', 'vLLM', 'QLoRA', 'Hugging Face', 'PyTorch', 'XLM-RoBERTa', 'Modal', 'RAG'],
+  },
+];
