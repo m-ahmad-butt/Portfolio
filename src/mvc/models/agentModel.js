@@ -15,10 +15,10 @@ export const AGENT_MODELS = [
   },
   {
     id: 'ahmad-3b-qlora',
-    name: 'Ahmad-3B QLoRA',
+    name: 'Qwen2.5-3B (Fine-Tuned QLoRA)',
     provider: 'Modal vLLM (Distilled)',
-    badge: 'Fine-Tuned Student',
-    description: 'Qwen2.5-3B fine-tuned via student-teacher distillation on Modal L4.',
+    badge: 'QLoRA Adapter',
+    description: 'Qwen2.5-3B-Instruct fine-tuned via student-teacher distillation on Modal L4.',
   },
 ];
 

@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { PROJECTS, PROJECT_CATEGORIES } from '../models/projectsModel';
 
 export function usePortfolioController() {
+  const [activePage, setActivePage] = useState('home');
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
   const [activeProject, setActiveProject] = useState(null);
@@ -37,6 +38,8 @@ export function usePortfolioController() {
   }, []);
 
   return {
+    activePage,
+    setActivePage,
     categories: PROJECT_CATEGORIES,
     categoryCounts,
     selectedCategory,
