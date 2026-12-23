@@ -1,5 +1,5 @@
 ﻿import { useState } from 'react';
-import { ArrowUpRight, TrendingUp, X } from 'lucide-react';
+import { TrendingUp, X } from 'lucide-react';
 import { CLIENT_REVENUE_BREAKDOWN, CLIENT_TIMELINE, KPIS } from '../models/portfolioModel';
 
 const KPI_COLORS = {
@@ -377,19 +377,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
               {CLIENT_REVENUE_BREAKDOWN.map((item) => (
                 <div key={item.client} className="flex items-center justify-between py-2.5 text-xs">
                   <div>
-                    <div className="flex items-center gap-1.5 font-medium text-zinc-900">
-                      <span>{item.client}</span>
-                      {item.url && (
-                        <a
-                          href={item.url}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="text-blue-600 hover:text-blue-800"
-                        >
-                          <ArrowUpRight className="h-3 w-3" />
-                        </a>
-                      )}
-                    </div>
+                    <p className="font-medium text-zinc-900">{item.client}</p>
                     <p className="text-[11px] text-zinc-500">{item.scope}</p>
                   </div>
                   <span className="rounded-md bg-zinc-100 px-2 py-0.5 font-mono font-semibold text-zinc-950">

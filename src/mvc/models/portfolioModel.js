@@ -17,14 +17,14 @@
     cgpa: '3.1',
   },
   socials: [
-    { label: 'GitHub', url: 'https://github.com/m-ahmad-butt' },
-    { label: 'LinkedIn', url: 'https://linkedin.com/in/m-ahmad-butt' },
-    { label: 'LeetCode', url: 'https://leetcode.com/u/A-leetcode-nerd' },
-    { label: 'Hugging Face', url: 'https://huggingface.co/m-ahmad-butt' },
+    { label: 'GitHub' },
+    { label: 'LinkedIn' },
+    { label: 'LeetCode' },
+    { label: 'Hugging Face' },
   ],
   resumes: [
-    { label: 'Resume (PDF)', url: '/resume.pdf' },
-    { label: 'Internship Letter', url: '/resume/exp-letter.pdf' },
+    { label: 'Resume (PDF)' },
+    { label: 'Internship Letter' },
   ],
 };
 
@@ -60,15 +60,15 @@ export const KPIS = [
 ];
 
 export const CLIENT_REVENUE_BREAKDOWN = [
-  { client: 'Park Planet', scope: 'Production Bugs & DevOps', amount: 400, url: 'https://park-planet-own.duckdns.org' },
-  { client: 'Municipal Lien (Magnolia)', scope: 'Complete Full-Stack Build', amount: 350, url: 'https://www.magnoliaresearchgroup.com' },
-  { client: 'Vytal Peptides', scope: 'Production Bugs & DevOps', amount: 200, url: 'https://vytal-peptides.com' },
-  { client: 'NuvuScience', scope: 'Production Bugs & DevOps', amount: 150, url: 'https://nuvuscience.com' },
-  { client: 'Thrive Biologic', scope: 'Production Bugs & DevOps', amount: 100, url: null },
-  { client: 'Shopify African', scope: 'Production Bugs & DevOps', amount: 100, url: null },
-  { client: 'Top Peak Bio', scope: 'Production Bugs & DevOps', amount: 80, url: 'https://toppeakbio.com' },
-  { client: 'Accelpeptides', scope: 'Production Bugs & DevOps', amount: 40, url: null },
-  { client: 'Additional Samples & Fixes', scope: 'Prime Peptide, Pilar Coffee & Peptide Sites', amount: 80, url: null },
+  { client: 'Park Planet', scope: 'Production Bugs & DevOps', amount: 400 },
+  { client: 'Municipal Lien (Magnolia)', scope: 'Complete Full-Stack Build', amount: 350 },
+  { client: 'Vytal Peptides', scope: 'Production Bugs & DevOps', amount: 200 },
+  { client: 'NuvuScience', scope: 'Production Bugs & DevOps', amount: 150 },
+  { client: 'Thrive Biologic', scope: 'Production Bugs & DevOps', amount: 100 },
+  { client: 'Shopify African', scope: 'Production Bugs & DevOps', amount: 100 },
+  { client: 'Top Peak Bio', scope: 'Production Bugs & DevOps', amount: 80 },
+  { client: 'Accelpeptides', scope: 'Production Bugs & DevOps', amount: 40 },
+  { client: 'Additional Samples & Fixes', scope: 'Prime Peptide, Pilar Coffee & Peptide Sites', amount: 80 },
 ];
 
 export const CLIENT_TIMELINE = [

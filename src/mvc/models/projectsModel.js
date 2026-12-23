@@ -1,4 +1,4 @@
-export const PROJECT_CATEGORIES = [
+﻿export const PROJECT_CATEGORIES = [
   'All',
   'Featured',
   'DevOps & Security',
@@ -56,7 +56,6 @@ export const PROJECTS = [
     ],
     tags: ['Next.js', 'React', 'Node.js', 'Express', 'Stripe', 'Tailwind CSS'],
     githubUrl: null,
-    liveUrl: 'https://www.magnoliaresearchgroup.com',
     demoImage: '/demos/municipal.png',
   },
   {
@@ -76,7 +75,6 @@ export const PROJECTS = [
     ],
     tags: ['PHP', 'DevOps', 'Production Support', 'Linux'],
     githubUrl: null,
-    liveUrl: 'https://park-planet-own.duckdns.org',
     demoImage: '/demos/park-planet.png',
   },
   {
@@ -96,7 +94,6 @@ export const PROJECTS = [
     ],
     tags: ['WordPress', 'Shopify', 'TypeScript', 'DevOps', 'Performance'],
     githubUrl: null,
-    liveUrl: 'https://vytal-peptides.com',
     demoImage: '/demos/vytal-2.png',
     demoImages: ['/demos/vytal-2.png', '/demos/vytal-3.png', '/demos/toppeak.png'],
   },
@@ -118,7 +115,6 @@ export const PROJECTS = [
     ],
     tags: ['TypeScript', 'Multi-Agent AI', 'Browser Automation', 'Full Stack'],
     githubUrl: 'https://github.com/m-ahmad-butt/JudgeX',
-    liveUrl: null,
     proposalUrl: '/judgex-proposal.pdf',
     demoImage: '/demos/JUDGEX-1.png',
     demoImages: ['/demos/JUDGEX-1.png', '/demos/JUDGEX-2.png', '/demos/JUDEGX-3.png'],
@@ -140,7 +136,6 @@ export const PROJECTS = [
     ],
     tags: ['Python', 'LangGraph', 'LangChain', 'FastAPI', 'ChromaDB', 'React'],
     githubUrl: 'https://github.com/m-ahmad-butt/SWE-Agents',
-    liveUrl: null,
     demoImage: '/demos/potfolio-01.png',
     demoImages: ['/demos/potfolio-01.png', '/demos/portfolio-2.png', '/demos/portfolio-3.png'],
   },
@@ -162,7 +157,6 @@ export const PROJECTS = [
     ],
     tags: ['AWS', 'Terraform', 'Ansible', 'Docker', 'GitHub Actions', 'Microservices'],
     githubUrl: 'https://github.com/m-ahmad-butt/UnCooked',
-    liveUrl: null,
     demoImage: '/demos/uncooked.png',
   },
   {
@@ -183,7 +177,6 @@ export const PROJECTS = [
     ],
     tags: ['PHP', 'YARA', 'Docker', 'Security', 'Static Analysis', 'Sandbox'],
     githubUrl: 'https://github.com/m-ahmad-butt/VETO',
-    liveUrl: null,
     demoImage: '/demos/vetoimage.png',
   },
   {
@@ -204,7 +197,6 @@ export const PROJECTS = [
     ],
     tags: ['TypeScript', 'Groq', 'Uplift AI', 'GitHub API', 'Agentic AI'],
     githubUrl: 'https://github.com/m-ahmad-butt/no-cap',
-    liveUrl: 'https://no-cap.duckdns.org',
     demoImage: '/demos/nocap-v2.jpeg',
     demoImages: ['/demos/nocap-v2.jpeg', '/demos/nocap.jpeg'],
   },
@@ -226,7 +218,6 @@ export const PROJECTS = [
     ],
     tags: ['PyTorch', 'Vision Transformers', 'DeiT', 'NVIDIA L4', 'Benchmarking'],
     githubUrl: 'https://github.com/m-ahmad-butt/FLOPS-vs-FPS',
-    liveUrl: null,
     demoImage: null,
   },
   {
@@ -245,7 +236,6 @@ export const PROJECTS = [
     ],
     tags: ['Python', 'Analytics', 'JSON', 'Web UI'],
     githubUrl: 'https://github.com/m-ahmad-butt/ai-wrapped',
-    liveUrl: null,
     demoImage: '/demos/ai-wrapped.png',
   },
   {
@@ -264,7 +254,6 @@ export const PROJECTS = [
     ],
     tags: ['Qwen2.5', 'QLoRA', 'Unsloth', 'FastAPI', 'Edge-TTS'],
     githubUrl: 'https://github.com/m-ahmad-butt/Captain-Co',
-    liveUrl: 'https://m-ahmad-butt-cricket-commentary.hf.space/format',
     demoImage: '/demos/captain-co.png',
   },
   {
@@ -283,7 +272,6 @@ export const PROJECTS = [
     ],
     tags: ['XLM-RoBERTa', 'PyTorch', 'PEFT', 'NLP', 'Python'],
     githubUrl: 'https://github.com/m-ahmad-butt/MBTI-Co.',
-    liveUrl: null,
     demoImage: '/demos/mbti-co.png',
   },
   {
@@ -302,7 +290,6 @@ export const PROJECTS = [
     ],
     tags: ['Qwen3 1.7B', 'GGUF', 'Android', 'OCR', 'Urdu NLP'],
     githubUrl: 'https://github.com/A-noob-in-Coding/Qwen-Hackathon',
-    liveUrl: null,
     demoImage: '/demos/awaz-e-khidmat.png',
   },
   {
@@ -321,7 +308,6 @@ export const PROJECTS = [
     ],
     tags: ['LangGraph', 'FAISS', 'Groq', 'Tavily', 'HuggingFace'],
     githubUrl: 'https://github.com/m-ahmad-butt/Agentic-Ai',
-    liveUrl: null,
     demoImage: null,
   },
   {
@@ -339,7 +325,6 @@ export const PROJECTS = [
     ],
     tags: ['TensorFlow', 'Keras', 'MobileNetV2', 'OpenCV', 'CLAHE'],
     githubUrl: 'https://github.com/m-ahmad-butt/DM-Pneumonia-Detection',
-    liveUrl: null,
     demoImage: null,
   },
   {
@@ -357,7 +342,6 @@ export const PROJECTS = [
     ],
     tags: ['JavaScript', 'Microservices', 'Agentic AI', 'Node.js'],
     githubUrl: 'https://github.com/m-ahmad-butt/FairGig',
-    liveUrl: null,
     demoImage: null,
   },
   {
@@ -373,7 +357,6 @@ export const PROJECTS = [
     highlights: ['Shipped end-to-end working product in under 5 hours'],
     tags: ['JavaScript', 'React', 'Node.js', 'Hackathon'],
     githubUrl: 'https://github.com/m-ahmad-butt/cega-web',
-    liveUrl: null,
     demoImage: null,
   },
   {
@@ -389,7 +372,6 @@ export const PROJECTS = [
     highlights: ['AI-assisted pricing and physical stall mapping'],
     tags: ['React', 'Tailwind CSS', 'Supabase', 'Gemini AI', 'Node.js'],
     githubUrl: 'https://github.com/m-ahmad-butt/web-hackathon',
-    liveUrl: null,
     demoImage: null,
   },
   {
@@ -405,7 +387,6 @@ export const PROJECTS = [
     highlights: ['Event-driven microservices with Kafka and containerized deployment'],
     tags: ['Microservices', 'Kafka', 'Eureka', 'Docker', 'AWS', 'Express'],
     githubUrl: 'https://github.com/m-ahmad-butt/Car-Pooling',
-    liveUrl: null,
     demoImage: '/demos/car-pooling.png',
   },
   {
@@ -421,7 +402,6 @@ export const PROJECTS = [
     highlights: ['Polyglot persistence (PostgreSQL + MongoDB) with S3 asset storage'],
     tags: ['Express', 'Kafka', 'AWS S3', 'PostgreSQL', 'MongoDB'],
     githubUrl: 'https://github.com/Ali-xyed/FAST-Ex',
-    liveUrl: null,
     demoImage: null,
   },
   {
@@ -437,7 +417,6 @@ export const PROJECTS = [
     highlights: ['Automated job scraping and local LLM skill-gap analysis'],
     tags: ['Ollama', 'Microservices', 'Kafka', 'Selenium', 'Express'],
     githubUrl: 'https://github.com/NU-Projects/Apex',
-    liveUrl: null,
     demoImage: '/demos/apex.png',
   },
   {
@@ -453,7 +432,6 @@ export const PROJECTS = [
     highlights: ['Clean layered Java architecture applying GoF design patterns'],
     tags: ['Spring Boot', 'Java', 'React', 'Vite'],
     githubUrl: 'https://github.com/NU-Projects/Quizify',
-    liveUrl: null,
     demoImage: '/demos/quizify.jpg',
   },
   {
@@ -472,7 +450,6 @@ export const PROJECTS = [
     ],
     tags: ['Java', 'JavaFX', 'Hibernate', 'MySQL', 'Code Review'],
     githubUrl: 'https://github.com/SCD-5B-9A',
-    liveUrl: null,
     demoImage: null,
   },
   {
@@ -490,7 +467,6 @@ export const PROJECTS = [
     ],
     tags: ['Java', 'Swing', 'Maven', 'JUnit'],
     githubUrl: 'https://github.com/m-ahmad-butt/LogiSim',
-    liveUrl: null,
     demoImage: '/demos/logisim.png',
   },
   {
@@ -508,7 +484,6 @@ export const PROJECTS = [
     ],
     tags: ['Java', 'JavaFX', 'Maven', 'Gemini API'],
     githubUrl: 'https://github.com/m-ahmad-butt/Codigram',
-    liveUrl: null,
     demoImage: '/demos/codigram.png',
   },
   {
@@ -526,7 +501,6 @@ export const PROJECTS = [
     ],
     tags: ['8088 Assembly', 'x86', 'DOSBox', 'Text Mode'],
     githubUrl: 'https://github.com/m-ahmad-butt/COAL-PING-PONG',
-    liveUrl: null,
     demoImage: '/demos/ping-pong.gif',
   },
   {
@@ -545,7 +519,6 @@ export const PROJECTS = [
     ],
     tags: ['Unity', 'C#', 'ARCore', 'Meta Quest 3', 'Vuforia', 'AR Foundation'],
     githubUrl: 'https://github.com/m-ahmad-butt/Virtual-Reality',
-    liveUrl: null,
     demoImage: null,
   },
 ];

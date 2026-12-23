@@ -132,18 +132,6 @@ export function ProjectDrawerView({ project, onClose, onAskAboutProject }) {
             </a>
           )}
 
-          {project.liveUrl && (
-            <a
-              href={project.liveUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-300 px-3.5 py-2.5 text-xs font-medium text-zinc-900 hover:bg-zinc-50"
-            >
-              <span>Live Site</span>
-              <ArrowUpRight className="h-3.5 w-3.5" />
-            </a>
-          )}
-
           {project.proposalUrl && (
             <a
               href={project.proposalUrl}
