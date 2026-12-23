@@ -2,51 +2,152 @@ import { useMemo, useState } from 'react';
 import { ArrowUpRight, Maximize2, X } from 'lucide-react';
 import { PROJECTS } from '../models/projectsModel';
 
-const ALL_DEMO_ASSETS = [
-  { src: '/demos/municipal.png', title: 'Municipal Lien Search App', category: 'Client Work', projectId: 'municipal-lien' },
-  { src: '/demos/park-planet.png', title: 'Park Planet — US Storefront', category: 'Client Work', projectId: 'park-planet' },
-  { src: '/demos/vytal-2.png', title: 'Vytal Peptides — Storefront', category: 'Client Work', projectId: 'us-peptide-suite' },
-  { src: '/demos/vytal-3.png', title: 'Vytal Peptides — Product Catalog', category: 'Client Work', projectId: 'us-peptide-suite' },
-  { src: '/demos/toppeak.png', title: 'Top Peak Bio — Storefront', category: 'Client Work', projectId: 'us-peptide-suite' },
-  { src: '/demos/JUDGEX-1.png', title: 'JudgeX — Multi-Agent Dashboard', category: 'AI & Agentic', projectId: 'judgex' },
-  { src: '/demos/JUDGEX-2.png', title: 'JudgeX — Evaluation Pipeline', category: 'AI & Agentic', projectId: 'judgex' },
-  { src: '/demos/JUDEGX-3.png', title: 'JudgeX — Verification & Scoring', category: 'AI & Agentic', projectId: 'judgex' },
-  { src: '/demos/potfolio-01.png', title: 'SWE Agents — SDLC View 1', category: 'AI & Agentic', projectId: 'swe-agents' },
-  { src: '/demos/portfolio-2.png', title: 'SWE Agents — SDLC View 2', category: 'AI & Agentic', projectId: 'swe-agents' },
-  { src: '/demos/portfolio-3.png', title: 'SWE Agents — SDLC View 3', category: 'AI & Agentic', projectId: 'swe-agents' },
-  { src: '/demos/ai-wrapped.png', title: 'AI Wrapped — Prompt Recap', category: 'AI & Agentic', projectId: 'ai-wrapped' },
-  { src: '/demos/captain-co.png', title: 'AI Cricket Commentary (Captain-Co)', category: 'AI & Agentic', projectId: 'captain-co' },
-  { src: '/demos/mbti-co.png', title: 'MBTI Co. — WhatsApp Personality', category: 'AI & Agentic', projectId: 'mbti-co' },
-  { src: '/demos/uncooked.png', title: 'UnCooked — AWS 2-AZ Microservices', category: 'DevOps & Security', projectId: 'uncooked' },
-  { src: '/demos/vetoimage.png', title: 'VETO: WP Spectra — Security Scanner', category: 'DevOps & Security', projectId: 'veto' },
-  { src: '/demos/nocap-v2.jpeg', title: 'No Cap — Coursework Evaluation v2', category: 'TA Supervision', projectId: 'no-cap' },
-  { src: '/demos/nocap.jpeg', title: 'No Cap — Grading Portal', category: 'TA Supervision', projectId: 'no-cap' },
-  { src: '/demos/awaz-e-khidmat.png', title: 'Awaz-e-Khidmat — Urdu Edge AI', category: 'Hackathons', projectId: 'awaz-e-khidmat' },
-  { src: '/demos/car-pooling.png', title: 'FAST Car Pooling — Microservices', category: 'Semester', projectId: 'car-pooling' },
-  { src: '/demos/apex.png', title: 'Apex Career Assistant', category: 'Semester', projectId: 'apex' },
-  { src: '/demos/quizify.jpg', title: 'Quizify — Spring Boot Platform', category: 'Semester', projectId: 'quizify' },
-  { src: '/demos/logisim.png', title: 'LogiSim — Logic Circuit Simulator', category: 'Semester', projectId: 'logisim' },
-  { src: '/demos/codigram.png', title: 'Codigram — JavaFX UML & ERD', category: 'Semester', projectId: 'codigram' },
-  { src: '/demos/ping-pong.gif', title: 'COAL Ping Pong — 8088 Assembly', category: 'Semester', projectId: 'coal-ping-pong' },
+const DEMO_GROUPS = [
+  {
+    id: 'municipal-lien',
+    title: 'Municipal Lien Search App',
+    category: 'Client Work',
+    images: [{ src: '/demos/municipal.png', label: 'Dashboard' }],
+  },
+  {
+    id: 'park-planet',
+    title: 'Park Planet — US Storefront',
+    category: 'Client Work',
+    images: [{ src: '/demos/park-planet.png', label: 'Storefront' }],
+  },
+  {
+    id: 'us-peptide-suite',
+    title: 'US E-Commerce & Peptide Storefronts',
+    category: 'Client Work',
+    images: [
+      { src: '/demos/vytal-2.png', label: 'Vytal Peptides' },
+      { src: '/demos/vytal-3.png', label: 'Vytal Catalog' },
+      { src: '/demos/toppeak.png', label: 'Top Peak Bio' },
+    ],
+  },
+  {
+    id: 'judgex',
+    title: 'JudgeX — Multi-Agent Hackathon Judging',
+    category: 'AI & Agentic',
+    images: [
+      { src: '/demos/JUDGEX-1.png', label: 'Dashboard' },
+      { src: '/demos/JUDGEX-2.png', label: 'Pipeline' },
+      { src: '/demos/JUDEGX-3.png', label: 'Verification' },
+    ],
+  },
+  {
+    id: 'swe-agents',
+    title: 'SWE Agents — Multi-Agent SDLC',
+    category: 'AI & Agentic',
+    images: [
+      { src: '/demos/potfolio-01.png', label: 'View 1' },
+      { src: '/demos/portfolio-2.png', label: 'View 2' },
+      { src: '/demos/portfolio-3.png', label: 'View 3' },
+    ],
+  },
+  {
+    id: 'ai-wrapped',
+    title: 'AI Wrapped — Prompt Recap',
+    category: 'AI & Agentic',
+    images: [{ src: '/demos/ai-wrapped.png', label: 'Recap' }],
+  },
+  {
+    id: 'captain-co',
+    title: 'AI Cricket Commentary (Captain-Co)',
+    category: 'AI & Agentic',
+    images: [{ src: '/demos/captain-co.png', label: 'Generator' }],
+  },
+  {
+    id: 'mbti-co',
+    title: 'MBTI Co. — WhatsApp Personality',
+    category: 'AI & Agentic',
+    images: [{ src: '/demos/mbti-co.png', label: 'Timeline' }],
+  },
+  {
+    id: 'uncooked',
+    title: 'UnCooked — AWS 2-AZ Microservices',
+    category: 'DevOps & Security',
+    images: [{ src: '/demos/uncooked.png', label: 'Live App' }],
+  },
+  {
+    id: 'veto',
+    title: 'VETO: WP Spectra — Security Scanner',
+    category: 'DevOps & Security',
+    images: [{ src: '/demos/vetoimage.png', label: 'Report' }],
+  },
+  {
+    id: 'no-cap',
+    title: 'No Cap — Coursework Evaluation',
+    category: 'TA Supervision',
+    images: [
+      { src: '/demos/nocap-v2.jpeg', label: 'v2 Portal' },
+      { src: '/demos/nocap.jpeg', label: 'Grading View' },
+    ],
+  },
+  {
+    id: 'awaz-e-khidmat',
+    title: 'Awaz-e-Khidmat — Urdu Edge AI',
+    category: 'Hackathons',
+    images: [{ src: '/demos/awaz-e-khidmat.png', label: 'Mobile UI' }],
+  },
+  {
+    id: 'car-pooling',
+    title: 'FAST Car Pooling — Microservices',
+    category: 'Semester',
+    images: [{ src: '/demos/car-pooling.png', label: 'App' }],
+  },
+  {
+    id: 'apex',
+    title: 'Apex Career Assistant',
+    category: 'Semester',
+    images: [{ src: '/demos/apex.png', label: 'Roadmap' }],
+  },
+  {
+    id: 'quizify',
+    title: 'Quizify — Spring Boot Platform',
+    category: 'Semester',
+    images: [{ src: '/demos/quizify.jpg', label: 'Quiz UI' }],
+  },
+  {
+    id: 'logisim',
+    title: 'LogiSim — Logic Circuit Simulator',
+    category: 'Semester',
+    images: [{ src: '/demos/logisim.png', label: 'Circuit' }],
+  },
+  {
+    id: 'codigram',
+    title: 'Codigram — JavaFX UML & ERD',
+    category: 'Semester',
+    images: [{ src: '/demos/codigram.png', label: 'Diagrammer' }],
+  },
+  {
+    id: 'coal-ping-pong',
+    title: 'COAL Ping Pong — 8088 Assembly',
+    category: 'Semester',
+    images: [{ src: '/demos/ping-pong.gif', label: 'Gameplay' }],
+  },
 ];
 
-const DEMO_FILTERS = ['All', 'DevOps & Security', 'AI & Agentic', 'Client Work', 'TA Supervision', 'Hackathons', 'Semester'];
+const DEMO_FILTERS = ['All', 'Client Work', 'AI & Agentic', 'DevOps & Security', 'TA Supervision', 'Hackathons', 'Semester'];
 
 export function DemosGalleryView({ onSelectProject }) {
   const [filter, setFilter] = useState('All');
+  const [activeIndices, setActiveIndices] = useState({});
   const [lightbox, setLightbox] = useState(null);
 
   const visible = useMemo(() => {
-    if (filter === 'All') return ALL_DEMO_ASSETS;
-    return ALL_DEMO_ASSETS.filter((d) => d.category === filter);
+    if (filter === 'All') return DEMO_GROUPS;
+    return DEMO_GROUPS.filter((d) => d.category === filter);
   }, [filter]);
+
+  const totalCaptures = DEMO_GROUPS.reduce((sum, g) => sum + g.images.length, 0);
 
   return (
     <section className="w-full bg-white px-6 py-10 sm:px-10">
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
           <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-400">
-            Visual Showcase · {ALL_DEMO_ASSETS.length} Captures
+            Visual Showcase · {DEMO_GROUPS.length} Projects · {totalCaptures} Captures
           </p>
           <h1 className="mt-1 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
             Demos &amp; Screenshots
@@ -71,22 +172,31 @@ export function DemosGalleryView({ onSelectProject }) {
         </div>
       </div>
 
-      <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-        {visible.map((item) => {
-          const project = PROJECTS.find((p) => p.id === item.projectId);
+      <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {visible.map((group) => {
+          const project = PROJECTS.find((p) => p.id === group.id);
+          const currentIdx = activeIndices[group.id] || 0;
+          const currentImg = group.images[currentIdx] || group.images[0];
+
           return (
             <article
-              key={item.src}
+              key={group.id}
               className="group flex flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-all hover:border-zinc-950 hover:shadow-sm"
             >
               <button
                 type="button"
-                onClick={() => setLightbox(item)}
+                onClick={() =>
+                  setLightbox({
+                    title: `${group.title} — ${currentImg.label}`,
+                    category: group.category,
+                    src: currentImg.src,
+                  })
+                }
                 className="relative aspect-video w-full overflow-hidden bg-zinc-100 text-left"
               >
                 <img
-                  src={item.src}
-                  alt={item.title}
+                  src={currentImg.src}
+                  alt={`${group.title} ${currentImg.label}`}
                   loading="lazy"
                   className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
                 />
@@ -95,12 +205,42 @@ export function DemosGalleryView({ onSelectProject }) {
                 </span>
               </button>
 
+              {group.images.length > 1 && (
+                <div className="grid grid-cols-3 gap-1.5 border-t border-zinc-100 bg-zinc-50 p-2">
+                  {group.images.map((img, idx) => (
+                    <button
+                      key={img.src}
+                      type="button"
+                      onClick={() =>
+                        setActiveIndices((prev) => ({ ...prev, [group.id]: idx }))
+                      }
+                      className={`overflow-hidden rounded-lg border transition-all ${
+                        idx === currentIdx
+                          ? 'border-zinc-950 ring-1 ring-zinc-950'
+                          : 'border-zinc-200 opacity-70 hover:opacity-100'
+                      }`}
+                    >
+                      <img
+                        src={img.src}
+                        alt={img.label}
+                        className="aspect-video w-full object-cover object-top"
+                      />
+                    </button>
+                  ))}
+                </div>
+              )}
+
               <div className="flex flex-1 flex-col justify-between p-4">
                 <div>
-                  <span className="rounded border border-zinc-200 bg-zinc-50 px-2 py-0.5 font-mono text-[10px] text-zinc-600">
-                    {item.category}
-                  </span>
-                  <h2 className="mt-2 text-xs font-bold text-zinc-950">{item.title}</h2>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="rounded border border-zinc-200 bg-zinc-50 px-2 py-0.5 font-mono text-[10px] text-zinc-600">
+                      {group.category}
+                    </span>
+                    <span className="font-mono text-[10px] text-zinc-400">
+                      {group.images.length} {group.images.length === 1 ? 'capture' : 'captures'}
+                    </span>
+                  </div>
+                  <h2 className="mt-2 text-sm font-bold text-zinc-950">{group.title}</h2>
                 </div>
 
                 {project && (
