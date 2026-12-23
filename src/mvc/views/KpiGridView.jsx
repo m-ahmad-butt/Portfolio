@@ -161,31 +161,63 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
                 strokeLinecap="round"
               />
 
-              {primaryPts.map((pt) => (
-                <g key={pt.date}>
-                  <circle
-                    cx={pt.x}
-                    cy={pt.y}
-                    r={hoveredPoint?.date === pt.date ? 5 : 3}
-                    fill="#0ea5e9"
-                    stroke="#ffffff"
-                    strokeWidth="1.5"
-                    className="cursor-pointer transition-all"
+              {primaryPts.map((pt) => {
+                const isHovered = hoveredPoint?.date === pt.date;
+                const tooltipX = Math.min(Math.max(pt.x, 95), chartW - 95);
+                const tooltipY = Math.max(pt.y - 34, 8);
+                return (
+                  <g
+                    key={pt.date}
+                    className="cursor-pointer"
                     onMouseEnter={() => setHoveredPoint(pt)}
                     onMouseLeave={() => setHoveredPoint(null)}
-                  />
-                  <text
-                    x={pt.x}
-                    y={chartH + 14}
-                    textAnchor="middle"
-                    fontSize="10"
-                    fill="#71717a"
-                    fontFamily="monospace"
                   >
-                    {pt.date}
-                  </text>
-                </g>
-              ))}
+                    <circle cx={pt.x} cy={pt.y} r="14" fill="transparent" />
+                    <circle
+                      cx={pt.x}
+                      cy={pt.y}
+                      r={isHovered ? 5.5 : 3.5}
+                      fill="#0ea5e9"
+                      stroke="#ffffff"
+                      strokeWidth="1.75"
+                    />
+                    {isHovered && (
+                      <g>
+                        <rect
+                          x={tooltipX - 88}
+                          y={tooltipY}
+                          width="176"
+                          height="24"
+                          rx="6"
+                          fill="#09090b"
+                        />
+                        <text
+                          x={tooltipX}
+                          y={tooltipY + 15}
+                          textAnchor="middle"
+                          fontSize="10"
+                          fontWeight="600"
+                          fill="#ffffff"
+                          fontFamily="monospace"
+                        >
+                          {`${pt.date} · $${pt.revenue} · ${pt.label.split(' ')[0]}`}
+                        </text>
+                      </g>
+                    )}
+                    <text
+                      x={pt.x}
+                      y={chartH + 14}
+                      textAnchor="middle"
+                      fontSize="10"
+                      fill={isHovered ? '#09090b' : '#71717a'}
+                      fontWeight={isHovered ? '700' : '400'}
+                      fontFamily="monospace"
+                    >
+                      {pt.date}
+                    </text>
+                  </g>
+                );
+              })}
             </svg>
           </div>
 
