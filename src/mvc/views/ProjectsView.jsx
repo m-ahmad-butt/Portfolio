@@ -1,4 +1,5 @@
-import { ArrowUpRight, Bot, Lock, Search, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Bot, GitBranch, Lock, Search, Sparkles } from 'lucide-react';
+import { TA_ORG_REPOS } from '../models/projectsModel';
 
 export function ProjectsView({
   categories,
@@ -163,6 +164,68 @@ export function ProjectsView({
         {filteredProjects.length === 0 && (
           <div className="mt-8 rounded-xl border border-dashed border-zinc-300 bg-white p-8 text-center text-xs text-zinc-500">
             No projects match your current filter. Clear the search or select another category.
+          </div>
+        )}
+
+        {selectedCategory === 'TA Supervision' && (
+          <div className="mt-8 rounded-2xl border border-zinc-200 bg-white p-6 shadow-2xs">
+            <div className="flex flex-col justify-between gap-2 border-b border-zinc-200 pb-4 sm:flex-row sm:items-center">
+              <div className="flex items-center gap-2.5">
+                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-50 text-blue-600">
+                  <GitBranch className="h-4 w-4" />
+                </span>
+                <div>
+                  <h3 className="text-sm font-bold text-zinc-950">
+                    SCD-5B-9A Organization — Supervised Student Repositories ({TA_ORG_REPOS.length})
+                  </h3>
+                  <p className="text-xs text-zinc-500">
+                    Software Construction &amp; Development (FAST NUCES Lahore) · Evaluated via No Cap
+                  </p>
+                </div>
+              </div>
+              <a
+                href="https://github.com/SCD-5B-9A"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 self-start rounded-lg border border-zinc-200 px-3 py-1.5 text-xs font-medium text-zinc-700 hover:border-blue-400 hover:text-blue-700"
+              >
+                <span>github.com/SCD-5B-9A</span>
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+            </div>
+
+            <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {TA_ORG_REPOS.map((repo) => (
+                <div
+                  key={repo.name}
+                  className="flex flex-col justify-between rounded-xl border border-zinc-200 bg-zinc-50/60 p-4 transition-colors hover:border-zinc-400 hover:bg-white"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="truncate font-mono text-xs font-semibold text-zinc-950">
+                        {repo.name}
+                      </span>
+                      <span className="shrink-0 rounded border border-zinc-200 bg-white px-1.5 py-0.5 font-mono text-[10px] text-zinc-500">
+                        {repo.private ? 'Private' : 'Public'}
+                      </span>
+                    </div>
+                    <p className="mt-2 text-xs leading-relaxed text-zinc-600">{repo.description}</p>
+                  </div>
+                  <div className="mt-3 flex items-center justify-between border-t border-zinc-200/70 pt-2.5 text-[11px]">
+                    <span className="font-mono text-zinc-500">{repo.language || 'Java'}</span>
+                    <a
+                      href={repo.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1 font-medium text-blue-600 hover:text-blue-800"
+                    >
+                      <span>Repo</span>
+                      <ArrowUpRight className="h-3 w-3" />
+                    </a>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         )}
       </div>

@@ -5,8 +5,35 @@ export const PROJECT_CATEGORIES = [
   'AI & Agentic',
   'Client Work',
   'Hackathons',
-  'Semester & TA',
+  'Semester',
+  'TA Supervision',
   'XR & Games',
+];
+
+export const TA_ORG_REPOS = [
+  { name: 'G13-FYPMatch', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/G13-FYPMatch', description: 'FYP supervisor matching and supervision system built with Java, JavaFX, Hibernate and MySQL.' },
+  { name: 'Group10-Hackmate', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/Group10-Hackmate', description: 'JavaFX desktop app for running hackathons fairly: communities, teams, GitHub-verified submissions, criteria-based judging, disputes and audit log (Hibernate + JDBC + H2).' },
+  { name: 'G01-Viscera', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/G01-Viscera', description: 'Turn-based stealth roguelike in Java 21 & JavaFX featuring host possession, unreliable belief maps, caught-lie deduction, and deterministic 64-bit seeded replays.' },
+  { name: 'ParaLives', language: 'Java', private: false, url: 'https://github.com/SCD-5B-9A/ParaLives', description: 'Co-op 2D Game Made in Java.' },
+  { name: 'Blockedexe', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/Blockedexe', description: 'BLOCKED.exe - Block Burst puzzle game in Java Swing (SCD Assignment 2).' },
+  { name: 'blocked-scd-a2', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/blocked-scd-a2', description: 'Block Blast-inspired desktop puzzle game in Java (Swing + Java 2D) with Classic and Time Attack modes.' },
+  { name: 'blockblast', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/blockblast', description: 'Block Blast style puzzle game in Java Swing with Classic and Time Attack modes.' },
+  { name: 'BlockBusterGame', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/BlockBusterGame', description: 'Clone of Block Buster Game Made in Java using Java Swing.' },
+  { name: 'G05-FleetOps', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/G05-FleetOps', description: 'Fleet operations management system (SCD course project).' },
+  { name: 'G11-FairGig', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/G11-FairGig', description: 'FairGig marketplace system (SCD course project).' },
+  { name: 'G02-Jobie', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/G02-Jobie', description: 'Jobie career & hiring platform (SCD course project).' },
+  { name: 'G07-P', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/G07-P', description: 'Group 07 Software Construction & Development project.' },
+  { name: 'G08-P', language: 'Java', private: false, url: 'https://github.com/SCD-5B-9A/G08-P', description: 'Group 08 Software Construction & Development project.' },
+  { name: 'G12-P', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/G12-P', description: 'Group 12 Software Construction & Development project.' },
+  { name: 'POS_SYSTEM', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/POS_SYSTEM', description: 'Point of Sale desktop management system.' },
+  { name: 'BlockBurst', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/BlockBurst', description: 'Block Burst Java Swing puzzle game (SCD Assignment 2).' },
+  { name: 'block-burst-challenge', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/block-burst-challenge', description: 'Block Burst Challenge Java Swing game (SCD Assignment 2).' },
+  { name: 'blocked-exe', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/blocked-exe', description: 'Blocked.exe Java Swing game (SCD Assignment 2).' },
+  { name: 'F26_SCD_Assignment-2', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/F26_SCD_Assignment-2', description: 'Fall 2026 SCD Assignment 2 Java Swing submission.' },
+  { name: 'SCD_Assignment2', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/SCD_Assignment2', description: 'SCD Assignment 2 Java Swing submission.' },
+  { name: 'SCD-Assignment-2', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/SCD-Assignment-2', description: 'SCD Assignment 2 Java Swing submission.' },
+  { name: 'SCD-ASS-2', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/SCD-ASS-2', description: 'SCD Assignment 2 Java Swing submission.' },
+  { name: 'scd-a2', language: 'Java', private: true, url: 'https://github.com/SCD-5B-9A/scd-a2', description: 'SCD Assignment 2 Java Swing submission.' },
 ];
 
 export const PROJECTS = [
@@ -76,7 +103,7 @@ export const PROJECTS = [
   {
     id: 'no-cap',
     title: 'No Cap',
-    category: 'Semester & TA',
+    category: 'TA Supervision',
     featured: true,
     isPrivateClient: false,
     roleType: 'FAST NUCES TA Platform',
@@ -363,7 +390,7 @@ export const PROJECTS = [
   {
     id: 'car-pooling',
     title: 'FAST Car Pooling',
-    category: 'Semester & TA',
+    category: 'Semester',
     featured: false,
     isPrivateClient: false,
     roleType: 'Microservices Semester Project',
@@ -379,7 +406,7 @@ export const PROJECTS = [
   {
     id: 'fast-ex',
     title: 'FAST Ex Marketplace',
-    category: 'Semester & TA',
+    category: 'Semester',
     featured: false,
     isPrivateClient: false,
     roleType: 'Event-Driven Marketplace',
@@ -395,7 +422,7 @@ export const PROJECTS = [
   {
     id: 'apex',
     title: 'Apex Career Assistant',
-    category: 'Semester & TA',
+    category: 'Semester',
     featured: false,
     isPrivateClient: false,
     roleType: 'AI Career Microservices',
@@ -411,7 +438,7 @@ export const PROJECTS = [
   {
     id: 'quizify',
     title: 'Quizify',
-    category: 'Semester & TA',
+    category: 'Semester',
     featured: false,
     isPrivateClient: false,
     roleType: 'Spring Boot & GoF Patterns',
@@ -427,7 +454,7 @@ export const PROJECTS = [
   {
     id: 'scd-ta-org',
     title: 'SCD-5B-9A TA Supervision',
-    category: 'Semester & TA',
+    category: 'TA Supervision',
     featured: false,
     isPrivateClient: false,
     roleType: 'Teaching Assistant · Org Lead',
@@ -446,7 +473,7 @@ export const PROJECTS = [
   {
     id: 'logisim',
     title: 'LogiSim',
-    category: 'Semester & TA',
+    category: 'Semester',
     featured: false,
     isPrivateClient: false,
     roleType: 'Desktop Engineering Tool',
@@ -464,7 +491,7 @@ export const PROJECTS = [
   {
     id: 'codigram',
     title: 'Codigram',
-    category: 'Semester & TA',
+    category: 'Semester',
     featured: false,
     isPrivateClient: false,
     roleType: 'UML & ERD Modeling Tool',
@@ -482,7 +509,7 @@ export const PROJECTS = [
   {
     id: 'coal-ping-pong',
     title: 'COAL Ping Pong (8088 Assembly)',
-    category: 'Semester & TA',
+    category: 'Semester',
     featured: false,
     isPrivateClient: false,
     roleType: 'Low-Level Systems · 3★',
