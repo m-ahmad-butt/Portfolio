@@ -55,22 +55,13 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
   return (
     <section id="kpis" className="border-b border-zinc-200 bg-white">
       <div className="w-full px-6 py-10 sm:px-10">
-        <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-400">
-              Telemetry &amp; Delivery
-            </p>
-            <h1 className="mt-1 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
-              Client &amp; Revenue Analytics
-            </h1>
-          </div>
-          <button
-            type="button"
-            onClick={() => setShowRevenueModal(true)}
-            className="rounded-full bg-zinc-950 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-zinc-800"
-          >
-            View Client Revenue Ledger
-          </button>
+        <div className="mb-6">
+          <p className="font-mono text-[11px] uppercase tracking-widest text-zinc-400">
+            Telemetry &amp; Delivery
+          </p>
+          <h1 className="mt-1 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
+            Client &amp; Revenue Analytics
+          </h1>
         </div>
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
