@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ArrowUpRight, TrendingUp, X } from 'lucide-react';
-import { CLIENT_REVENUE_BREAKDOWN, KPIS } from '../models/portfolioModel';
+import { CLIENT_REVENUE_BREAKDOWN, CLIENT_TIMELINE, KPIS } from '../models/portfolioModel';
 
 const KPI_COLORS = {
   revenue: { badge: 'bg-lime-100 text-lime-800', bar: 'bg-lime-500' },
@@ -18,8 +18,39 @@ const STACK_DISTRIBUTION = [
 
 export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
   const [hoveredClient, setHoveredClient] = useState(null);
+  const [hoveredPoint, setHoveredPoint] = useState(null);
   const maxAmount = Math.max(...CLIENT_REVENUE_BREAKDOWN.map((c) => c.amount));
   const totalStack = STACK_DISTRIBUTION.reduce((acc, s) => acc + s.count, 0);
+
+  const chartW = 760;
+  const chartH = 190;
+  const padX = 24;
+  const padY = 20;
+  const maxRev = 300;
+
+  const toPoints = (key) =>
+    CLIENT_TIMELINE.map((pt, idx) => {
+      const x = padX + (idx / (CLIENT_TIMELINE.length - 1)) * (chartW - padX * 2);
+      const y = chartH - padY - (pt[key] / maxRev) * (chartH - padY * 2);
+      return { x, y, ...pt };
+    });
+
+  const buildSmoothPath = (pts) => {
+    if (pts.length === 0) return '';
+    let d = `M ${pts[0].x} ${pts[0].y}`;
+    for (let i = 0; i < pts.length - 1; i++) {
+      const p0 = pts[i];
+      const p1 = pts[i + 1];
+      const cx = (p0.x + p1.x) / 2;
+      d += ` C ${cx} ${p0.y}, ${cx} ${p1.y}, ${p1.x} ${p1.y}`;
+    }
+    return d;
+  };
+
+  const primaryPts = toPoints('revenue');
+  const baselinePts = toPoints('baseline');
+  const primaryPath = buildSmoothPath(primaryPts);
+  const baselinePath = buildSmoothPath(baselinePts);
 
   return (
     <section id="kpis" className="border-b border-zinc-200 bg-white">
@@ -68,6 +99,106 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
               </div>
             );
           })}
+        </div>
+
+        <div className="mt-6 rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs">
+          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-zinc-100 pb-4">
+            <div className="flex flex-wrap items-center gap-6">
+              <div className="rounded-xl bg-zinc-100 px-3.5 py-2">
+                <p className="text-[11px] font-medium text-zinc-500">Client Revenue</p>
+                <p className="mt-0.5 text-sm font-bold text-zinc-950">US$1,500+</p>
+              </div>
+              <div>
+                <p className="text-[11px] font-medium text-zinc-500">Engagements</p>
+                <p className="mt-0.5 text-sm font-bold text-zinc-950">9</p>
+              </div>
+              <div>
+                <p className="text-[11px] font-medium text-zinc-500">Period</p>
+                <p className="mt-0.5 text-sm font-bold text-zinc-950">Jun – Nov 2026</p>
+              </div>
+            </div>
+
+            <p className="font-mono text-[11px] text-zinc-500">
+              {hoveredPoint
+                ? `${hoveredPoint.date} · ${hoveredPoint.label} ($${hoveredPoint.revenue})`
+                : 'Hover timeline points to inspect client delivery'}
+            </p>
+          </div>
+
+          <div className="mt-4 w-full overflow-x-auto">
+            <svg viewBox={`0 0 ${chartW} ${chartH + 24}`} className="h-52 w-full min-w-[600px]">
+              {[0, 100, 200, 300].map((val) => {
+                const y = chartH - padY - (val / maxRev) * (chartH - padY * 2);
+                return (
+                  <g key={val}>
+                    <line
+                      x1={padX}
+                      y1={y}
+                      x2={chartW - padX}
+                      y2={y}
+                      stroke="#f4f4f5"
+                      strokeWidth="1"
+                    />
+                    <text x="2" y={y + 3} fontSize="10" fill="#a1a1aa" fontFamily="monospace">
+                      ${val}
+                    </text>
+                  </g>
+                );
+              })}
+
+              <path
+                d={baselinePath}
+                fill="none"
+                stroke="#94a3b8"
+                strokeWidth="1.75"
+                strokeDasharray="3 4"
+              />
+              <path
+                d={primaryPath}
+                fill="none"
+                stroke="#0ea5e9"
+                strokeWidth="2.5"
+                strokeLinecap="round"
+              />
+
+              {primaryPts.map((pt) => (
+                <g key={pt.date}>
+                  <circle
+                    cx={pt.x}
+                    cy={pt.y}
+                    r={hoveredPoint?.date === pt.date ? 5 : 3}
+                    fill="#0ea5e9"
+                    stroke="#ffffff"
+                    strokeWidth="1.5"
+                    className="cursor-pointer transition-all"
+                    onMouseEnter={() => setHoveredPoint(pt)}
+                    onMouseLeave={() => setHoveredPoint(null)}
+                  />
+                  <text
+                    x={pt.x}
+                    y={chartH + 14}
+                    textAnchor="middle"
+                    fontSize="10"
+                    fill="#71717a"
+                    fontFamily="monospace"
+                  >
+                    {pt.date}
+                  </text>
+                </g>
+              ))}
+            </svg>
+          </div>
+
+          <div className="mt-2 flex items-center justify-center gap-6 text-[11px] text-zinc-500">
+            <span className="inline-flex items-center gap-2">
+              <span className="h-0.5 w-4 bg-sky-500" />
+              <span>Jun – Nov 2026 Delivery</span>
+            </span>
+            <span className="inline-flex items-center gap-2">
+              <span className="h-0.5 w-4 border-t-2 border-dashed border-slate-400" />
+              <span>Baseline Trend</span>
+            </span>
+          </div>
         </div>
 
         <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-12">

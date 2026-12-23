@@ -71,6 +71,18 @@ export const CLIENT_REVENUE_BREAKDOWN = [
   { client: 'Additional Samples & Fixes', scope: 'Prime Peptide, Pilar Coffee & Peptide Sites', amount: 80, url: null },
 ];
 
+export const CLIENT_TIMELINE = [
+  { date: 'Jun 12', label: 'Municipal Lien (Kickoff)', revenue: 110, baseline: 60 },
+  { date: 'Jul 04', label: 'Municipal Lien (Phase 2)', revenue: 120, baseline: 95 },
+  { date: 'Jul 21', label: 'Prime Peptide Sample Fixes', revenue: 40, baseline: 80 },
+  { date: 'Aug 08', label: 'Accelpeptides (Aug 8–9)', revenue: 40, baseline: 110 },
+  { date: 'Aug 18', label: 'Municipal Final + NuvuScience + Vytal', revenue: 260, baseline: 140 },
+  { date: 'Sep 05', label: 'Pilar Coffee + Thrive Biologic + African', revenue: 220, baseline: 190 },
+  { date: 'Sep 22', label: 'Top Peak Bio + Park Planet + Nuvu', revenue: 240, baseline: 210 },
+  { date: 'Oct 14', label: 'Vytal + Shopify African + Top Peak', revenue: 210, baseline: 175 },
+  { date: 'Nov 09', label: 'Park Planet (Final Delivery)', revenue: 260, baseline: 160 },
+];
+
 export const EXPERIENCE = [
   {
     role: 'Teaching Assistant — Software Construction & Development',
