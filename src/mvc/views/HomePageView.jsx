@@ -13,6 +13,7 @@ const MENU_LINKS = [
 
 export function HomePageView({ onNavigate }) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [summaryOpen, setSummaryOpen] = useState(false);
 
   return (
     <div className="relative flex min-h-screen flex-col justify-between bg-white px-6 py-8 text-zinc-950 sm:px-10 sm:py-10">
@@ -52,9 +53,20 @@ export function HomePageView({ onNavigate }) {
       </div>
 
       <div className="my-auto py-4">
-        <h1 className="select-none text-center font-extrabold uppercase leading-[0.8] tracking-[-0.06em] text-zinc-950 text-[22vw] sm:text-[21vw]">
-          AHMAD.
-        </h1>
+        <div className="group relative flex justify-center">
+          <button
+            type="button"
+            onClick={() => setSummaryOpen(true)}
+            className="relative cursor-pointer focus:outline-none"
+          >
+            <h1 className="select-none text-center font-extrabold uppercase leading-[0.8] tracking-[-0.06em] text-zinc-950 transition-opacity group-hover:opacity-85 text-[22vw] sm:text-[21vw]">
+              AHMAD.
+            </h1>
+            <span className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 scale-95 rounded-full bg-zinc-950 px-4 py-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-white opacity-0 shadow-lg transition-all duration-200 group-hover:scale-100 group-hover:opacity-100">
+              Click me
+            </span>
+          </button>
+        </div>
         <div className="mt-6 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
           {MENU_LINKS.map((item) => (
             <button
@@ -98,6 +110,87 @@ export function HomePageView({ onNavigate }) {
           </a>
         </div>
       </div>
+
+      {summaryOpen && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-zinc-950/50 p-4 backdrop-blur-xs"
+          onClick={() => setSummaryOpen(false)}
+        >
+          <div
+            className="w-full max-w-xl rounded-2xl border border-zinc-200 bg-white p-6 shadow-2xl sm:p-8"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-start justify-between border-b border-zinc-200 pb-4">
+              <div className="flex items-center gap-3.5">
+                <img
+                  src={PROFILE.avatar}
+                  alt={PROFILE.name}
+                  className="h-12 w-12 rounded-xl border border-zinc-200 object-cover grayscale"
+                />
+                <div>
+                  <h2 className="text-lg font-bold tracking-tight text-zinc-950">
+                    {PROFILE.name}
+                  </h2>
+                  <p className="font-mono text-[11px] uppercase tracking-wider text-zinc-500">
+                    {PROFILE.title} · {PROFILE.education.institution}
+                  </p>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => setSummaryOpen(false)}
+                className="rounded-lg p-1.5 text-zinc-400 hover:bg-zinc-950 hover:text-white"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+
+            <p className="mt-5 text-sm leading-relaxed text-zinc-700">{PROFILE.intro}</p>
+
+            <div className="mt-5 grid grid-cols-2 gap-3 rounded-xl border border-zinc-200 bg-zinc-50 p-4 text-xs">
+              <div>
+                <p className="font-mono text-[10px] uppercase tracking-wider text-zinc-400">
+                  Education
+                </p>
+                <p className="mt-1 font-semibold text-zinc-950">{PROFILE.education.degree}</p>
+                <p className="text-zinc-500">
+                  {PROFILE.education.period} · CGPA {PROFILE.education.cgpa}
+                </p>
+              </div>
+              <div>
+                <p className="font-mono text-[10px] uppercase tracking-wider text-zinc-400">
+                  Track Record
+                </p>
+                <p className="mt-1 font-semibold text-zinc-950">US$1,500+ Freelance</p>
+                <p className="text-zinc-500">40+ Students · 2,689 Commits</p>
+              </div>
+            </div>
+
+            <div className="mt-6 flex flex-wrap items-center gap-2.5">
+              <button
+                type="button"
+                onClick={() => {
+                  setSummaryOpen(false);
+                  onNavigate('experience');
+                }}
+                className="inline-flex items-center gap-2 rounded-full bg-zinc-950 px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-zinc-800"
+              >
+                <span>Experience &amp; Skills</span>
+                <ArrowRight className="h-3.5 w-3.5" />
+              </button>
+              <a
+                href={PROFILE.resumes[0].url}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-zinc-300 px-5 py-2.5 text-xs font-semibold text-zinc-950 transition-colors hover:border-zinc-950"
+              >
+                <span>Resume (PDF)</span>
+                <ArrowRight className="h-3.5 w-3.5" />
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
 
       {menuOpen && (
         <div
