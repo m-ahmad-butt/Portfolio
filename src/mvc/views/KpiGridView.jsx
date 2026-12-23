@@ -269,7 +269,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
         </div>
 
         <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-12">
-          <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs lg:col-span-8">
+          <div className="min-w-0 rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs lg:col-span-8">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
                 <p className="text-xs font-medium text-zinc-500">Freelance Revenue by Engagement</p>
@@ -288,36 +288,38 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
               </p>
             </div>
 
-            <div className="mt-6 flex h-44 items-end gap-2 sm:gap-3">
-              {CLIENT_REVENUE_BREAKDOWN.map((item) => {
-                const heightPct = Math.max(12, Math.round((item.amount / maxAmount) * 100));
-                const shortName = item.client.split(' ')[0];
-                return (
-                  <button
-                    key={item.client}
-                    type="button"
-                    onMouseEnter={() => setHoveredClient(item)}
-                    onFocus={() => setHoveredClient(item)}
-                    onClick={() => setShowRevenueModal(true)}
-                    className="group flex h-full flex-1 flex-col items-center justify-end gap-1.5"
-                  >
-                    <span className="font-mono text-[10px] font-semibold text-zinc-600 opacity-0 transition-opacity group-hover:opacity-100">
-                      US${item.amount}
-                    </span>
-                    <div
-                      style={{ height: `${heightPct}%` }}
-                      className="w-full rounded-t-lg bg-zinc-950 transition-all group-hover:bg-zinc-600"
-                    />
-                    <span className="w-full truncate text-center text-[10px] font-medium text-zinc-500">
-                      {shortName}
-                    </span>
-                  </button>
-                );
-              })}
+            <div className="mt-6 overflow-x-auto pb-1">
+              <div className="flex h-44 min-w-[440px] items-end gap-2 sm:min-w-0 sm:gap-3">
+                {CLIENT_REVENUE_BREAKDOWN.map((item) => {
+                  const heightPct = Math.max(12, Math.round((item.amount / maxAmount) * 100));
+                  const shortName = item.client.split(' ')[0];
+                  return (
+                    <button
+                      key={item.client}
+                      type="button"
+                      onMouseEnter={() => setHoveredClient(item)}
+                      onFocus={() => setHoveredClient(item)}
+                      onClick={() => setShowRevenueModal(true)}
+                      className="group flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-1.5"
+                    >
+                      <span className="font-mono text-[10px] font-semibold text-zinc-600 opacity-0 transition-opacity group-hover:opacity-100">
+                        US${item.amount}
+                      </span>
+                      <div
+                        style={{ height: `${heightPct}%` }}
+                        className="w-full rounded-t-lg bg-zinc-950 transition-all group-hover:bg-zinc-600"
+                      />
+                      <span className="w-full truncate text-center text-[10px] font-medium text-zinc-500">
+                        {shortName}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
           </div>
 
-          <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs lg:col-span-4">
+          <div className="min-w-0 rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs lg:col-span-4">
             <p className="text-xs font-medium text-zinc-500">Portfolio Domain Mix</p>
             <p className="mt-1 text-xl font-bold text-zinc-950">{totalStack} Flagship Builds</p>
 

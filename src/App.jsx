@@ -22,7 +22,7 @@ export default function App() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-white text-zinc-950">
+    <div className="flex min-h-screen flex-col overflow-x-hidden bg-white text-zinc-950">
       {portfolio.activePage !== 'home' && portfolio.activePage !== 'agent' && (
         <EditorialHeaderView
           activePage={portfolio.activePage}

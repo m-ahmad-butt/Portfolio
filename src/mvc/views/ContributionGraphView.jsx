@@ -31,7 +31,7 @@ export function ContributionGraphView() {
   return (
     <section className="border-b border-zinc-200 bg-white">
       <div className="grid w-full grid-cols-1 gap-4 px-6 py-10 sm:px-10 lg:grid-cols-12">
-        <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs sm:p-6 lg:col-span-8">
+        <div className="min-w-0 rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs sm:p-6 lg:col-span-8">
           <div className="mb-4 flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
             <div className="flex items-center gap-2.5">
               <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-zinc-100 text-zinc-950">
@@ -96,7 +96,7 @@ export function ContributionGraphView() {
           </div>
         </div>
 
-        <div className="flex flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs sm:p-6 lg:col-span-4">
+        <div className="flex min-w-0 flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs sm:p-6 lg:col-span-4">
           <div>
             <p className="text-xs font-medium text-zinc-500">Monthly Commit Velocity</p>
             <p className="mt-1 text-lg font-bold text-zinc-950">12-Month Trend</p>
