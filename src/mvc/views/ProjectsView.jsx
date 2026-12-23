@@ -68,7 +68,8 @@ export function ProjectsView({
           {filteredProjects.map((project) => (
             <article
               key={project.id}
-              className="group flex flex-col justify-between rounded-xl border border-zinc-200 bg-white p-5 transition-all hover:border-zinc-950 hover:shadow-sm"
+              onClick={() => onSelectProject(project)}
+              className="group flex cursor-pointer flex-col justify-between rounded-xl border border-zinc-200 bg-white p-5 transition-all hover:border-zinc-950 hover:shadow-sm"
             >
               <div>
                 <div className="flex items-start justify-between gap-2">
@@ -137,7 +138,10 @@ export function ProjectsView({
                 <div className="flex items-center gap-2">
                   <button
                     type="button"
-                    onClick={() => onAskAboutProject(project.id)}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onAskAboutProject(project.id);
+                    }}
                     title="Ask AI Agent about this project"
                     className="inline-flex items-center gap-1 rounded-md border border-zinc-200 px-2 py-1 text-[11px] font-medium text-zinc-700 transition-colors hover:border-zinc-950 hover:text-zinc-950"
                   >
@@ -149,6 +153,7 @@ export function ProjectsView({
                       href={project.githubUrl}
                       target="_blank"
                       rel="noreferrer"
+                      onClick={(e) => e.stopPropagation()}
                       aria-label={`${project.title} GitHub`}
                       className="rounded-md border border-zinc-200 p-1 text-zinc-600 hover:border-zinc-950 hover:text-zinc-950"
                     >
