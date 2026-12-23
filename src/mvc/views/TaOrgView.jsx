@@ -20,8 +20,12 @@ export function TaOrgView() {
 
   const filteredMembers = useMemo(() => {
     const q = memberQuery.trim().toLowerCase();
-    if (!q) return members;
-    return members.filter((m) => m.login.toLowerCase().includes(q));
+    const list = q ? members.filter((m) => m.login.toLowerCase().includes(q)) : members;
+    return [...list].sort((a, b) => {
+      if (a.login === 'm-ahmad-butt') return -1;
+      if (b.login === 'm-ahmad-butt') return 1;
+      return 0;
+    });
   }, [memberQuery, members]);
 
   return (
@@ -136,24 +140,33 @@ export function TaOrgView() {
           </div>
 
           <div className="grid max-h-[700px] grid-cols-1 gap-2 overflow-y-auto pr-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
-            {filteredMembers.map((m) => (
-              <a
-                key={m.login}
-                href={m.html_url}
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center gap-2.5 rounded-xl border border-zinc-200 bg-white p-2.5 transition-colors hover:border-zinc-950"
-              >
-                <img
-                  src={m.avatar_url}
-                  alt={m.login}
-                  className="h-8 w-8 shrink-0 rounded-full border border-zinc-200"
-                />
-                <span className="truncate font-mono text-[11px] font-medium text-zinc-800">
-                  {m.login}
-                </span>
-              </a>
-            ))}
+            {filteredMembers.map((m) => {
+              const isTa = m.login === 'm-ahmad-butt';
+              return (
+                <a
+                  key={m.login}
+                  href={m.html_url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className={`flex items-center gap-2.5 rounded-xl border p-2.5 transition-colors ${
+                    isTa
+                      ? 'border-zinc-950 bg-zinc-950 text-white hover:bg-zinc-800'
+                      : 'border-zinc-200 bg-white text-zinc-800 hover:border-zinc-950'
+                  }`}
+                >
+                  <img
+                    src={m.avatar_url}
+                    alt={m.login}
+                    className={`h-8 w-8 shrink-0 rounded-full border ${
+                      isTa ? 'border-zinc-700' : 'border-zinc-200'
+                    }`}
+                  />
+                  <span className="truncate font-mono text-[11px] font-medium">
+                    {m.login} {isTa && <span className="text-zinc-300">(TA)</span>}
+                  </span>
+                </a>
+              );
+            })}
           </div>
         </aside>
       </div>
