@@ -77,7 +77,7 @@ export const PROJECTS = [
     tags: ['PHP', 'YARA', 'Docker', 'Security', 'Static Analysis', 'Sandbox'],
     githubUrl: 'https://github.com/m-ahmad-butt/VETO',
     liveUrl: null,
-    demoImage: '/demos/veto.png',
+    demoImage: '/demos/vetoimage.png',
   },
   {
     id: 'judgex',
@@ -98,7 +98,7 @@ export const PROJECTS = [
     tags: ['TypeScript', 'Multi-Agent AI', 'Browser Automation', 'Full Stack'],
     githubUrl: 'https://github.com/m-ahmad-butt/JudgeX',
     liveUrl: null,
-    demoImage: null,
+    demoImage: '/demos/JUDGEX-1.png',
   },
   {
     id: 'no-cap',
@@ -119,7 +119,7 @@ export const PROJECTS = [
     tags: ['TypeScript', 'Groq', 'Uplift AI', 'GitHub API', 'Agentic AI'],
     githubUrl: 'https://github.com/m-ahmad-butt/no-cap',
     liveUrl: 'https://no-cap.duckdns.org',
-    demoImage: '/demos/no-cap.png',
+    demoImage: '/demos/nocap-v2.jpeg',
   },
   {
     id: 'flops-vs-fps',
@@ -140,7 +140,7 @@ export const PROJECTS = [
     tags: ['PyTorch', 'Vision Transformers', 'DeiT', 'NVIDIA L4', 'Benchmarking'],
     githubUrl: 'https://github.com/m-ahmad-butt/FLOPS-vs-FPS',
     liveUrl: null,
-    demoImage: '/demos/flops-vs-fps.png',
+    demoImage: null,
   },
   {
     id: 'swe-agents',
@@ -160,7 +160,7 @@ export const PROJECTS = [
     tags: ['Python', 'LangGraph', 'LangChain', 'FastAPI', 'ChromaDB', 'React'],
     githubUrl: 'https://github.com/m-ahmad-butt/SWE-Agents',
     liveUrl: null,
-    demoImage: '/demos/1.png',
+    demoImage: '/demos/potfolio-01.png',
   },
   {
     id: 'municipal-lien',
@@ -317,7 +317,7 @@ export const PROJECTS = [
     tags: ['LangGraph', 'FAISS', 'Groq', 'Tavily', 'HuggingFace'],
     githubUrl: 'https://github.com/m-ahmad-butt/Agentic-Ai',
     liveUrl: null,
-    demoImage: '/demos/agentic-ai.png',
+    demoImage: null,
   },
   {
     id: 'pneumonia-detection',
@@ -335,7 +335,7 @@ export const PROJECTS = [
     tags: ['TensorFlow', 'Keras', 'MobileNetV2', 'OpenCV', 'CLAHE'],
     githubUrl: 'https://github.com/m-ahmad-butt/DM-Pneumonia-Detection',
     liveUrl: null,
-    demoImage: '/demos/pneumonia.png',
+    demoImage: null,
   },
   {
     id: 'fairgig',
@@ -385,7 +385,7 @@ export const PROJECTS = [
     tags: ['React', 'Tailwind CSS', 'Supabase', 'Gemini AI', 'Node.js'],
     githubUrl: 'https://github.com/m-ahmad-butt/web-hackathon',
     liveUrl: null,
-    demoImage: '/demos/3.png',
+    demoImage: null,
   },
   {
     id: 'car-pooling',
@@ -541,6 +541,6 @@ export const PROJECTS = [
     tags: ['Unity', 'C#', 'ARCore', 'Meta Quest 3', 'Vuforia', 'AR Foundation'],
     githubUrl: 'https://github.com/m-ahmad-butt/Virtual-Reality',
     liveUrl: null,
-    demoImage: '/demos/6.png',
+    demoImage: null,
   },
 ];

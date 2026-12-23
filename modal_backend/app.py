@@ -65,7 +65,8 @@ class StudentVLLM:
             max_model_len=2048,
             enable_prefix_caching=True,
             enable_lora=self.has_adapter,
-            gpu_memory_utilization=0.88,
+            enforce_eager=True,
+            gpu_memory_utilization=0.85,
         )
         self.lora_request = (
             LoRARequest("ahmad-qlora", 1, ADAPTER_DIR) if self.has_adapter else None

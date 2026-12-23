@@ -118,7 +118,7 @@ export function TaOrgView() {
           </div>
         </div>
 
-        <aside className="w-full rounded-2xl border border-zinc-200 bg-zinc-50/60 p-5 lg:w-[30%]">
+        <aside className="w-full self-start rounded-2xl border border-zinc-200 bg-zinc-50/60 p-5 lg:w-[30%]">
           <div className="mb-4 flex items-center justify-between border-b border-zinc-200 pb-3">
             <div className="flex items-center gap-2">
               <Users className="h-4 w-4 text-zinc-950" />
@@ -139,7 +139,7 @@ export function TaOrgView() {
             />
           </div>
 
-          <div className="grid max-h-[700px] grid-cols-1 gap-2 overflow-y-auto pr-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
             {filteredMembers.map((m) => {
               const isTa = m.login === 'm-ahmad-butt';
               return (
