@@ -29,7 +29,7 @@ export const PROJECTS = [
     tags: ['AWS', 'Terraform', 'Ansible', 'Docker', 'GitHub Actions', 'Microservices'],
     githubUrl: 'https://github.com/m-ahmad-butt/UnCooked',
     liveUrl: null,
-    demoImage: null,
+    demoImage: '/demos/uncooked.png',
   },
   {
     id: 'veto',
@@ -50,7 +50,7 @@ export const PROJECTS = [
     tags: ['PHP', 'YARA', 'Docker', 'Security', 'Static Analysis', 'Sandbox'],
     githubUrl: 'https://github.com/m-ahmad-butt/VETO',
     liveUrl: null,
-    demoImage: null,
+    demoImage: '/demos/veto.png',
   },
   {
     id: 'judgex',
@@ -92,7 +92,7 @@ export const PROJECTS = [
     tags: ['TypeScript', 'Groq', 'Uplift AI', 'GitHub API', 'Agentic AI'],
     githubUrl: 'https://github.com/m-ahmad-butt/no-cap',
     liveUrl: 'https://no-cap.duckdns.org',
-    demoImage: null,
+    demoImage: '/demos/no-cap.png',
   },
   {
     id: 'flops-vs-fps',
@@ -113,7 +113,7 @@ export const PROJECTS = [
     tags: ['PyTorch', 'Vision Transformers', 'DeiT', 'NVIDIA L4', 'Benchmarking'],
     githubUrl: 'https://github.com/m-ahmad-butt/FLOPS-vs-FPS',
     liveUrl: null,
-    demoImage: null,
+    demoImage: '/demos/flops-vs-fps.png',
   },
   {
     id: 'swe-agents',
@@ -155,7 +155,7 @@ export const PROJECTS = [
     tags: ['Next.js', 'React', 'Node.js', 'Express', 'Stripe', 'Tailwind CSS'],
     githubUrl: null,
     liveUrl: 'https://www.magnoliaresearchgroup.com',
-    demoImage: null,
+    demoImage: '/demos/municipal.png',
   },
   {
     id: 'park-planet',
@@ -175,7 +175,7 @@ export const PROJECTS = [
     tags: ['PHP', 'DevOps', 'Production Support', 'Linux'],
     githubUrl: null,
     liveUrl: 'https://park-planet-own.duckdns.org',
-    demoImage: null,
+    demoImage: '/demos/park-planet.png',
   },
   {
     id: 'us-peptide-suite',
@@ -195,7 +195,7 @@ export const PROJECTS = [
     tags: ['WordPress', 'Shopify', 'TypeScript', 'DevOps', 'Performance'],
     githubUrl: null,
     liveUrl: 'https://vytal-peptides.com',
-    demoImage: null,
+    demoImage: '/demos/vytal-2.png',
   },
   {
     id: 'ai-wrapped',
@@ -214,7 +214,7 @@ export const PROJECTS = [
     tags: ['Python', 'Analytics', 'JSON', 'Web UI'],
     githubUrl: 'https://github.com/m-ahmad-butt/ai-wrapped',
     liveUrl: null,
-    demoImage: null,
+    demoImage: '/demos/ai-wrapped.png',
   },
   {
     id: 'captain-co',
@@ -233,7 +233,7 @@ export const PROJECTS = [
     tags: ['Qwen2.5', 'QLoRA', 'Unsloth', 'FastAPI', 'Edge-TTS'],
     githubUrl: 'https://github.com/m-ahmad-butt/Captain-Co',
     liveUrl: 'https://m-ahmad-butt-cricket-commentary.hf.space/format',
-    demoImage: '/demos/2.png',
+    demoImage: '/demos/captain-co.png',
   },
   {
     id: 'mbti-co',
@@ -252,7 +252,7 @@ export const PROJECTS = [
     tags: ['XLM-RoBERTa', 'PyTorch', 'PEFT', 'NLP', 'Python'],
     githubUrl: 'https://github.com/m-ahmad-butt/MBTI-Co.',
     liveUrl: null,
-    demoImage: '/demos/2.1.png',
+    demoImage: '/demos/mbti-co.png',
   },
   {
     id: 'awaz-e-khidmat',
@@ -271,7 +271,7 @@ export const PROJECTS = [
     tags: ['Qwen3 1.7B', 'GGUF', 'Android', 'OCR', 'Urdu NLP'],
     githubUrl: 'https://github.com/A-noob-in-Coding/Qwen-Hackathon',
     liveUrl: null,
-    demoImage: null,
+    demoImage: '/demos/awaz-e-khidmat.png',
   },
   {
     id: 'agentic-ai',
@@ -290,7 +290,25 @@ export const PROJECTS = [
     tags: ['LangGraph', 'FAISS', 'Groq', 'Tavily', 'HuggingFace'],
     githubUrl: 'https://github.com/m-ahmad-butt/Agentic-Ai',
     liveUrl: null,
-    demoImage: null,
+    demoImage: '/demos/agentic-ai.png',
+  },
+  {
+    id: 'pneumonia-detection',
+    title: 'DM Pneumonia Detection',
+    category: 'AI & Agentic',
+    featured: false,
+    isPrivateClient: false,
+    roleType: 'Medical Imaging · CNN',
+    summary:
+      'Chest X-ray pneumonia classification using MobileNetV2 with CLAHE contrast enhancement and normalized OpenCV preprocessing.',
+    architecture: 'X-Ray Input -> OpenCV CLAHE & Normalization -> MobileNetV2 Classifier -> Prediction Metrics.',
+    highlights: [
+      'Evaluated with confusion matrices, training curves, and sample predictions',
+    ],
+    tags: ['TensorFlow', 'Keras', 'MobileNetV2', 'OpenCV', 'CLAHE'],
+    githubUrl: 'https://github.com/m-ahmad-butt/DM-Pneumonia-Detection',
+    liveUrl: null,
+    demoImage: '/demos/pneumonia.png',
   },
   {
     id: 'fairgig',
@@ -356,7 +374,7 @@ export const PROJECTS = [
     tags: ['Microservices', 'Kafka', 'Eureka', 'Docker', 'AWS', 'Express'],
     githubUrl: 'https://github.com/m-ahmad-butt/Car-Pooling',
     liveUrl: null,
-    demoImage: '/demos/4.png',
+    demoImage: '/demos/car-pooling.png',
   },
   {
     id: 'fast-ex',
@@ -388,7 +406,7 @@ export const PROJECTS = [
     tags: ['Ollama', 'Microservices', 'Kafka', 'Selenium', 'Express'],
     githubUrl: 'https://github.com/NU-Projects/Apex',
     liveUrl: null,
-    demoImage: null,
+    demoImage: '/demos/apex.png',
   },
   {
     id: 'quizify',
@@ -404,7 +422,7 @@ export const PROJECTS = [
     tags: ['Spring Boot', 'Java', 'React', 'Vite'],
     githubUrl: 'https://github.com/NU-Projects/Quizify',
     liveUrl: null,
-    demoImage: null,
+    demoImage: '/demos/quizify.jpg',
   },
   {
     id: 'scd-ta-org',
@@ -426,23 +444,58 @@ export const PROJECTS = [
     demoImage: null,
   },
   {
-    id: 'logisim-codigram',
-    title: 'LogiSim & Codigram',
+    id: 'logisim',
+    title: 'LogiSim',
     category: 'Semester & TA',
     featured: false,
     isPrivateClient: false,
-    roleType: 'Desktop Engineering Tools',
+    roleType: 'Desktop Engineering Tool',
     summary:
-      'Java desktop engineering tools: LogiSim (logic circuit simulator with truth tables) and Codigram (JavaFX UML/ERD diagrammer with Gemini AI generation).',
-    architecture: 'Java Swing / JavaFX Canvas -> Domain Graph Engine -> Truth Table / Gemini Exporter.',
+      'Logic circuit design and simulation tool built with Java Swing, supporting modular subcircuits and truth table analysis.',
+    architecture: 'Java Swing Canvas -> Circuit Graph Engine -> Subcircuit & Truth Table Evaluator.',
     highlights: [
-      'Modular subcircuit simulation and truth table generation in LogiSim',
-      'Drag-and-drop + AI-generated UML/ERD diagrams in Codigram',
+      'Modular subcircuit simulation and automated truth table generation',
     ],
-    tags: ['Java', 'JavaFX', 'Swing', 'Maven', 'JUnit', 'Gemini API'],
+    tags: ['Java', 'Swing', 'Maven', 'JUnit'],
     githubUrl: 'https://github.com/m-ahmad-butt/LogiSim',
     liveUrl: null,
-    demoImage: '/demos/5.png',
+    demoImage: '/demos/logisim.png',
+  },
+  {
+    id: 'codigram',
+    title: 'Codigram',
+    category: 'Semester & TA',
+    featured: false,
+    isPrivateClient: false,
+    roleType: 'UML & ERD Modeling Tool',
+    summary:
+      'JavaFX visual modeling tool for creating UML Class Diagrams and ERDs manually or via Google Gemini AI generation.',
+    architecture: 'JavaFX Drag-and-Drop Canvas -> Gemini AI Diagram Generator -> Code Exporter.',
+    highlights: [
+      'Supports both manual modeling and AI-generated UML/ERD diagrams',
+    ],
+    tags: ['Java', 'JavaFX', 'Maven', 'Gemini API'],
+    githubUrl: 'https://github.com/m-ahmad-butt/Codigram',
+    liveUrl: null,
+    demoImage: '/demos/codigram.png',
+  },
+  {
+    id: 'coal-ping-pong',
+    title: 'COAL Ping Pong (8088 Assembly)',
+    category: 'Semester & TA',
+    featured: false,
+    isPrivateClient: false,
+    roleType: 'Low-Level Systems · 3★',
+    summary:
+      'Two-player Ping Pong game implemented in 8088 x86 Assembly Language using direct text-mode display interrupts.',
+    architecture: '8088 x86 Assembly -> BIOS/DOS Interrupts -> Text-Mode Video Buffer.',
+    highlights: [
+      'Direct video memory rendering and real-time paddle physics in 8088 Assembly',
+    ],
+    tags: ['8088 Assembly', 'x86', 'DOSBox', 'Text Mode'],
+    githubUrl: 'https://github.com/m-ahmad-butt/COAL-PING-PONG',
+    liveUrl: null,
+    demoImage: '/demos/ping-pong.gif',
   },
   {
     id: 'xr-suite',
