@@ -100,15 +100,18 @@ export function SidebarView({ activePage, setActivePage }) {
         </div>
 
         <div className="space-y-1.5 border-t border-zinc-200 p-3">
-          <a
-            href={PROFILE.resumes[0].url}
-            target="_blank"
-            rel="noreferrer"
-            className="flex w-full items-center gap-2 rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-2 text-xs font-medium text-zinc-800 transition-colors hover:bg-zinc-100"
-          >
-            <FileText className="h-3.5 w-3.5 text-zinc-500" />
-            <span>Resume (PDF)</span>
-          </a>
+          {PROFILE.resumes.map((doc) => (
+            <a
+              key={doc.label}
+              href={doc.url}
+              target="_blank"
+              rel="noreferrer"
+              className="flex w-full items-center gap-2 rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-2 text-xs font-medium text-zinc-800 transition-colors hover:bg-zinc-100"
+            >
+              <FileText className="h-3.5 w-3.5 text-zinc-500" />
+              <span>{doc.label}</span>
+            </a>
+          ))}
           <a
             href={`mailto:${PROFILE.email}`}
             className="flex w-full items-center gap-2 rounded-lg bg-zinc-950 px-3 py-2 text-xs font-medium text-white transition-colors hover:bg-zinc-800"

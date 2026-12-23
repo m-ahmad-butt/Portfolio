@@ -24,6 +24,7 @@ export const PROFILE = {
   ],
   resumes: [
     { label: 'Resume (PDF)', url: '/resume.pdf' },
+    { label: 'Internship Letter', url: '/resume/exp-letter.pdf' },
   ],
 };
 
