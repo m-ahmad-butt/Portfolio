@@ -58,13 +58,15 @@ export function AgentChatView({
   const activeColor = AVATAR_COLORS[Math.max(0, activeIndex) % AVATAR_COLORS.length];
   const prompts = selectedScope === 'about' ? SUGGESTED_PROMPTS.about : SUGGESTED_PROMPTS.project;
 
+  const publicProjects = useMemo(() => PROJECTS.filter((p) => !p.isPrivateClient), []);
+
   const filteredProjects = useMemo(() => {
     const q = agentSearch.trim().toLowerCase();
-    if (!q) return PROJECTS;
-    return PROJECTS.filter(
+    if (!q) return publicProjects;
+    return publicProjects.filter(
       (p) => p.title.toLowerCase().includes(q) || p.category.toLowerCase().includes(q)
     );
-  }, [agentSearch]);
+  }, [agentSearch, publicProjects]);
 
   return (
     <section className="flex h-screen w-full flex-col overflow-hidden bg-white">
