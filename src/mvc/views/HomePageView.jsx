@@ -3,8 +3,8 @@ import { useState } from 'react';
 import { PROFILE } from '../models/portfolioModel';
 
 const MENU_LINKS = [
-  { id: 'kpis', label: 'KPIs & Analytics' },
-  { id: 'projects', label: 'Projects & Demos' },
+  { id: 'kpis', label: 'Client' },
+  { id: 'projects', label: 'Projects' },
   { id: 'ta-org', label: 'TA-Organization' },
   { id: 'experience', label: 'Experience & Skills' },
   { id: 'agent', label: 'AI Portfolio Agent' },

@@ -30,7 +30,7 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
               Telemetry &amp; Delivery
             </p>
             <h1 className="mt-1 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
-              KPIs &amp; Revenue Analytics
+              Client &amp; Revenue Analytics
             </h1>
           </div>
           <button

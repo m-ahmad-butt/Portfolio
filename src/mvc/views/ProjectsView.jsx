@@ -21,7 +21,7 @@ export function ProjectsView({
               Engineering Catalog
             </p>
             <h1 className="mt-1 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
-              Projects, Systems &amp; TA Org
+              Projects
             </h1>
           </div>
 
