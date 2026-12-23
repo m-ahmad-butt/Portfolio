@@ -25,8 +25,8 @@ Achievements:
 Skills:
 - Languages: JavaScript, TypeScript, Python, Java, C, C++, C#, PHP, Shell, HCL, Liquid, 8088 Assembly
 - Backend & Microservices: Spring Boot, Spring Security, Hibernate ORM, Prisma, Node.js, Express, NestJS, FastAPI, Flask, Eureka, OAuth2, JWT, Stripe
-- Frontend, Desktop & XR: React, Next.js, Tailwind CSS, JavaFX, Java Swing, Unity, ARCore, AR Foundation, Vuforia, Meta Quest 3
-- Cloud, DevOps & Security: AWS, AWS S3, GCP, Terraform, Ansible, Docker, Kubernetes, GitHub Actions, GitLab CI, Argo CD, Cloudflare, Nginx, YARA
+- Frontend, Desktop & XR: React, Next.js, Tailwind CSS, WordPress, Shopify, JavaFX, Java Swing, Unity, ARCore, AR Foundation, Vuforia, Meta Quest 3
+- Cloud, DevOps & Observability: AWS, AWS S3, GCP, Terraform, Ansible, Docker, Kubernetes, GitHub Actions, GitLab CI, Argo CD, Cloudflare, Cloudways, Hostinger, Nginx, Grafana, Prometheus, Jaeger, YARA
 - Data & Brokers: PostgreSQL, MongoDB, Redis, Apache Kafka, RabbitMQ, BullMQ, Supabase, MySQL, ChromaDB, FAISS
 - AI, ML & Agentic: LangChain, LangGraph, LangSmith, Langfuse, MCP, vLLM, QLoRA, Unsloth, PEFT, Hugging Face, PyTorch, TensorFlow, OpenCV, XLM-RoBERTa, Ollama, Modal, RAG
 """

@@ -152,11 +152,11 @@ export const SKILLS = [
   },
   {
     group: 'Frontend, Desktop & XR',
-    items: ['React', 'Next.js', 'Tailwind CSS', 'JavaFX', 'Java Swing', 'Unity', 'ARCore', 'AR Foundation', 'Vuforia', 'Meta Quest 3'],
+    items: ['React', 'Next.js', 'Tailwind CSS', 'WordPress', 'Shopify', 'JavaFX', 'Java Swing', 'Unity', 'ARCore', 'AR Foundation', 'Vuforia', 'Meta Quest 3'],
   },
   {
-    group: 'Cloud, DevOps & Security',
-    items: ['AWS', 'AWS S3', 'GCP', 'Terraform', 'Ansible', 'Docker', 'Kubernetes', 'GitHub Actions', 'GitLab CI', 'Argo CD', 'Cloudflare', 'Nginx', 'YARA'],
+    group: 'Cloud, DevOps & Observability',
+    items: ['AWS', 'AWS S3', 'GCP', 'Terraform', 'Ansible', 'Docker', 'Kubernetes', 'GitHub Actions', 'GitLab CI', 'Argo CD', 'Cloudflare', 'Cloudways', 'Hostinger', 'Nginx', 'Grafana', 'Prometheus', 'Jaeger', 'YARA'],
   },
   {
     group: 'Data & Message Brokers',
