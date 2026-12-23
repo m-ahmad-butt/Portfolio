@@ -17,13 +17,19 @@ const DEMO_GROUPS = [
   },
   {
     id: 'us-peptide-suite',
-    title: 'US E-Commerce & Peptide Storefronts',
+    title: 'Vytal Peptides — Storefront',
     category: 'Client Work',
     images: [
-      { src: '/demos/vytal-2.png', label: 'Vytal Peptides' },
-      { src: '/demos/vytal-3.png', label: 'Vytal Catalog' },
-      { src: '/demos/toppeak.png', label: 'Top Peak Bio' },
+      { src: '/demos/vytal-2.png', label: 'Home' },
+      { src: '/demos/vytal-3.png', label: 'Catalog' },
     ],
+  },
+  {
+    id: 'us-peptide-suite-toppeak',
+    projectId: 'us-peptide-suite',
+    title: 'Top Peak Bio — Storefront',
+    category: 'Client Work',
+    images: [{ src: '/demos/toppeak.png', label: 'Storefront' }],
   },
   {
     id: 'judgex',
@@ -172,16 +178,16 @@ export function DemosGalleryView({ onSelectProject }) {
         </div>
       </div>
 
-      <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-8 columns-1 gap-6 md:columns-2 lg:columns-3">
         {visible.map((group) => {
-          const project = PROJECTS.find((p) => p.id === group.id);
+          const project = PROJECTS.find((p) => p.id === (group.projectId || group.id));
           const currentIdx = activeIndices[group.id] || 0;
           const currentImg = group.images[currentIdx] || group.images[0];
 
           return (
             <article
               key={group.id}
-              className="group flex flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-all hover:border-zinc-950 hover:shadow-sm"
+              className="group mb-6 flex break-inside-avoid flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-all hover:border-zinc-950 hover:shadow-sm"
             >
               <button
                 type="button"
@@ -192,13 +198,13 @@ export function DemosGalleryView({ onSelectProject }) {
                     src: currentImg.src,
                   })
                 }
-                className="relative aspect-video w-full overflow-hidden bg-zinc-100 text-left"
+                className="relative w-full overflow-hidden bg-zinc-100 text-left"
               >
                 <img
                   src={currentImg.src}
                   alt={`${group.title} ${currentImg.label}`}
                   loading="lazy"
-                  className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                  className="h-auto w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
                 />
                 <span className="absolute right-2.5 top-2.5 rounded-lg bg-zinc-950/80 p-1.5 text-white opacity-0 transition-opacity group-hover:opacity-100">
                   <Maximize2 className="h-3.5 w-3.5" />
@@ -206,7 +212,11 @@ export function DemosGalleryView({ onSelectProject }) {
               </button>
 
               {group.images.length > 1 && (
-                <div className="grid grid-cols-3 gap-1.5 border-t border-zinc-100 bg-zinc-50 p-2">
+                <div
+                  className={`grid gap-1.5 border-t border-zinc-100 bg-zinc-50 p-2 ${
+                    group.images.length === 2 ? 'grid-cols-2' : 'grid-cols-3'
+                  }`}
+                >
                   {group.images.map((img, idx) => (
                     <button
                       key={img.src}
