@@ -7,6 +7,7 @@ import { ContributionGraphView } from './mvc/views/ContributionGraphView';
 import { ProjectsView } from './mvc/views/ProjectsView';
 import { ProjectDrawerView } from './mvc/views/ProjectDrawerView';
 import { ExperienceSkillsView } from './mvc/views/ExperienceSkillsView';
+import { TaOrgView } from './mvc/views/TaOrgView';
 import { AgentChatView } from './mvc/views/AgentChatView';
 
 export default function App() {
@@ -56,6 +57,8 @@ export default function App() {
             onAskAboutProject={handleAskAboutProject}
           />
         )}
+
+        {portfolio.activePage === 'ta-org' && <TaOrgView />}
 
         {portfolio.activePage === 'experience' && <ExperienceSkillsView />}
 

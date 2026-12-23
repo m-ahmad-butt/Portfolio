@@ -1,0 +1,2432 @@
+﻿{
+    "car-pooling":  [
+                        {
+                            "path":  ".gitignore",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  ".vscode",
+                            "type":  "tree"
+                        },
+                        {
+                            "path":  ".vscode/settings.json",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "LICENSE",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "README.md",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "backend",
+                            "type":  "tree"
+                        },
+                        {
+                            "path":  "backend/.dockerignore",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "backend/Dockerfile",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "backend/app.js",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "backend/config",
+                            "type":  "tree"
+                        },
+                        {
+                            "path":  "backend/controllers",
+                            "type":  "tree"
+                        },
+                        {
+                            "path":  "backend/jobs",
+                            "type":  "tree"
+                        },
+                        {
+                            "path":  "backend/middleware",
+                            "type":  "tree"
+                        },
+                        {
+                            "path":  "backend/models",
+                            "type":  "tree"
+                        },
+                        {
+                            "path":  "backend/package-lock.json",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "backend/package.json",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "backend/repositories",
+                            "type":  "tree"
+                        },
+                        {
+                            "path":  "backend/routes",
+                            "type":  "tree"
+                        },
+                        {
+                            "path":  "backend/server.js",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "demo",
+                            "type":  "tree"
+                        },
+                        {
+                            "path":  "demo/01.png",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "demo/02.png",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "demo/03.png",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "demo/04.png",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "demo/05.png",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "demo/06.png",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "demo/07.png",
+                            "type":  "blob"
+                        },
+                        {
+                            "path":  "demo/08.png",
+                            "type":  "blob"
+                        }
+                    ],
+    "pneumonia-detection":  [
+                                {
+                                    "path":  ".gitignore",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "README.md",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "backend",
+                                    "type":  "tree"
+                                },
+                                {
+                                    "path":  "backend/main.py",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "evaluation_metrices.md",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "frontend",
+                                    "type":  "tree"
+                                },
+                                {
+                                    "path":  "frontend/.gitignore",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "frontend/README.md",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "frontend/eslint.config.js",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "frontend/index.html",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "frontend/package-lock.json",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "frontend/package.json",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "frontend/src",
+                                    "type":  "tree"
+                                },
+                                {
+                                    "path":  "frontend/vercel.json",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "frontend/vite.config.js",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "model",
+                                    "type":  "tree"
+                                },
+                                {
+                                    "path":  "model/clustering_results.pkl",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "model/core",
+                                    "type":  "tree"
+                                },
+                                {
+                                    "path":  "model/decision_tree_model.pkl",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "model/feature_extractor.py",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "model/helper",
+                                    "type":  "tree"
+                                },
+                                {
+                                    "path":  "model/training_logs",
+                                    "type":  "tree"
+                                },
+                                {
+                                    "path":  "model/xray_mobilenet_model.keras",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "pre-processing",
+                                    "type":  "tree"
+                                },
+                                {
+                                    "path":  "pre-processing/Phase_II_Report.pdf",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "pre-processing/evaluate_sample.py",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "pre-processing/evaluation_metrices.py",
+                                    "type":  "blob"
+                                },
+                                {
+                                    "path":  "pre-processing/features.py",
+                                    "type":  "blob"
+                                }
+                            ],
+    "ai-wrapped":  [
+                       {
+                           "path":  ".github",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  ".github/pull_request_template.md",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  ".gitignore",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "CONTRIBUTING.md",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "LICENSE",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "README.md",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "ai_wrapped.py",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "api",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "api/wraps.js",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "demo/app.js",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/assets",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "demo/illustrations.js",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/index.html",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/package.json",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/profile.js",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/profile.test.mjs",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/style.css",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "images",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "images/README.md",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "images/demo-01-your-ai-era.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "images/demo-02-how-it-works.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "images/demo-03-personality-and-roasts.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "images/favicon.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "images/favicon.svg",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "images/generate.py",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "images/logo.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "lib",
+                           "type":  "tree"
+                       }
+                   ],
+    "apex":  [
+                 {
+                     "path":  ".gitignore",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  ".vscode",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  ".vscode/settings.json",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "LICENSE",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "README.md",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "backend",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "backend/apache-kafka",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "backend/api-gateway",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "backend/auth-service",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "backend/db.sql",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "backend/job-service",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "backend/netflix-eureka-server",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "backend/quiz-service",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "backend/roadmap-service",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "backend/scrapped_jobs",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "backend/scripts",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "backend/skills-extraction-service",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "backend/user-service",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "demo",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "demo/01.png",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "demo/02.png",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "demo/03.png",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "demo/04.png",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "demo/05.png",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "demo/06.png",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "demo/07.png",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "demo/08.png",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "demo/09.png",
+                     "type":  "blob"
+                 }
+             ],
+    "judgex":  [
+                   {
+                       "path":  ".gitlab-ci.yml",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "aws.md",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "flow.md",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "judgex",
+                       "type":  "tree"
+                   },
+                   {
+                       "path":  "judgex/.gitignore",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "judgex/deploy",
+                       "type":  "tree"
+                   },
+                   {
+                       "path":  "judgex/docker-compose.prod.yml",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "judgex/docker-compose.yml",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "judgex/web",
+                       "type":  "tree"
+                   }
+               ],
+    "no-cap":  [
+                   {
+                       "path":  ".env.example",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  ".gitignore",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  ".gitlab-ci.yml",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "Caddyfile",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "README.md",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "banks",
+                       "type":  "tree"
+                   },
+                   {
+                       "path":  "banks/README.md",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "banks/docs",
+                       "type":  "tree"
+                   },
+                   {
+                       "path":  "banks/fix_error",
+                       "type":  "tree"
+                   },
+                   {
+                       "path":  "banks/git_errors",
+                       "type":  "tree"
+                   },
+                   {
+                       "path":  "banks/java_ui",
+                       "type":  "tree"
+                   },
+                   {
+                       "path":  "banks/mcq",
+                       "type":  "tree"
+                   },
+                   {
+                       "path":  "banner.png",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "bannermobile.png",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "deploy",
+                       "type":  "tree"
+                   },
+                   {
+                       "path":  "deploy/dump_contributors.sql",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "deploy/truncate.sql",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "docker-compose.prod.yml",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "docker-compose.yml",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "image.png",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "logo.png",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "notion",
+                       "type":  "tree"
+                   },
+                   {
+                       "path":  "notion/leaderboard_2nd_3rd.webp",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "notion/leadetboard_1st.webp",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "notion/leftside_demo.png",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "notion/other_rankings.webp",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "notion/top_side_demo.png",
+                       "type":  "blob"
+                   },
+                   {
+                       "path":  "web",
+                       "type":  "tree"
+                   }
+               ],
+    "veto":  [
+                 {
+                     "path":  ".gitignore",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "03.pdf",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "README.md",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "infra/.gitignore",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/.terraform.lock.hcl",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/README.md",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/cega-theme.zip",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/deploy-veto.sh",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/deploy-wordpress.sh",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/install-docker.sh",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/main.tf",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/outputs.tf",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/publish-veto.sh",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/terraform.tfvars.example",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/variables.tf",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/versions.tf",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "infra/wordpress.compose.yml",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "veto",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "veto/.gitattributes",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "veto/.gitignore",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "veto/Readme.md",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "veto/docs",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "veto/evidence",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "veto/fixtures",
+                     "type":  "tree"
+                 },
+                 {
+                     "path":  "veto/requirements-dev.txt",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "veto/requirements-lock.txt",
+                     "type":  "blob"
+                 },
+                 {
+                     "path":  "veto/requirements.txt",
+                     "type":  "blob"
+                 }
+             ],
+    "coal-ping-pong":  [
+                           {
+                               "path":  ".gitignore",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "AFD.EXE",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "README.md",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "gameplay.gif",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "gameplay.mp4",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "linux.sh",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "nasm.exe",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "project.asm",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "test.asm",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "windows.bat",
+                               "type":  "blob"
+                           }
+                       ],
+    "fairgig":  [
+                    {
+                        "path":  ".gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".gitlab-ci.yml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "backend",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/analytics-service",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/anomaly-service",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/api-gateway",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/auth-service",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/certificate-service",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/docker-compose.yml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "backend/earnings-service",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/grievance-service",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/shared-agent-service",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "earnings_template.csv",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "frontend/.dockerignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/.gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/Dockerfile",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/Dockerfile.dev",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/README.md",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/docker-compose.yml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/docs",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "frontend/eslint.config.js",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/index.html",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/nginx.conf",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/package-lock.json",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/package.json",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/postcss.config.js",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/public",
+                        "type":  "tree"
+                    }
+                ],
+    "logisim":  [
+                    {
+                        "path":  ".gitattributes",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  ".idea/.gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/compiler.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/dataSources.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/encodings.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/jarRepositories.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/misc.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/vcs.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "README.md",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "build.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "demo/Circuit_2.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo/Main_Circuit.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo/Simulate.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo/multi_circuits.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "doc",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "doc/allclasses-index.html",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "doc/allpackages-index.html",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "doc/element-list",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "doc/help-doc.html",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "doc/index-all.html",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "doc/index.html",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "doc/legal",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "doc/member-search-index.js",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "doc/module-search-index.js",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "doc/org",
+                        "type":  "tree"
+                    }
+                ],
+    "book-exchange":  [
+                          {
+                              "path":  ".gitattributes",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  ".gitignore",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "README.md",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "backend",
+                              "type":  "tree"
+                          },
+                          {
+                              "path":  "backend/.gitignore",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "backend/config",
+                              "type":  "tree"
+                          },
+                          {
+                              "path":  "backend/controllers",
+                              "type":  "tree"
+                          },
+                          {
+                              "path":  "backend/db.sql",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "backend/middleware",
+                              "type":  "tree"
+                          },
+                          {
+                              "path":  "backend/models",
+                              "type":  "tree"
+                          },
+                          {
+                              "path":  "backend/package-lock.json",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "backend/package.json",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "backend/policies.sql",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "backend/routes",
+                              "type":  "tree"
+                          },
+                          {
+                              "path":  "backend/server.js",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "backend/services",
+                              "type":  "tree"
+                          },
+                          {
+                              "path":  "backend/token.js",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "demo",
+                              "type":  "tree"
+                          },
+                          {
+                              "path":  "demo/abusiveChat.png",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "demo/chat.png",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "demo/createStall.png",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "demo/dashboard.png",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "demo/forum.png",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "demo/landingpage1.png",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "demo/landingpage2.png",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "demo/landingpage3.png",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "demo/landingpage4.png",
+                              "type":  "blob"
+                          },
+                          {
+                              "path":  "demo/landingpage5.png",
+                              "type":  "blob"
+                          }
+                      ],
+    "uncooked":  [
+                     {
+                         "path":  ".gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".github",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  ".github/dependabot.yml",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".github/workflows",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  ".gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "README.md",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "SECURITY.md",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "UnCooked.docx",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "UnCooked.pdf",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "VERSION",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "ansible",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "ansible/README.md",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "ansible/ansible.cfg",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "ansible/inventory",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "ansible/playbooks",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "ansible/roles",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "docs",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "docs/PHASE02.md",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "docs/architecture.md",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "docs/architecture.svg",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "docs/findings.md",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "docs/github-cd-vars.example.txt",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "docs/post-incident.md",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "files",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "files/branches.csv",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "files/courses.csv",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "files/registered-courses.csv",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "files/slots.csv",
+                         "type":  "blob"
+                     }
+                 ],
+    "cega-web":  [
+                     {
+                         "path":  ".gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".gitlab-ci.yml",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "files",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "files/branches.csv",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "files/courses.csv",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "files/registered-courses.csv",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "files/slots.csv",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "files/students.csv",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "terraform",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "terraform/.terraform.lock.hcl",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "terraform/main.tf",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "web",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "web/.gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "web/.gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "web/agent",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "web/aws.md",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "web/backend",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "web/docker-compose.ci.yml",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "web/docker-compose.prod.yml",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "web/docker-compose.yml",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "web/frontend",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "web/run.txt",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "web/scripts",
+                         "type":  "tree"
+                     }
+                 ],
+    "awaz-e-khidmat":  [
+                           {
+                               "path":  ".gitignore",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "AGENTS.md",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "FLOW.md",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "PLAN.md",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "Qwen Local Hackathon 2026 Kickoff.pdf",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "README.md",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend",
+                               "type":  "tree"
+                           },
+                           {
+                               "path":  "backend/.env.example",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/INTAKE_PILOT.md",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/agent",
+                               "type":  "tree"
+                           },
+                           {
+                               "path":  "backend/app.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/asr",
+                               "type":  "tree"
+                           },
+                           {
+                               "path":  "backend/automation",
+                               "type":  "tree"
+                           },
+                           {
+                               "path":  "backend/config.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/intake_api.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/intake_candidates.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/intake_controller.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/intake_gguf.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/intake_json.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/intake_model.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/knowledge_base",
+                               "type":  "tree"
+                           },
+                           {
+                               "path":  "backend/local_media.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/main.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/requirements-runtime.txt",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/requirements.txt",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/test_app.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/test_intake_controller.py",
+                               "type":  "blob"
+                           },
+                           {
+                               "path":  "backend/tts",
+                               "type":  "tree"
+                           }
+                       ],
+    "xr-suite":  [
+                     {
+                         "path":  ".gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".vscode",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  ".vscode/extensions.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".vscode/launch.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".vscode/settings.json",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "Assets",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "Assets/Animations.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "Assets/Animations",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "Assets/BNG Framework.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "Assets/BNG Framework",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "Assets/HDRPDefaultResources.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "Assets/HDRPDefaultResources",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "Assets/Plugins.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "Assets/Plugins",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "Assets/Prefabs.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "Assets/Prefabs",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "Assets/Resources.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "Assets/Resources",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "Assets/Scenes.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "Assets/Scenes",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "Assets/Scripts.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "Assets/Scripts",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "Assets/Settings.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "Assets/Settings",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "Assets/Sprites.meta",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "Assets/Sprites",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "Assets/TextMesh Pro.meta",
+                         "type":  "blob"
+                     }
+                 ],
+    "quizify":  [
+                    {
+                        "path":  ".gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  ".idea/.gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/Quizify.iml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/compiler.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/encodings.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/inspectionProfiles",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  ".idea/jarRepositories.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/misc.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea/vcs.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".vscode",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  ".vscode/settings.json",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "Backend",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "Backend/.gitattributes",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "Backend/.gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "Backend/.mvn",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "Backend/mvnw",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "Backend/mvnw.cmd",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "Backend/pom.xml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "Backend/src",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "DESIGN_PATTERNS.md",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "README.md",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "RUN.md",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "Readme.txt",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "Screenshots",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "Screenshots/addUser.jpg",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "Screenshots/adminReport.jpg",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "Screenshots/createQuiz.jpg",
+                        "type":  "blob"
+                    }
+                ],
+    "captain-co":  [
+                       {
+                           "path":  ".gitattributes",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  ".gitignore",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "README.md",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "backend",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "backend/process_data.py",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "backend/server.py",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "demo/00.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/0002.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/002.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/01.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/02.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/03.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/04.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/05.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/06.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "frontend/.gitignore",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/README.md",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/eslint.config.js",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/index.html",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/package-lock.json",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/package.json",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/src",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "frontend/vite.config.js",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "model",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "model/model.ipynb",
+                           "type":  "blob"
+                       }
+                   ],
+    "flops-vs-fps":  [
+                         {
+                             "path":  ".env.example",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  ".gitignore",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  ".gitlab-ci.yml",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "FINAL_SUBMISSION.md",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "L4",
+                             "type":  "tree"
+                         },
+                         {
+                             "path":  "L4/README.md",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "L4/configurations",
+                             "type":  "tree"
+                         },
+                         {
+                             "path":  "L4/raw_results",
+                             "type":  "tree"
+                         },
+                         {
+                             "path":  "L4/tables",
+                             "type":  "tree"
+                         },
+                         {
+                             "path":  "Latex",
+                             "type":  "tree"
+                         },
+                         {
+                             "path":  "Latex/confusion_table.tex",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "Latex/cross_deit_b.tex",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "Latex/cross_deit_s.tex",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "Latex/discussion.tex",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "Latex/figures",
+                             "type":  "tree"
+                         },
+                         {
+                             "path":  "Latex/main.tex",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "Latex/ref.bib",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "README.md",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "The-Main-Phase(phase 4).md",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "apps",
+                             "type":  "tree"
+                         },
+                         {
+                             "path":  "apps/modal_benchmark.py",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "apps/modal_step8.py",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "apps/modal_step9.py",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "apps/modal_train.py",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "checkpoints",
+                             "type":  "tree"
+                         },
+                         {
+                             "path":  "checkpoints/README.md",
+                             "type":  "blob"
+                         },
+                         {
+                             "path":  "figures",
+                             "type":  "tree"
+                         },
+                         {
+                             "path":  "figures/README.md",
+                             "type":  "blob"
+                         }
+                     ],
+    "agentic-ai":  [
+                       {
+                           "path":  ".gitattributes",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  ".gitignore",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "AWS",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "AWS/CloudFormation",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "AWS/Teraform",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "CUDA-Programming",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "CUDA-Programming/01_grid.cu",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "CUDA-Programming/cuda-nvcc.ipynb",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "Corrective-RAG",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "Corrective-RAG/architecture.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "Corrective-RAG/cRAG.py",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "Docker",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "Docker/cmd.md",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "Docker/custom.yml",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "Docker/docker-compose.yml",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "Docker/logger",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "Docker/multi-stage",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "Docker/server",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "Docker/validator",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "Kubernetes",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "Kubernetes/Files",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "Kubernetes/Infra",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "Kubernetes/System",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "Kubernetes/architecture.md",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "Kubernetes/cmd.md",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "LangGraph",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "LangGraph/HITL",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "LangGraph/Memory",
+                           "type":  "tree"
+                       }
+                   ],
+    "codigram":  [
+                     {
+                         "path":  ".gitattributes",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".idea",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  ".idea/.gitignore",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".idea/encodings.xml",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".idea/misc.xml",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".idea/vcs.xml",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  ".mvn",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  ".mvn/wrapper",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "README.md",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "demo",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "demo/Class.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "demo/ERD.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "demo/GeneratedCode.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "demo/GenrateCodeFiles.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "demo/HomePage.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "demo/LoadingAnim.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "demo/PromptPanel.png",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "mvnw",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "mvnw.cmd",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "pom.xml",
+                         "type":  "blob"
+                     },
+                     {
+                         "path":  "src",
+                         "type":  "tree"
+                     },
+                     {
+                         "path":  "src/main",
+                         "type":  "tree"
+                     }
+                 ],
+    "swe-agents":  [
+                       {
+                           "path":  ".gitattributes",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  ".gitignore",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "README.md",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "backend",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "backend/app",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "backend/requirements.txt",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "demo/00.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/01.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/02.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/03.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/04.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/05.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "demo/06.png",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "frontend/.gitignore",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/.oxlintrc.json",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/README.md",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/index.html",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/package-lock.json",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/package.json",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/public",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "frontend/src",
+                           "type":  "tree"
+                       },
+                       {
+                           "path":  "frontend/tsconfig.app.json",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/tsconfig.json",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/tsconfig.node.json",
+                           "type":  "blob"
+                       },
+                       {
+                           "path":  "frontend/vite.config.ts",
+                           "type":  "blob"
+                       }
+                   ],
+    "fast-ex":  [
+                    {
+                        "path":  ".gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".gitlab-ci.yml",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".vscode",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  ".vscode/settings.json",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "LICENSE",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "README.md",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "api_endpoints.json",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "client/.dockerignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client/.gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client/Dockerfile",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client/README.md",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client/eslint.config.js",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client/index.html",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client/nginx.conf",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client/package-lock.json",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client/package.json",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client/postcss.config.js",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client/public",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "client/src",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "client/tailwind.config.js",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "client/vite.config.js",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "demo/01.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo/02.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo/03.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo/04.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo/05.png",
+                        "type":  "blob"
+                    }
+                ],
+    "mbti-co":  [
+                    {
+                        "path":  ".gitattributes",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  ".idea",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  ".idea/.gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "README.md",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "backend",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/app.py",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "backend/config.py",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "backend/controllers",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/debug",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/models",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/services",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "backend/utils",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "demo",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "demo/01.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo/02.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo/03.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "demo/04.png",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "docs",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "docs/Proposal",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "docs/api.json",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "docs/architecture",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "docs/notion.txt",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "docs/optimizers",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "frontend",
+                        "type":  "tree"
+                    },
+                    {
+                        "path":  "frontend/.gitignore",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/README.md",
+                        "type":  "blob"
+                    },
+                    {
+                        "path":  "frontend/eslint.config.js",
+                        "type":  "blob"
+                    }
+                ]
+}

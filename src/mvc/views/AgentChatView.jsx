@@ -1,7 +1,21 @@
 import { useMemo, useState } from 'react';
-import { ArrowLeft, Bot, Lock, Plus, RotateCcw, Search, Send } from 'lucide-react';
+import { ArrowLeft, Bot, FileCode2, Folder, Lock, Plus, RotateCcw, Search, Send } from 'lucide-react';
 import { SUGGESTED_PROMPTS } from '../models/agentModel';
 import { PROJECTS } from '../models/projectsModel';
+import projectTrees from '../../data/projectTrees.json';
+
+const PORTFOLIO_TREE = [
+  { path: 'src/mvc', type: 'tree' },
+  { path: 'src/mvc/models', type: 'tree' },
+  { path: 'src/mvc/controllers', type: 'tree' },
+  { path: 'src/mvc/views', type: 'tree' },
+  { path: 'modal_backend', type: 'tree' },
+  { path: 'modal_backend/app.py', type: 'blob' },
+  { path: 'modal_backend/distill_and_finetune.py', type: 'blob' },
+  { path: 'modal_backend/guardrails.py', type: 'blob' },
+  { path: 'cloudflare-worker', type: 'tree' },
+  { path: 'cloudflare-worker/worker.js', type: 'blob' },
+];
 
 const AVATAR_COLORS = [
   '#84cc16',
@@ -256,54 +270,86 @@ export function AgentChatView({
           </div>
         </div>
 
-        <aside className="hidden min-h-0 flex-col justify-between border-l border-zinc-200 bg-zinc-50/50 p-4 lg:col-span-3 lg:flex">
-          <div className="space-y-4">
-            <div className="flex flex-col items-center rounded-2xl border border-zinc-200 bg-white p-4 text-center">
-              <AgentAvatar color={activeColor} size={56} />
-              <p className="mt-3 text-xs font-semibold text-zinc-950">
-                {activeProject ? activeProject.title : 'General Profile Agent'}
+        <aside className="hidden min-h-0 flex-col gap-3 border-l border-zinc-200 bg-zinc-50/50 p-4 lg:col-span-3 lg:flex">
+          <div className="shrink-0 flex flex-col items-center rounded-2xl border border-zinc-200 bg-white p-4 text-center">
+            <AgentAvatar color={activeColor} size={48} />
+            <p className="mt-2.5 text-xs font-semibold text-zinc-950">
+              {activeProject ? activeProject.title : 'General Profile Agent'}
+            </p>
+            <span className="mt-1 rounded-full bg-zinc-100 px-2.5 py-0.5 font-mono text-[10px] text-zinc-600">
+              {activeProject ? activeProject.category : 'Portfolio Lead'}
+            </span>
+          </div>
+
+          <div className="shrink-0 space-y-2.5 rounded-2xl border border-zinc-200 bg-white p-3.5 text-xs">
+            <div>
+              <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
+                Model Engine
               </p>
-              <span className="mt-1 rounded-full bg-zinc-100 px-2.5 py-0.5 font-mono text-[10px] text-zinc-600">
-                {activeProject ? activeProject.category : 'Portfolio Lead'}
-              </span>
+              <select
+                value={selectedModel}
+                onChange={(e) => setSelectedModel(e.target.value)}
+                aria-label="Select AI Model"
+                className="mt-1.5 w-full rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1.5 text-xs font-medium text-zinc-900 focus:border-blue-500 focus:outline-none"
+              >
+                {models.map((m) => (
+                  <option key={m.id} value={m.id}>
+                    {m.name}
+                  </option>
+                ))}
+              </select>
             </div>
 
-            <div className="space-y-2.5 rounded-2xl border border-zinc-200 bg-white p-3.5 text-xs">
-              <div>
-                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
-                  Model Engine
-                </p>
-                <select
-                  value={selectedModel}
-                  onChange={(e) => setSelectedModel(e.target.value)}
-                  aria-label="Select AI Model"
-                  className="mt-1.5 w-full rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1.5 text-xs font-medium text-zinc-900 focus:border-blue-500 focus:outline-none"
-                >
-                  {models.map((m) => (
-                    <option key={m.id} value={m.id}>
-                      {m.name}
-                    </option>
-                  ))}
-                </select>
-                <p className="mt-1.5 text-[11px] text-zinc-500">
-                  {models.find((m) => m.id === selectedModel)?.description}
-                </p>
-              </div>
-
-              <div className="border-t border-zinc-100 pt-2.5">
-                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
-                  Context Description
-                </p>
-                <p className="mt-1 line-clamp-4 text-[11px] leading-relaxed text-zinc-600">
-                  {activeProject
-                    ? activeProject.summary
-                    : 'Grounded on Muhammad Ahmad Butt’s resume, US$1,500+ freelance delivery, TA work, and public engineering repos.'}
-                </p>
-              </div>
+            <div className="border-t border-zinc-100 pt-2">
+              <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
+                Context
+              </p>
+              <p className="mt-1 line-clamp-2 text-[11px] leading-relaxed text-zinc-600">
+                {activeProject
+                  ? activeProject.summary
+                  : 'Resume, US$1,500+ freelance delivery, TA work & public repos.'}
+              </p>
             </div>
           </div>
 
-          <div className="rounded-xl border border-zinc-200 bg-white p-3 text-[11px] text-zinc-600">
+          <div className="flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white p-3.5">
+            <p className="shrink-0 text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
+              Project Tree
+            </p>
+            <div className="mt-2 min-h-0 flex-1 space-y-1 overflow-y-auto pr-1 font-mono text-[11px]">
+              {activeProject?.isPrivateClient ? (
+                <div className="flex items-center gap-2 rounded-lg border border-zinc-200 bg-zinc-50 p-2.5 text-zinc-500">
+                  <Lock className="h-3.5 w-3.5 shrink-0" />
+                  <span>Source tree hidden under NDA</span>
+                </div>
+              ) : (
+                (selectedScope === 'about'
+                  ? PORTFOLIO_TREE
+                  : projectTrees[selectedScope] || []
+                ).map((entry) => {
+                  const parts = entry.path.split('/');
+                  const name = parts[parts.length - 1];
+                  const depth = parts.length - 1;
+                  return (
+                    <div
+                      key={entry.path}
+                      style={{ paddingLeft: `${depth * 12}px` }}
+                      className="flex items-center gap-1.5 truncate py-0.5 text-zinc-700"
+                    >
+                      {entry.type === 'tree' ? (
+                        <Folder className="h-3.5 w-3.5 shrink-0 text-blue-500" />
+                      ) : (
+                        <FileCode2 className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
+                      )}
+                      <span className="truncate">{name}</span>
+                    </div>
+                  );
+                })
+              )}
+            </div>
+          </div>
+
+          <div className="shrink-0 rounded-xl border border-zinc-200 bg-white p-3 text-[11px] text-zinc-600">
             <div className="flex items-center gap-1.5 font-semibold text-zinc-900">
               <Bot className="h-3.5 w-3.5 text-blue-600" />
               <span>Guardrails Active</span>

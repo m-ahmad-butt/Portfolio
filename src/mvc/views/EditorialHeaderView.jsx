@@ -6,6 +6,7 @@ const MENU_LINKS = [
   { id: 'home', label: 'Home' },
   { id: 'kpis', label: 'KPIs & Analytics' },
   { id: 'projects', label: 'Projects & Demos' },
+  { id: 'ta-org', label: 'TA-Organization' },
   { id: 'experience', label: 'Experience & Skills' },
   { id: 'agent', label: 'AI Portfolio Agent' },
 ];
