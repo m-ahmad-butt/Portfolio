@@ -61,7 +61,7 @@ export function ContributionGraphView() {
             </a>
           </div>
 
-          <div className="overflow-x-auto pb-2">
+          <div className="no-scrollbar overflow-x-auto pb-1">
             <div className="inline-flex gap-[3px]">
               {weeks.map((week, wi) => (
                 <div key={wi} className="flex flex-col gap-[3px]">

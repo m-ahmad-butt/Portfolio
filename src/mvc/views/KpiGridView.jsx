@@ -288,34 +288,59 @@ export function KpiGridView({ showRevenueModal, setShowRevenueModal }) {
               </p>
             </div>
 
-            <div className="mt-6 overflow-x-auto pb-1">
-              <div className="flex h-44 min-w-[440px] items-end gap-2 sm:min-w-0 sm:gap-3">
-                {CLIENT_REVENUE_BREAKDOWN.map((item) => {
-                  const heightPct = Math.max(12, Math.round((item.amount / maxAmount) * 100));
-                  const shortName = item.client.split(' ')[0];
-                  return (
-                    <button
-                      key={item.client}
-                      type="button"
-                      onMouseEnter={() => setHoveredClient(item)}
-                      onFocus={() => setHoveredClient(item)}
-                      onClick={() => setShowRevenueModal(true)}
-                      className="group flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-1.5"
-                    >
-                      <span className="font-mono text-[10px] font-semibold text-zinc-600 opacity-0 transition-opacity group-hover:opacity-100">
+            <div className="mt-5 space-y-2.5 sm:hidden">
+              {CLIENT_REVENUE_BREAKDOWN.map((item) => {
+                const widthPct = Math.max(10, Math.round((item.amount / maxAmount) * 100));
+                return (
+                  <button
+                    key={item.client}
+                    type="button"
+                    onClick={() => setShowRevenueModal(true)}
+                    className="block w-full text-left"
+                  >
+                    <div className="flex items-center justify-between text-xs">
+                      <span className="truncate font-medium text-zinc-800">{item.client}</span>
+                      <span className="font-mono text-[11px] font-semibold text-zinc-950">
                         US${item.amount}
                       </span>
+                    </div>
+                    <div className="mt-1 h-2 w-full overflow-hidden rounded-full bg-zinc-100">
                       <div
-                        style={{ height: `${heightPct}%` }}
-                        className="w-full rounded-t-lg bg-zinc-950 transition-all group-hover:bg-zinc-600"
+                        style={{ width: `${widthPct}%` }}
+                        className="h-full rounded-full bg-zinc-950"
                       />
-                      <span className="w-full truncate text-center text-[10px] font-medium text-zinc-500">
-                        {shortName}
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="mt-6 hidden h-44 items-end gap-3 sm:flex">
+              {CLIENT_REVENUE_BREAKDOWN.map((item) => {
+                const heightPct = Math.max(12, Math.round((item.amount / maxAmount) * 100));
+                const shortName = item.client.split(' ')[0];
+                return (
+                  <button
+                    key={item.client}
+                    type="button"
+                    onMouseEnter={() => setHoveredClient(item)}
+                    onFocus={() => setHoveredClient(item)}
+                    onClick={() => setShowRevenueModal(true)}
+                    className="group flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-1.5"
+                  >
+                    <span className="font-mono text-[10px] font-semibold text-zinc-600 opacity-0 transition-opacity group-hover:opacity-100">
+                      US${item.amount}
+                    </span>
+                    <div
+                      style={{ height: `${heightPct}%` }}
+                      className="w-full rounded-t-lg bg-zinc-950 transition-all group-hover:bg-zinc-600"
+                    />
+                    <span className="w-full truncate text-center text-[10px] font-medium text-zinc-500">
+                      {shortName}
+                    </span>
+                  </button>
+                );
+              })}
             </div>
           </div>
 
