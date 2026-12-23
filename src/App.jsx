@@ -8,7 +8,6 @@ import { ProjectsView } from './mvc/views/ProjectsView';
 import { ProjectDrawerView } from './mvc/views/ProjectDrawerView';
 import { ExperienceSkillsView } from './mvc/views/ExperienceSkillsView';
 import { AgentChatView } from './mvc/views/AgentChatView';
-import { FooterView } from './mvc/views/FooterView';
 
 export default function App() {
   const portfolio = usePortfolioController();
@@ -64,8 +63,6 @@ export default function App() {
           <AgentChatView {...agent} onBackHome={() => portfolio.setActivePage('home')} />
         )}
       </main>
-
-      {portfolio.activePage !== 'home' && portfolio.activePage !== 'agent' && <FooterView />}
 
       <ProjectDrawerView
         project={portfolio.activeProject}

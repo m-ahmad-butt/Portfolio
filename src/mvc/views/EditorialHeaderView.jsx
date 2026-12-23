@@ -16,31 +16,29 @@ export function EditorialHeaderView({ activePage, onNavigate }) {
 
   return (
     <>
-      <header className="sticky top-0 z-40 border-b border-zinc-200 bg-white/95 backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6 sm:px-10">
-          <div className="flex items-center gap-4">
-            <button
-              type="button"
-              onClick={() => onNavigate('home')}
-              className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-zinc-50 px-3.5 py-1.5 text-xs font-semibold text-zinc-950 transition-colors hover:border-zinc-950 hover:bg-zinc-950 hover:text-white"
-            >
-              <ArrowLeft className="h-3.5 w-3.5" />
-              <span>AHMAD.</span>
-            </button>
-            <span className="font-mono text-xs uppercase tracking-widest text-zinc-400">
-              / {currentLabel}
-            </span>
-          </div>
-
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 pt-6 sm:px-10">
+        <div className="flex items-center gap-3">
           <button
             type="button"
-            onClick={() => setMenuOpen(true)}
-            className="font-mono text-xs font-semibold uppercase tracking-widest text-zinc-950 transition-opacity hover:opacity-60"
+            onClick={() => onNavigate('home')}
+            className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-zinc-50 px-3.5 py-1.5 text-xs font-semibold text-zinc-950 transition-colors hover:border-zinc-950 hover:bg-zinc-950 hover:text-white"
           >
-            MENU ::
+            <ArrowLeft className="h-3.5 w-3.5" />
+            <span>AHMAD.</span>
           </button>
+          <span className="font-mono text-xs uppercase tracking-widest text-zinc-400">
+            / {currentLabel}
+          </span>
         </div>
-      </header>
+
+        <button
+          type="button"
+          onClick={() => setMenuOpen(true)}
+          className="font-mono text-xs font-semibold uppercase tracking-widest text-zinc-950 transition-opacity hover:opacity-60"
+        >
+          MENU ::
+        </button>
+      </div>
 
       {menuOpen && (
         <div
