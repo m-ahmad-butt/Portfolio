@@ -214,7 +214,7 @@ export function AgentChatView({
               type="button"
               onClick={resetChat}
               title="New conversation"
-              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-600 text-white transition-colors hover:bg-blue-700"
+              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-zinc-950 text-white transition-colors hover:bg-zinc-800"
             >
               <Plus className="h-4 w-4" />
             </button>
@@ -353,7 +353,7 @@ export function AgentChatView({
                 <div
                   className={`max-w-[86%] rounded-2xl px-4 py-2.5 text-xs leading-relaxed whitespace-pre-wrap ${
                     msg.role === 'user'
-                      ? 'bg-blue-600 text-white'
+                      ? 'bg-zinc-950 text-white'
                       : 'border border-zinc-200 bg-zinc-50 text-zinc-800'
                   }`}
                 >
@@ -383,7 +383,7 @@ export function AgentChatView({
                   key={p}
                   type="button"
                   onClick={() => sendMessage(p)}
-                  className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-1 text-[11px] text-zinc-700 transition-colors hover:border-blue-400 hover:text-blue-700"
+                  className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-1 text-[11px] text-zinc-700 transition-colors hover:border-zinc-950 hover:bg-zinc-950 hover:text-white"
                 >
                   {p}
                 </button>
@@ -402,12 +402,12 @@ export function AgentChatView({
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 placeholder="Hi, what do you need today?"
-                className="flex-1 rounded-xl border border-zinc-200 bg-zinc-50 px-3.5 py-2.5 text-xs text-zinc-950 placeholder:text-zinc-400 focus:border-blue-500 focus:bg-white focus:outline-none"
+                className="flex-1 rounded-xl border border-zinc-200 bg-zinc-50 px-3.5 py-2.5 text-xs text-zinc-950 placeholder:text-zinc-400 focus:border-zinc-950 focus:bg-white focus:outline-none"
               />
               <button
                 type="submit"
                 disabled={isLoading || !input.trim()}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2.5 text-xs font-medium text-white transition-colors hover:bg-blue-700 disabled:opacity-40"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-zinc-950 px-4 py-2.5 text-xs font-medium text-white transition-colors hover:bg-zinc-800 disabled:opacity-40"
               >
                 <Send className="h-3.5 w-3.5" />
                 <span>Send</span>
