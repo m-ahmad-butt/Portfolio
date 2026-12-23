@@ -14,6 +14,7 @@ const MENU_LINKS = [
 export function HomePageView({ onNavigate }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [summaryOpen, setSummaryOpen] = useState(false);
+  const [cursorPos, setCursorPos] = useState({ x: 0, y: 0, visible: false });
 
   return (
     <div className="relative flex min-h-screen flex-col justify-between bg-white px-6 py-8 text-zinc-950 sm:px-10 sm:py-10">
@@ -57,14 +58,28 @@ export function HomePageView({ onNavigate }) {
           <button
             type="button"
             onClick={() => setSummaryOpen(true)}
+            onMouseMove={(e) => {
+              const rect = e.currentTarget.getBoundingClientRect();
+              setCursorPos({
+                x: e.clientX - rect.left,
+                y: e.clientY - rect.top,
+                visible: true,
+              });
+            }}
+            onMouseLeave={() => setCursorPos((prev) => ({ ...prev, visible: false }))}
             className="relative cursor-pointer focus:outline-none"
           >
             <h1 className="select-none text-center font-extrabold uppercase leading-[0.8] tracking-[-0.06em] text-zinc-950 transition-opacity group-hover:opacity-85 text-[22vw] sm:text-[21vw]">
               AHMAD.
             </h1>
-            <span className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 scale-95 rounded-full bg-zinc-950 px-4 py-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-white opacity-0 shadow-lg transition-all duration-200 group-hover:scale-100 group-hover:opacity-100">
-              Click me
-            </span>
+            {cursorPos.visible && (
+              <span
+                style={{ left: `${cursorPos.x}px`, top: `${cursorPos.y}px` }}
+                className="pointer-events-none absolute -translate-x-1/2 -translate-y-full -mt-3 rounded-full bg-zinc-950 px-4 py-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-lg"
+              >
+                Click me
+              </span>
+            )}
           </button>
         </div>
         <div className="mt-6 flex flex-wrap items-center justify-center gap-2 sm:gap-3">

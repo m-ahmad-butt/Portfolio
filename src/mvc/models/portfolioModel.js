@@ -121,6 +121,7 @@ export const RESEARCH = {
   summary:
     'Benchmarked DeiT-S and DeiT-B on Mini-ImageNet (5,000-image test set) across NVIDIA RTX 4050 and NVIDIA L4 GPUs to measure whether lower theoretical FLOPs translate into real-world FPS throughput.',
   repoUrl: 'https://github.com/m-ahmad-butt/FLOPS-vs-FPS',
+  paperUrl: '/research-paper.pdf',
 };
 
 export const ACHIEVEMENTS = [

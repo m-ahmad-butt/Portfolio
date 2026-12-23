@@ -59,12 +59,12 @@ export function ExperienceSkillsView() {
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-zinc-600">{RESEARCH.summary}</p>
                 <a
-                  href={RESEARCH.repoUrl}
+                  href={RESEARCH.paperUrl}
                   target="_blank"
                   rel="noreferrer"
                   className="mt-3 inline-flex items-center gap-1 text-xs font-medium text-zinc-950 underline underline-offset-4"
                 >
-                  <span>View Benchmark Repository</span>
+                  <span>View Research Paper (PDF)</span>
                   <ArrowUpRight className="h-3 w-3" />
                 </a>
               </div>
