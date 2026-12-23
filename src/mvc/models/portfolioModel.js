@@ -23,9 +23,7 @@ export const PROFILE = {
     { label: 'Hugging Face', url: 'https://huggingface.co/m-ahmad-butt' },
   ],
   resumes: [
-    { label: 'General Resume', url: '/resume/web-resume.pdf' },
-    { label: 'AI / ML Resume', url: '/resume/ai-resume.pdf' },
-    { label: 'Internship Letter', url: '/resume/exp-letter.pdf' },
+    { label: 'Resume (PDF)', url: '/resume.pdf' },
   ],
 };
 
