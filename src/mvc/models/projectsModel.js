@@ -98,6 +98,7 @@ export const PROJECTS = [
     tags: ['TypeScript', 'Multi-Agent AI', 'Browser Automation', 'Full Stack'],
     githubUrl: 'https://github.com/m-ahmad-butt/JudgeX',
     liveUrl: null,
+    proposalUrl: '/judgex-proposal.pdf',
     demoImage: '/demos/JUDGEX-1.png',
     demoImages: ['/demos/JUDGEX-1.png', '/demos/JUDGEX-2.png', '/demos/JUDEGX-3.png'],
   },
@@ -163,7 +164,7 @@ export const PROJECTS = [
     githubUrl: 'https://github.com/m-ahmad-butt/SWE-Agents',
     liveUrl: null,
     demoImage: '/demos/potfolio-01.png',
-    demoImages: ['/demos/potfolio-01.png', '/demos/portfolio-2.png'],
+    demoImages: ['/demos/potfolio-01.png', '/demos/portfolio-2.png', '/demos/portfolio-3.png'],
   },
   {
     id: 'municipal-lien',
