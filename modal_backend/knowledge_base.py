@@ -23,10 +23,12 @@ Achievements:
 - 2nd Place, Riphah RC3 Speed Programming (2025)
 
 Skills:
-- Languages/Frameworks: JavaScript, TypeScript, Python, Java, C++, C#, React, Next.js, Node.js, Express, FastAPI, Tailwind CSS
-- Cloud/DevOps/Security: AWS, Terraform, Ansible, Docker, Kubernetes, GitHub Actions, GitLab CI, Argo CD, Cloudflare, Nginx, YARA
-- Data/Messaging: PostgreSQL, MongoDB, Redis, Kafka, RabbitMQ, Supabase, MySQL, ChromaDB, FAISS
-- AI/NLP: LangChain, LangGraph, vLLM, QLoRA, Hugging Face, PyTorch, XLM-RoBERTa, Modal, RAG
+- Languages: JavaScript, TypeScript, Python, Java, C, C++, C#, PHP, Shell, HCL, Liquid, 8088 Assembly
+- Backend & Microservices: Spring Boot, Spring Security, Hibernate ORM, Prisma, Node.js, Express, NestJS, FastAPI, Flask, Eureka, OAuth2, JWT, Stripe
+- Frontend, Desktop & XR: React, Next.js, Tailwind CSS, JavaFX, Java Swing, Unity, ARCore, AR Foundation, Vuforia, Meta Quest 3
+- Cloud, DevOps & Security: AWS, AWS S3, GCP, Terraform, Ansible, Docker, Kubernetes, GitHub Actions, GitLab CI, Argo CD, Cloudflare, Nginx, YARA
+- Data & Brokers: PostgreSQL, MongoDB, Redis, Apache Kafka, RabbitMQ, BullMQ, Supabase, MySQL, ChromaDB, FAISS
+- AI, ML & Agentic: LangChain, LangGraph, LangSmith, Langfuse, MCP, vLLM, QLoRA, Unsloth, PEFT, Hugging Face, PyTorch, TensorFlow, OpenCV, XLM-RoBERTa, Ollama, Modal, RAG
 """
 
 PROJECT_CONTEXTS = {

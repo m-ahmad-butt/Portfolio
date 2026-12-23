@@ -143,19 +143,27 @@ export const ACHIEVEMENTS = [
 
 export const SKILLS = [
   {
-    group: 'Languages & Frameworks',
-    items: ['JavaScript', 'TypeScript', 'Python', 'Java', 'C++', 'C#', 'React', 'Next.js', 'Node.js', 'Express', 'FastAPI', 'Tailwind CSS'],
+    group: 'Languages & Core',
+    items: ['JavaScript', 'TypeScript', 'Python', 'Java', 'C', 'C++', 'C#', 'PHP', 'Shell', 'HCL', 'Liquid', '8088 Assembly'],
+  },
+  {
+    group: 'Backend, Spring & Microservices',
+    items: ['Spring Boot', 'Spring Security', 'Hibernate ORM', 'Prisma', 'Node.js', 'Express', 'NestJS', 'FastAPI', 'Flask', 'Eureka', 'OAuth2', 'JWT', 'Stripe'],
+  },
+  {
+    group: 'Frontend, Desktop & XR',
+    items: ['React', 'Next.js', 'Tailwind CSS', 'JavaFX', 'Java Swing', 'Unity', 'ARCore', 'AR Foundation', 'Vuforia', 'Meta Quest 3'],
   },
   {
     group: 'Cloud, DevOps & Security',
-    items: ['AWS', 'Terraform', 'Ansible', 'Docker', 'Kubernetes', 'GitHub Actions', 'GitLab CI', 'Argo CD', 'Cloudflare', 'Nginx', 'YARA'],
+    items: ['AWS', 'AWS S3', 'GCP', 'Terraform', 'Ansible', 'Docker', 'Kubernetes', 'GitHub Actions', 'GitLab CI', 'Argo CD', 'Cloudflare', 'Nginx', 'YARA'],
   },
   {
-    group: 'Data & Messaging',
-    items: ['PostgreSQL', 'MongoDB', 'Redis', 'Kafka', 'RabbitMQ', 'Supabase', 'MySQL', 'ChromaDB', 'FAISS'],
+    group: 'Data & Message Brokers',
+    items: ['PostgreSQL', 'MongoDB', 'Redis', 'Apache Kafka', 'RabbitMQ', 'BullMQ', 'Supabase', 'MySQL', 'ChromaDB', 'FAISS'],
   },
   {
-    group: 'AI, NLP & Fine-Tuning',
-    items: ['LangChain', 'LangGraph', 'vLLM', 'QLoRA', 'Hugging Face', 'PyTorch', 'XLM-RoBERTa', 'Modal', 'RAG'],
+    group: 'AI, ML & Agentic Systems',
+    items: ['LangChain', 'LangGraph', 'LangSmith', 'Langfuse', 'MCP', 'vLLM', 'QLoRA', 'Unsloth', 'PEFT', 'Hugging Face', 'PyTorch', 'TensorFlow', 'OpenCV', 'XLM-RoBERTa', 'Ollama', 'Modal', 'RAG'],
   },
 ];

@@ -109,7 +109,7 @@ export function ExperienceSkillsView() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {SKILLS.map((group) => (
               <div key={group.group} className="rounded-xl border border-zinc-200 bg-white p-4">
                 <h3 className="text-xs font-semibold text-zinc-950">{group.group}</h3>
