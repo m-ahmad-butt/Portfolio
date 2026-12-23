@@ -17,10 +17,6 @@
                             "type":  "blob"
                         },
                         {
-                            "path":  "README.md",
-                            "type":  "blob"
-                        },
-                        {
                             "path":  "backend",
                             "type":  "tree"
                         },
@@ -205,38 +201,6 @@
                             "type":  "tree"
                         },
                         {
-                            "path":  "demo/01.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "demo/02.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "demo/03.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "demo/04.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "demo/05.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "demo/06.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "demo/07.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "demo/08.png",
-                            "type":  "blob"
-                        },
-                        {
                             "path":  "docker-compose.yml",
                             "type":  "blob"
                         },
@@ -254,10 +218,6 @@
                         },
                         {
                             "path":  "frontend/Dockerfile",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/README.md",
                             "type":  "blob"
                         },
                         {
@@ -289,164 +249,8 @@
                             "type":  "tree"
                         },
                         {
-                            "path":  "frontend/public/logo.png",
-                            "type":  "blob"
-                        },
-                        {
                             "path":  "frontend/public/open_peeps",
                             "type":  "tree"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/astro.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/bueno.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/chaotic-good.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/chillin.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/chilly.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/coffee.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/consumer.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/cube-leg.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/ecto-plasma.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/entertainment.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/experiments.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/feliz.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/fling.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/gamestation.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/groceries.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/growth.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/jumping-air.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/kiddo.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/late-for-class.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/looking-ahead.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/mask.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/mechanical-love.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/meela-pantalones.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/new-beginnings.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/pacheco.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/pilot.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/plants.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/polka-pup.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/pondering.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/puppy.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/reflecting.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/roboto.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/rogue.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/runner.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/waiting.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/walking-contradiction.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/whoa.png",
-                            "type":  "blob"
-                        },
-                        {
-                            "path":  "frontend/public/open_peeps/wont-stop.png",
-                            "type":  "blob"
                         },
                         {
                             "path":  "frontend/src",
@@ -671,10 +475,6 @@
                                     "type":  "blob"
                                 },
                                 {
-                                    "path":  "README.md",
-                                    "type":  "blob"
-                                },
-                                {
                                     "path":  "backend",
                                     "type":  "tree"
                                 },
@@ -683,19 +483,11 @@
                                     "type":  "blob"
                                 },
                                 {
-                                    "path":  "evaluation_metrices.md",
-                                    "type":  "blob"
-                                },
-                                {
                                     "path":  "frontend",
                                     "type":  "tree"
                                 },
                                 {
                                     "path":  "frontend/.gitignore",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "frontend/README.md",
                                     "type":  "blob"
                                 },
                                 {
@@ -811,14 +603,6 @@
                                     "type":  "tree"
                                 },
                                 {
-                                    "path":  "model/training_logs/confusion_matrix.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "model/training_logs/sample_predictions.png",
-                                    "type":  "blob"
-                                },
-                                {
                                     "path":  "model/training_logs/train",
                                     "type":  "tree"
                                 },
@@ -828,10 +612,6 @@
                                 },
                                 {
                                     "path":  "model/training_logs/train/events.out.tfevents.1773602337.A-loq-of-nerd.2157.2.v2",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "model/training_logs/training_curves.png",
                                     "type":  "blob"
                                 },
                                 {
@@ -883,23 +663,11 @@
                                     "type":  "tree"
                                 },
                                 {
-                                    "path":  "pre-processing/results/comprehensive_evaluation.png",
-                                    "type":  "blob"
-                                },
-                                {
                                     "path":  "pre-processing/results/comprehensive_metrics.csv",
                                     "type":  "blob"
                                 },
                                 {
                                     "path":  "pre-processing/results/comprehensive_scores.csv",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/results/normalization_min_max_normalization_bw.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/results/normalization_z_score_normalization_bw.png",
                                     "type":  "blob"
                                 },
                                 {
@@ -915,123 +683,7 @@
                                     "type":  "tree"
                                 },
                                 {
-                                    "path":  "pre-processing/side-work/area.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/bilateral.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/brightness_increased.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/canny.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/chahe.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/confusion_matrix.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/contrast_comparison.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/cubic.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/edge_detection_comparison.png",
-                                    "type":  "blob"
-                                },
-                                {
                                     "path":  "pre-processing/side-work/file.py",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/gamma_correction.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/gaussian.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/histogram_eq.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/laplacian_edge_detection.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/laplacian_sharp.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/linear.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/mean.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/median.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/minmax.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/nearest.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/nonLocalMeans.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/normalization_comparison.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/orginal.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/resizing_comparison.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/sharpening_comparison.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/sobel.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/training_curves.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/ui.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/unsharp.png",
-                                    "type":  "blob"
-                                },
-                                {
-                                    "path":  "pre-processing/side-work/zscore.png",
                                     "type":  "blob"
                                 },
                                 {
@@ -1045,23 +697,11 @@
                            "type":  "tree"
                        },
                        {
-                           "path":  ".github/pull_request_template.md",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  ".gitignore",
                            "type":  "blob"
                        },
                        {
-                           "path":  "CONTRIBUTING.md",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "LICENSE",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "README.md",
                            "type":  "blob"
                        },
                        {
@@ -1093,10 +733,6 @@
                            "type":  "tree"
                        },
                        {
-                           "path":  "demo/assets/audio/README.md",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "demo/assets/audio/wrapped-background.mp3",
                            "type":  "blob"
                        },
@@ -1110,10 +746,6 @@
                        },
                        {
                            "path":  "demo/assets/providers/LICENSE",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/assets/providers/README.md",
                            "type":  "blob"
                        },
                        {
@@ -1181,35 +813,11 @@
                            "type":  "tree"
                        },
                        {
-                           "path":  "images/README.md",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "images/demo-01-your-ai-era.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "images/demo-02-how-it-works.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "images/demo-03-personality-and-roasts.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "images/favicon.png",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "images/favicon.svg",
                            "type":  "blob"
                        },
                        {
                            "path":  "images/generate.py",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "images/logo.png",
                            "type":  "blob"
                        },
                        {
@@ -1276,10 +884,6 @@
                  },
                  {
                      "path":  "LICENSE",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "README.md",
                      "type":  "blob"
                  },
                  {
@@ -1989,14 +1593,6 @@
                        "type":  "blob"
                    },
                    {
-                       "path":  "aws.md",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "flow.md",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "judgex",
                        "type":  "tree"
                    },
@@ -2069,14 +1665,6 @@
                        "type":  "tree"
                    },
                    {
-                       "path":  "judgex/web/public/app_logo.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "judgex/web/public/apple-icon.png",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "judgex/web/public/connect_logos",
                        "type":  "tree"
                    },
@@ -2114,22 +1702,6 @@
                    },
                    {
                        "path":  "judgex/web/public/connect_logos/vercel.svg",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "judgex/web/public/fast-nuces.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "judgex/web/public/icon.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "judgex/web/public/left-avatar.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "judgex/web/public/leftside_demo.png",
                        "type":  "blob"
                    },
                    {
@@ -2185,14 +1757,6 @@
                        "type":  "tree"
                    },
                    {
-                       "path":  "judgex/web/public/notion/custom-agent-facepile.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "judgex/web/public/notion/git.png",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "judgex/web/public/notion/pile-1.webp",
                        "type":  "blob"
                    },
@@ -2217,10 +1781,6 @@
                        "type":  "blob"
                    },
                    {
-                       "path":  "judgex/web/public/render/banner.png",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "judgex/web/public/render/bias.jpg",
                        "type":  "blob"
                    },
@@ -2230,10 +1790,6 @@
                    },
                    {
                        "path":  "judgex/web/public/render/card-b.webp",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "judgex/web/public/render/cloudflare-com-logo.png",
                        "type":  "blob"
                    },
                    {
@@ -2281,22 +1837,6 @@
                        "type":  "blob"
                    },
                    {
-                       "path":  "judgex/web/public/render/wide-a.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "judgex/web/public/render/wide-b.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "judgex/web/public/softec.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "judgex/web/public/top_side_demo.png",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "judgex/web/src",
                        "type":  "tree"
                    },
@@ -2313,19 +1853,11 @@
                        "type":  "tree"
                    },
                    {
-                       "path":  "judgex/web/src/app/apple-icon.png",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "judgex/web/src/app/forgot-password",
                        "type":  "tree"
                    },
                    {
                        "path":  "judgex/web/src/app/globals.css",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "judgex/web/src/app/icon.png",
                        "type":  "blob"
                    },
                    {
@@ -2527,16 +2059,8 @@
                        "type":  "blob"
                    },
                    {
-                       "path":  "README.md",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "banks",
                        "type":  "tree"
-                   },
-                   {
-                       "path":  "banks/README.md",
-                       "type":  "blob"
                    },
                    {
                        "path":  "banks/docs",
@@ -2647,14 +2171,6 @@
                        "type":  "blob"
                    },
                    {
-                       "path":  "banner.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "bannermobile.png",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "deploy",
                        "type":  "tree"
                    },
@@ -2675,14 +2191,6 @@
                        "type":  "blob"
                    },
                    {
-                       "path":  "image.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "logo.png",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "notion",
                        "type":  "tree"
                    },
@@ -2695,15 +2203,7 @@
                        "type":  "blob"
                    },
                    {
-                       "path":  "notion/leftside_demo.png",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "notion/other_rankings.webp",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "notion/top_side_demo.png",
                        "type":  "blob"
                    },
                    {
@@ -2755,55 +2255,11 @@
                        "type":  "tree"
                    },
                    {
-                       "path":  "web/public/apple-touch-icon.png",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "web/public/auth",
                        "type":  "tree"
                    },
                    {
-                       "path":  "web/public/auth/login.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "web/public/auth/videoframe-1.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "web/public/banner.blue-backup.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "web/public/banner.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "web/public/bannermobile.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "web/public/favicon-32.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "web/public/favicon-48.png",
-                       "type":  "blob"
-                   },
-                   {
                        "path":  "web/public/favicon.ico",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "web/public/guide-avatar.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "web/public/logo.blue-backup.png",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "web/public/logo.png",
                        "type":  "blob"
                    },
                    {
@@ -2812,10 +2268,6 @@
                    },
                    {
                        "path":  "web/public/minecraft/grass.svg",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "web/public/minecraft/icon.png",
                        "type":  "blob"
                    },
                    {
@@ -2928,10 +2380,6 @@
                    },
                    {
                        "path":  "web/src/app/globals.css",
-                       "type":  "blob"
-                   },
-                   {
-                       "path":  "web/src/app/icon.png",
                        "type":  "blob"
                    },
                    {
@@ -3241,10 +2689,6 @@
                      "type":  "blob"
                  },
                  {
-                     "path":  "README.md",
-                     "type":  "blob"
-                 },
-                 {
                      "path":  "infra",
                      "type":  "tree"
                  },
@@ -3254,10 +2698,6 @@
                  },
                  {
                      "path":  "infra/.terraform.lock.hcl",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "infra/README.md",
                      "type":  "blob"
                  },
                  {
@@ -3317,44 +2757,8 @@
                      "type":  "blob"
                  },
                  {
-                     "path":  "veto/Readme.md",
-                     "type":  "blob"
-                 },
-                 {
                      "path":  "veto/docs",
                      "type":  "tree"
-                 },
-                 {
-                     "path":  "veto/docs/ARCHITECTURE_AND_THREAT_MODEL.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/docs/DEMO_AND_HANDOFF.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/docs/INTERFACES.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/docs/PHASE1_COMPLETION.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/docs/PHASE2_COMPLETION.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/docs/PHASE2_GUIDE.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/docs/PHASE4_COMPLETION.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/docs/RULES.md",
-                     "type":  "blob"
                  },
                  {
                      "path":  "veto/evidence",
@@ -3445,18 +2849,6 @@
                      "type":  "blob"
                  },
                  {
-                     "path":  "veto/evidence/phase3a/desktop-complete.png",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/evidence/phase3a/desktop-empty.png",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/evidence/phase3a/desktop-running.png",
-                     "type":  "blob"
-                 },
-                 {
                      "path":  "veto/evidence/phase3a/failure-job.json",
                      "type":  "blob"
                  },
@@ -3474,10 +2866,6 @@
                  },
                  {
                      "path":  "veto/evidence/phase3a/interrupted-job.json",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/evidence/phase3a/mobile-complete.png",
                      "type":  "blob"
                  },
                  {
@@ -3517,18 +2905,6 @@
                      "type":  "blob"
                  },
                  {
-                     "path":  "veto/evidence/phase3b/account-record.png",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/evidence/phase3b/assessment-desktop.png",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/evidence/phase3b/assessment-mobile.png",
-                     "type":  "blob"
-                 },
-                 {
                      "path":  "veto/evidence/phase3b/browser-verification.json",
                      "type":  "blob"
                  },
@@ -3537,23 +2913,11 @@
                      "type":  "blob"
                  },
                  {
-                     "path":  "veto/evidence/phase3b/control-comparison.png",
-                     "type":  "blob"
-                 },
-                 {
                      "path":  "veto/evidence/phase3b/failed-inspection.json",
                      "type":  "blob"
                  },
                  {
                      "path":  "veto/evidence/phase3b/inspection.json",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/evidence/phase3b/record-mobile.png",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/evidence/phase3b/static-record.png",
                      "type":  "blob"
                  },
                  {
@@ -3586,14 +2950,6 @@
                  },
                  {
                      "path":  "veto/evidence/phase3c/pdf-layout-verification.json",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/evidence/phase3c/reports-desktop.png",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/evidence/phase3c/reports-mobile.png",
                      "type":  "blob"
                  },
                  {
@@ -3675,10 +3031,6 @@
                  {
                      "path":  "veto/fixtures/demo_plugins/veto-hijack-static2",
                      "type":  "tree"
-                 },
-                 {
-                     "path":  "veto/fixtures/demo_plugins/veto-hijack-static2/heart.png",
-                     "type":  "blob"
                  },
                  {
                      "path":  "veto/fixtures/demo_plugins/veto-hijack-static2/veto-hijack-static2.php",
@@ -3861,42 +3213,6 @@
                      "type":  "tree"
                  },
                  {
-                     "path":  "veto/submission/ARCHITECTURE.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/submission/COMPLETION.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/submission/CONTRIBUTIONS.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/submission/DEMO_AND_VIVA.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/submission/FINAL_REPORT.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/submission/README.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/submission/REPRODUCIBILITY.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/submission/REQUIREMENT_EVIDENCE.md",
-                     "type":  "blob"
-                 },
-                 {
-                     "path":  "veto/submission/SLIDE_NOTES.md",
-                     "type":  "blob"
-                 },
-                 {
                      "path":  "veto/tests",
                      "type":  "tree"
                  },
@@ -3963,10 +3279,6 @@
                                "type":  "blob"
                            },
                            {
-                               "path":  "README.md",
-                               "type":  "blob"
-                           },
-                           {
                                "path":  "gameplay.gif",
                                "type":  "blob"
                            },
@@ -4017,10 +3329,6 @@
                         "type":  "blob"
                     },
                     {
-                        "path":  "backend/analytics-service/README.md",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "backend/analytics-service/app",
                         "type":  "tree"
                     },
@@ -4050,10 +3358,6 @@
                     },
                     {
                         "path":  "backend/anomaly-service/Dockerfile",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "backend/anomaly-service/README.md",
                         "type":  "blob"
                     },
                     {
@@ -4170,10 +3474,6 @@
                     },
                     {
                         "path":  "backend/api-gateway/Dockerfile",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "backend/api-gateway/README.md",
                         "type":  "blob"
                     },
                     {
@@ -4321,10 +3621,6 @@
                         "type":  "blob"
                     },
                     {
-                        "path":  "backend/certificate-service/README.md",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "backend/certificate-service/docker-compose.yml",
                         "type":  "blob"
                     },
@@ -4402,10 +3698,6 @@
                     },
                     {
                         "path":  "backend/earnings-service/Dockerfile",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "backend/earnings-service/README.md",
                         "type":  "blob"
                     },
                     {
@@ -4533,10 +3825,6 @@
                         "type":  "blob"
                     },
                     {
-                        "path":  "backend/grievance-service/README.md",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "backend/grievance-service/docker-compose.yml",
                         "type":  "blob"
                     },
@@ -4661,10 +3949,6 @@
                         "type":  "blob"
                     },
                     {
-                        "path":  "backend/shared-agent-service/README.md",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "backend/shared-agent-service/docker-compose.yml",
                         "type":  "blob"
                     },
@@ -4759,32 +4043,12 @@
                         "type":  "blob"
                     },
                     {
-                        "path":  "README.md",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "build.xml",
                         "type":  "blob"
                     },
                     {
                         "path":  "demo",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "demo/Circuit_2.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/Main_Circuit.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/Simulate.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/multi_circuits.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "doc",
@@ -4824,18 +4088,6 @@
                     },
                     {
                         "path":  "doc/legal/LICENSE",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "doc/legal/dejavufonts.md",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "doc/legal/jquery.md",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "doc/legal/jqueryUI.md",
                         "type":  "blob"
                     },
                     {
@@ -4983,10 +4235,6 @@
                         "type":  "blob"
                     },
                     {
-                        "path":  "doc/resource-files/glass.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "doc/resource-files/jquery-ui.min.css",
                         "type":  "blob"
                     },
@@ -4996,10 +4244,6 @@
                     },
                     {
                         "path":  "doc/resource-files/stylesheet.css",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "doc/resource-files/x.png",
                         "type":  "blob"
                     },
                     {
@@ -5075,14 +4319,6 @@
                         "type":  "tree"
                     },
                     {
-                        "path":  "src/main/resources/Connector/State_off.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "src/main/resources/Connector/State_on.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "src/main/resources/Gates",
                         "type":  "tree"
                     },
@@ -5101,14 +4337,6 @@
                     {
                         "path":  "src/main/resources/LED",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "src/main/resources/LED/led_off.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "src/main/resources/LED/led_on.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "src/main/resources/Switch",
@@ -5150,10 +4378,6 @@
                           },
                           {
                               "path":  ".gitignore",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "README.md",
                               "type":  "blob"
                           },
                           {
@@ -5441,91 +4665,11 @@
                               "type":  "tree"
                           },
                           {
-                              "path":  "demo/abusiveChat.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/chat.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/createStall.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/dashboard.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/forum.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/landingpage1.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/landingpage2.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/landingpage3.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/landingpage4.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/landingpage5.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/landingpage6.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/login.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/nearby.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/noti.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/points.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/profile.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/req.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/stalls.png",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "demo/whislist.png",
-                              "type":  "blob"
-                          },
-                          {
                               "path":  "frontend",
                               "type":  "tree"
                           },
                           {
                               "path":  "frontend/.gitignore",
-                              "type":  "blob"
-                          },
-                          {
-                              "path":  "frontend/README.md",
                               "type":  "blob"
                           },
                           {
@@ -5547,10 +4691,6 @@
                           {
                               "path":  "frontend/public",
                               "type":  "tree"
-                          },
-                          {
-                              "path":  "frontend/public/book.png",
-                              "type":  "blob"
                           },
                           {
                               "path":  "frontend/public/vite.svg",
@@ -5795,14 +4935,6 @@
                          "type":  "blob"
                      },
                      {
-                         "path":  "README.md",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "SECURITY.md",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "UnCooked.docx",
                          "type":  "blob"
                      },
@@ -5817,10 +4949,6 @@
                      {
                          "path":  "ansible",
                          "type":  "tree"
-                     },
-                     {
-                         "path":  "ansible/README.md",
-                         "type":  "blob"
                      },
                      {
                          "path":  "ansible/ansible.cfg",
@@ -5871,27 +4999,11 @@
                          "type":  "tree"
                      },
                      {
-                         "path":  "docs/PHASE02.md",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "docs/architecture.md",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "docs/architecture.svg",
                          "type":  "blob"
                      },
                      {
-                         "path":  "docs/findings.md",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "docs/github-cd-vars.example.txt",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "docs/post-incident.md",
                          "type":  "blob"
                      },
                      {
@@ -5927,40 +5039,8 @@
                          "type":  "tree"
                      },
                      {
-                         "path":  "images/P0/P0-dep-bots.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P0/branch-protection-01.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P0/branch-protection-02.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P0/branch-protection-03.png",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "images/P0/issues",
                          "type":  "tree"
-                     },
-                     {
-                         "path":  "images/P0/issues/Snyk-error-02.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P0/issues/Snyk-error-03.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P0/issues/Snyk-error.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P0/issues/Sonar-cube-error.png",
-                         "type":  "blob"
                      },
                      {
                          "path":  "images/P0/issues/fix.txt",
@@ -5971,136 +5051,8 @@
                          "type":  "tree"
                      },
                      {
-                         "path":  "images/P1/README.md",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P1/alarm.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P1/alb-alarm.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P1/alb.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P1/asg.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P1/dynamo-db-lock.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P1/ec2.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/P1/health-alarm.png",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "images/final_ss",
                          "type":  "tree"
-                     },
-                     {
-                         "path":  "images/final_ss/01-s3.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/02-dynamo-db-lock.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/03a-vpc.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/03b-subnets.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/04-alb.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/05-asg.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/06-ec2.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/07-ecr-aws.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/08-oidc-trust.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/09-ci-pass.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/10-ci-block.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/11a-branch-protection.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/11b-branch-protection.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/11c-branch-protection.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/12-cd-pass.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/13-live-app.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/14a-terminate-ec2.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/14b-auto-creation.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/15a-load-test.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/15b-load-test.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/16a-alarm.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/16b-alb-alarm.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/16c-health-alarm.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "images/final_ss/17-rollback.png",
-                         "type":  "blob"
                      },
                      {
                          "path":  "scripts",
@@ -6152,10 +5104,6 @@
                      },
                      {
                          "path":  "terraform/bootstrap/.terraform.lock.hcl",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "terraform/bootstrap/README.md",
                          "type":  "blob"
                      },
                      {
@@ -6264,10 +5212,6 @@
                      },
                      {
                          "path":  "web/agent/Dockerfile",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "web/agent/README.md",
                          "type":  "blob"
                      },
                      {
@@ -6561,10 +5505,6 @@
                          "type":  "blob"
                      },
                      {
-                         "path":  "web/agent/README.md",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "web/agent/app",
                          "type":  "tree"
                      },
@@ -6610,10 +5550,6 @@
                      },
                      {
                          "path":  "web/agent/requirements.txt",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "web/aws.md",
                          "type":  "blob"
                      },
                      {
@@ -6897,10 +5833,6 @@
                          "type":  "blob"
                      },
                      {
-                         "path":  "web/frontend/README.md",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "web/frontend/eslint.config.js",
                          "type":  "blob"
                      },
@@ -6927,10 +5859,6 @@
                      {
                          "path":  "web/frontend/public",
                          "type":  "tree"
-                     },
-                     {
-                         "path":  "web/frontend/public/logo.png",
-                         "type":  "blob"
                      },
                      {
                          "path":  "web/frontend/public/notion",
@@ -7127,23 +6055,7 @@
                                "type":  "blob"
                            },
                            {
-                               "path":  "AGENTS.md",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "FLOW.md",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "PLAN.md",
-                               "type":  "blob"
-                           },
-                           {
                                "path":  "Qwen Local Hackathon 2026 Kickoff.pdf",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "README.md",
                                "type":  "blob"
                            },
                            {
@@ -7152,10 +6064,6 @@
                            },
                            {
                                "path":  "backend/.env.example",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "backend/INTAKE_PILOT.md",
                                "type":  "blob"
                            },
                            {
@@ -7463,15 +6371,7 @@
                                "type":  "blob"
                            },
                            {
-                               "path":  "context_old/Madadgar-main/mobile/AGENTS.md",
-                               "type":  "blob"
-                           },
-                           {
                                "path":  "context_old/Madadgar-main/mobile/App.tsx",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "context_old/Madadgar-main/mobile/CLAUDE.md",
                                "type":  "blob"
                            },
                            {
@@ -7489,30 +6389,6 @@
                            {
                                "path":  "context_old/Madadgar-main/mobile/assets",
                                "type":  "tree"
-                           },
-                           {
-                               "path":  "context_old/Madadgar-main/mobile/assets/android-icon-background.png",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "context_old/Madadgar-main/mobile/assets/android-icon-foreground.png",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "context_old/Madadgar-main/mobile/assets/android-icon-monochrome.png",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "context_old/Madadgar-main/mobile/assets/favicon.png",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "context_old/Madadgar-main/mobile/assets/icon.png",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "context_old/Madadgar-main/mobile/assets/splash-icon.png",
-                               "type":  "blob"
                            },
                            {
                                "path":  "context_old/Madadgar-main/mobile/babel.config.js",
@@ -7579,14 +6455,6 @@
                                "type":  "tree"
                            },
                            {
-                               "path":  "context_old/Madadgar-main/ui/call.png",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "context_old/Madadgar-main/ui/home.png",
-                               "type":  "blob"
-                           },
-                           {
                                "path":  "documents",
                                "type":  "tree"
                            },
@@ -7604,10 +6472,6 @@
                            },
                            {
                                "path":  "documents/Madadgar.pdf",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "documents/Madadgar_Service_Data_Requirements.md",
                                "type":  "blob"
                            },
                            {
@@ -7631,48 +6495,12 @@
                                "type":  "blob"
                            },
                            {
-                               "path":  "mobile-app/CHANGELOG.md",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "mobile-app/HANDOFF.md",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "mobile-app/PLAN.md",
-                               "type":  "blob"
-                           },
-                           {
                                "path":  "mobile-app/app.json",
                                "type":  "blob"
                            },
                            {
                                "path":  "mobile-app/assets",
                                "type":  "tree"
-                           },
-                           {
-                               "path":  "mobile-app/assets/android-icon-background.png",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "mobile-app/assets/android-icon-foreground.png",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "mobile-app/assets/android-icon-monochrome.png",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "mobile-app/assets/favicon.png",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "mobile-app/assets/icon.png",
-                               "type":  "blob"
-                           },
-                           {
-                               "path":  "mobile-app/assets/splash-icon.png",
-                               "type":  "blob"
                            },
                            {
                                "path":  "mobile-app/babel.config.js",
@@ -7973,18 +6801,6 @@
                         "type":  "tree"
                     },
                     {
-                        "path":  "DESIGN_PATTERNS.md",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "README.md",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "RUN.md",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "Readme.txt",
                         "type":  "blob"
                     },
@@ -8049,10 +6865,6 @@
                         "type":  "blob"
                     },
                     {
-                        "path":  "frontend/README.md",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "frontend/eslint.config.js",
                         "type":  "blob"
                     },
@@ -8075,10 +6887,6 @@
                     {
                         "path":  "frontend/public/images",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "frontend/public/images/fallback.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "frontend/public/images/logo.jpeg",
@@ -8427,10 +7235,6 @@
                            "type":  "blob"
                        },
                        {
-                           "path":  "README.md",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "backend",
                            "type":  "tree"
                        },
@@ -8447,51 +7251,11 @@
                            "type":  "tree"
                        },
                        {
-                           "path":  "demo/00.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/0002.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/002.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/01.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/02.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/03.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/04.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/05.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/06.png",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "frontend",
                            "type":  "tree"
                        },
                        {
                            "path":  "frontend/.gitignore",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "frontend/README.md",
                            "type":  "blob"
                        },
                        {
@@ -8641,16 +7405,8 @@
                              "type":  "blob"
                          },
                          {
-                             "path":  "FINAL_SUBMISSION.md",
-                             "type":  "blob"
-                         },
-                         {
                              "path":  "L4",
                              "type":  "tree"
-                         },
-                         {
-                             "path":  "L4/README.md",
-                             "type":  "blob"
                          },
                          {
                              "path":  "L4/configurations",
@@ -8685,14 +7441,6 @@
                              "type":  "blob"
                          },
                          {
-                             "path":  "L4/tables/table_b_deit_s_l4.md",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "L4/tables/table_d_deit_b_l4.md",
-                             "type":  "blob"
-                         },
-                         {
                              "path":  "Latex",
                              "type":  "tree"
                          },
@@ -8717,75 +7465,11 @@
                              "type":  "tree"
                          },
                          {
-                             "path":  "Latex/figures/accuracy_vs_latency.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/confusion_matrices_final.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/deit_b_confusion_matrix_c1_fp32.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/deit_b_correct_predictions_c1.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/deit_b_cross_config_predictions.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/deit_b_incorrect_predictions_c1.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/deit_b_representative_examples_c1.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/deit_s_confusion_matrix_c1_fp32.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/deit_s_correct_predictions_c1.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/deit_s_cross_config_predictions.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/deit_s_incorrect_predictions_c1.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/deit_s_representative_examples_c1.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/flops_vs_latency.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "Latex/figures/hardware_latency_comparison.png",
-                             "type":  "blob"
-                         },
-                         {
                              "path":  "Latex/main.tex",
                              "type":  "blob"
                          },
                          {
                              "path":  "Latex/ref.bib",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "README.md",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "The-Main-Phase(phase 4).md",
                              "type":  "blob"
                          },
                          {
@@ -8813,76 +7497,12 @@
                              "type":  "tree"
                          },
                          {
-                             "path":  "checkpoints/README.md",
-                             "type":  "blob"
-                         },
-                         {
                              "path":  "figures",
                              "type":  "tree"
                          },
                          {
-                             "path":  "figures/README.md",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/class_distribution.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/dataset_samples.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/optuna_deit_b.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/optuna_deit_s.png",
-                             "type":  "blob"
-                         },
-                         {
                              "path":  "figures/step11",
                              "type":  "tree"
-                         },
-                         {
-                             "path":  "figures/step11/accuracy_change_vs_vram_reduction.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/step11/accuracy_vs_latency.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/step11/flops_vs_latency.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/step11/fps_by_configuration.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/step11/hardware_latency_comparison.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/step11/model_size_vs_peak_vram.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/step11/peak_vram_by_configuration.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/training_deit_b.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/training_deit_s.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "figures/val_accuracy_both.png",
-                             "type":  "blob"
                          },
                          {
                              "path":  "flops_vs_fps",
@@ -8965,10 +7585,6 @@
                              "type":  "blob"
                          },
                          {
-                             "path":  "modal.md",
-                             "type":  "blob"
-                         },
-                         {
                              "path":  "notebooks",
                              "type":  "tree"
                          },
@@ -9013,20 +7629,8 @@
                              "type":  "tree"
                          },
                          {
-                             "path":  "rtx/README.md",
-                             "type":  "blob"
-                         },
-                         {
                              "path":  "rtx/notes",
                              "type":  "tree"
-                         },
-                         {
-                             "path":  "rtx/notes/config_matrix.md",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "rtx/notes/problems_and_solutions.md",
-                             "type":  "blob"
                          },
                          {
                              "path":  "rtx/results",
@@ -9161,10 +7765,6 @@
                              "type":  "tree"
                          },
                          {
-                             "path":  "rtx/results/qualitative/README.md",
-                             "type":  "blob"
-                         },
-                         {
                              "path":  "rtx/results/qualitative/deit_b",
                              "type":  "tree"
                          },
@@ -9177,27 +7777,7 @@
                              "type":  "blob"
                          },
                          {
-                             "path":  "rtx/results/qualitative/deit_b/confusion_matrix_c1_fp32.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "rtx/results/qualitative/deit_b/correct_predictions_c1.png",
-                             "type":  "blob"
-                         },
-                         {
                              "path":  "rtx/results/qualitative/deit_b/cross_config_predictions.json",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "rtx/results/qualitative/deit_b/cross_config_predictions.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "rtx/results/qualitative/deit_b/incorrect_predictions_c1.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "rtx/results/qualitative/deit_b/representative_examples_c1.png",
                              "type":  "blob"
                          },
                          {
@@ -9217,27 +7797,7 @@
                              "type":  "blob"
                          },
                          {
-                             "path":  "rtx/results/qualitative/deit_s/confusion_matrix_c1_fp32.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "rtx/results/qualitative/deit_s/correct_predictions_c1.png",
-                             "type":  "blob"
-                         },
-                         {
                              "path":  "rtx/results/qualitative/deit_s/cross_config_predictions.json",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "rtx/results/qualitative/deit_s/cross_config_predictions.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "rtx/results/qualitative/deit_s/incorrect_predictions_c1.png",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "rtx/results/qualitative/deit_s/representative_examples_c1.png",
                              "type":  "blob"
                          },
                          {
@@ -9247,14 +7807,6 @@
                          {
                              "path":  "rtx/results/tables",
                              "type":  "tree"
-                         },
-                         {
-                             "path":  "rtx/results/tables/table_a_deit_s_rtx.md",
-                             "type":  "blob"
-                         },
-                         {
-                             "path":  "rtx/results/tables/table_c_deit_b_rtx.md",
-                             "type":  "blob"
                          },
                          {
                              "path":  "rtx/scripts",
@@ -9319,10 +7871,6 @@
                          {
                              "path":  "tables",
                              "type":  "tree"
-                         },
-                         {
-                             "path":  "tables/README.md",
-                             "type":  "blob"
                          },
                          {
                              "path":  "tables/dataset_summary.json",
@@ -9399,20 +7947,12 @@
                            "type":  "tree"
                        },
                        {
-                           "path":  "Corrective-RAG/architecture.png",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "Corrective-RAG/cRAG.py",
                            "type":  "blob"
                        },
                        {
                            "path":  "Docker",
                            "type":  "tree"
-                       },
-                       {
-                           "path":  "Docker/cmd.md",
-                           "type":  "blob"
                        },
                        {
                            "path":  "Docker/custom.yml",
@@ -9455,10 +7995,6 @@
                            "type":  "blob"
                        },
                        {
-                           "path":  "Docker/multi-stage/README.md",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "Docker/multi-stage/docker-compose.yml",
                            "type":  "blob"
                        },
@@ -9493,10 +8029,6 @@
                        {
                            "path":  "Docker/multi-stage/src/assets",
                            "type":  "tree"
-                       },
-                       {
-                           "path":  "Docker/multi-stage/src/assets/hero.png",
-                           "type":  "blob"
                        },
                        {
                            "path":  "Docker/multi-stage/src/assets/react.svg",
@@ -9579,20 +8111,12 @@
                            "type":  "blob"
                        },
                        {
-                           "path":  "Kubernetes/Files/ConfigMap/map.md",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "Kubernetes/Files/ConfigMap/secrets.yml",
                            "type":  "blob"
                        },
                        {
                            "path":  "Kubernetes/Files/Deployment",
                            "type":  "tree"
-                       },
-                       {
-                           "path":  "Kubernetes/Files/Deployment/dep.md",
-                           "type":  "blob"
                        },
                        {
                            "path":  "Kubernetes/Files/Deployment/deployment.yaml",
@@ -9603,10 +8127,6 @@
                            "type":  "tree"
                        },
                        {
-                           "path":  "Kubernetes/Files/HealthChecks/health.md",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "Kubernetes/Files/HealthChecks/kuber.yml",
                            "type":  "blob"
                        },
@@ -9615,20 +8135,12 @@
                            "type":  "tree"
                        },
                        {
-                           "path":  "Kubernetes/Files/Pod/pod.md",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "Kubernetes/Files/Pod/pod.yml",
                            "type":  "blob"
                        },
                        {
                            "path":  "Kubernetes/Files/Service",
                            "type":  "tree"
-                       },
-                       {
-                           "path":  "Kubernetes/Files/Service/service.md",
-                           "type":  "blob"
                        },
                        {
                            "path":  "Kubernetes/Files/Service/service.yml",
@@ -9659,16 +8171,8 @@
                            "type":  "blob"
                        },
                        {
-                           "path":  "Kubernetes/Files/Volumes/vol.md",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "Kubernetes/Infra",
                            "type":  "tree"
-                       },
-                       {
-                           "path":  "Kubernetes/Infra/infra.md",
-                           "type":  "blob"
                        },
                        {
                            "path":  "Kubernetes/Infra/ingress.yml",
@@ -9696,10 +8200,6 @@
                        },
                        {
                            "path":  "Kubernetes/System/Chart.yaml",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "Kubernetes/System/helm.md",
                            "type":  "blob"
                        },
                        {
@@ -9780,14 +8280,6 @@
                        },
                        {
                            "path":  "Kubernetes/System/values.yaml",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "Kubernetes/architecture.md",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "Kubernetes/cmd.md",
                            "type":  "blob"
                        },
                        {
@@ -9971,10 +8463,6 @@
                            "type":  "blob"
                        },
                        {
-                           "path":  "Langchain/Agents/router_agent.png",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "Langchain/Chains-Runnables",
                            "type":  "tree"
                        },
@@ -10117,40 +8605,8 @@
                          "type":  "blob"
                      },
                      {
-                         "path":  "README.md",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "demo",
                          "type":  "tree"
-                     },
-                     {
-                         "path":  "demo/Class.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "demo/ERD.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "demo/GeneratedCode.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "demo/GenrateCodeFiles.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "demo/HomePage.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "demo/LoadingAnim.png",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "demo/PromptPanel.png",
-                         "type":  "blob"
                      },
                      {
                          "path":  "mvnw",
@@ -10208,10 +8664,6 @@
                        },
                        {
                            "path":  ".gitignore",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "README.md",
                            "type":  "blob"
                        },
                        {
@@ -10423,34 +8875,6 @@
                            "type":  "tree"
                        },
                        {
-                           "path":  "demo/00.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/01.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/02.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/03.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/04.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/05.png",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "demo/06.png",
-                           "type":  "blob"
-                       },
-                       {
                            "path":  "frontend",
                            "type":  "tree"
                        },
@@ -10460,10 +8884,6 @@
                        },
                        {
                            "path":  "frontend/.oxlintrc.json",
-                           "type":  "blob"
-                       },
-                       {
-                           "path":  "frontend/README.md",
                            "type":  "blob"
                        },
                        {
@@ -10513,10 +8933,6 @@
                        {
                            "path":  "frontend/src/assets",
                            "type":  "tree"
-                       },
-                       {
-                           "path":  "frontend/src/assets/hero.png",
-                           "type":  "blob"
                        },
                        {
                            "path":  "frontend/src/assets/react.svg",
@@ -10609,10 +9025,6 @@
                         "type":  "blob"
                     },
                     {
-                        "path":  "README.md",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "api_endpoints.json",
                         "type":  "blob"
                     },
@@ -10630,10 +9042,6 @@
                     },
                     {
                         "path":  "client/Dockerfile",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/README.md",
                         "type":  "blob"
                     },
                     {
@@ -10665,164 +9073,8 @@
                         "type":  "tree"
                     },
                     {
-                        "path":  "client/public/logo.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "client/public/open_peeps",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/astro.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/bueno.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/chaotic-good.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/chillin.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/chilly.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/coffee.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/consumer.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/cube-leg.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/ecto-plasma.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/entertainment.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/experiments.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/feliz.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/fling.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/gamestation.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/groceries.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/growth.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/jumping-air.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/kiddo.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/late-for-class.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/looking-ahead.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/mask.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/mechanical-love.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/meela-pantalones.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/new-beginnings.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/pacheco.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/pilot.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/plants.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/polka-pup.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/pondering.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/puppy.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/reflecting.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/roboto.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/rogue.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/runner.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/waiting.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/walking-contradiction.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/whoa.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "client/public/open_peeps/wont-stop.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "client/src",
@@ -11035,62 +9287,6 @@
                     {
                         "path":  "demo",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "demo/01.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/02.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/03.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/04.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/05.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/06.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/07.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/08.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/09.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/10.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/11.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/6b.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/6c.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/6d.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "server",
@@ -11327,10 +9523,6 @@
                         "type":  "blob"
                     },
                     {
-                        "path":  "README.md",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "backend",
                         "type":  "tree"
                     },
@@ -11415,22 +9607,6 @@
                         "type":  "tree"
                     },
                     {
-                        "path":  "demo/01.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/02.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/03.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "demo/04.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "docs",
                         "type":  "tree"
                     },
@@ -11475,10 +9651,6 @@
                         "type":  "blob"
                     },
                     {
-                        "path":  "frontend/README.md",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "frontend/eslint.config.js",
                         "type":  "blob"
                     },
@@ -11511,352 +9683,68 @@
                         "type":  "tree"
                     },
                     {
-                        "path":  "frontend/public/16pf/adventurer/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/adventurer/m.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "frontend/public/16pf/advocate",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/advocate/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/advocate/m.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "frontend/public/16pf/architect",
                         "type":  "tree"
                     },
                     {
-                        "path":  "frontend/public/16pf/architect/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/architect/m.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "frontend/public/16pf/campaigner",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/campaigner/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/campaigner/m.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "frontend/public/16pf/commendar",
                         "type":  "tree"
                     },
                     {
-                        "path":  "frontend/public/16pf/commendar/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/commendar/m.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "frontend/public/16pf/consul",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/consul/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/consul/m.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "frontend/public/16pf/debator",
                         "type":  "tree"
                     },
                     {
-                        "path":  "frontend/public/16pf/debator/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/debator/m.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "frontend/public/16pf/defender",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/defender/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/defender/m.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "frontend/public/16pf/entertainer",
                         "type":  "tree"
                     },
                     {
-                        "path":  "frontend/public/16pf/entertainer/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/entertainer/m.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "frontend/public/16pf/entrepreneur",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/entrepreneur/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/entrepreneur/m.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "frontend/public/16pf/executive",
                         "type":  "tree"
                     },
                     {
-                        "path":  "frontend/public/16pf/executive/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/executive/m.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "frontend/public/16pf/logician",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/logician/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/logician/m.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "frontend/public/16pf/logistician",
                         "type":  "tree"
                     },
                     {
-                        "path":  "frontend/public/16pf/logistician/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/logistician/m.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "frontend/public/16pf/mediator",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/mediator/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/mediator/m.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "frontend/public/16pf/protagonist",
                         "type":  "tree"
                     },
                     {
-                        "path":  "frontend/public/16pf/protagonist/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/protagonist/m.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "frontend/public/16pf/virtuso",
                         "type":  "tree"
                     },
                     {
-                        "path":  "frontend/public/16pf/virtuso/f.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/16pf/virtuso/m.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/favicon.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "frontend/public/open_peeps",
                         "type":  "tree"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/astro.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/bueno.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/chaotic-good.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/chillin.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/chilly.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/coffee.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/consumer.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/cube-leg.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/ecto-plasma.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/entertainment.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/experiments.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/feliz.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/fling.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/gamestation.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/groceries.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/growth.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/jumping-air.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/kiddo.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/late-for-class.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/looking-ahead.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/mask.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/mechanical-love.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/meela-pantalones.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/new-beginnings.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/pacheco.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/pilot.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/plants.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/polka-pup.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/pondering.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/puppy.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/reflecting.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/roboto.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/rogue.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/runner.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/waiting.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/walking-contradiction.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/whoa.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "frontend/public/open_peeps/wont-stop.png",
-                        "type":  "blob"
                     },
                     {
                         "path":  "frontend/src",
@@ -12003,27 +9891,7 @@
                         "type":  "blob"
                     },
                     {
-                        "path":  "model/evaluation/results/confusion_matrix.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "model/evaluation/results/f1_per_class.png",
-                        "type":  "blob"
-                    },
-                    {
                         "path":  "model/evaluation/results/metrics.json",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "model/evaluation/results/metrics_comparison.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "model/evaluation/results/overall_metrics.png",
-                        "type":  "blob"
-                    },
-                    {
-                        "path":  "model/evaluation/results/roc_curves.png",
                         "type":  "blob"
                     },
                     {
@@ -12139,10 +10007,6 @@
                      {
                          "path":  "AR-IKEA/Assets/Materials",
                          "type":  "tree"
-                     },
-                     {
-                         "path":  "AR-IKEA/Assets/Materials/91102d31581005.5656faf2814ab-modified.png",
-                         "type":  "blob"
                      },
                      {
                          "path":  "AR-IKEA/Assets/Materials/91102d31581005.5656faf2814ab-modified.png.meta",
@@ -12305,15 +10169,7 @@
                          "type":  "tree"
                      },
                      {
-                         "path":  "AR-ImageTracking/Assets/Images/A.png",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "AR-ImageTracking/Assets/Images/A.png.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "AR-ImageTracking/Assets/Images/B.png",
                          "type":  "blob"
                      },
                      {
@@ -12321,15 +10177,7 @@
                          "type":  "blob"
                      },
                      {
-                         "path":  "AR-ImageTracking/Assets/Images/C.png",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "AR-ImageTracking/Assets/Images/C.png.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "AR-ImageTracking/Assets/Images/D.png",
                          "type":  "blob"
                      },
                      {
@@ -12337,15 +10185,7 @@
                          "type":  "blob"
                      },
                      {
-                         "path":  "AR-ImageTracking/Assets/Images/L.png",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "AR-ImageTracking/Assets/Images/L.png.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "AR-ImageTracking/Assets/Images/P.png",
                          "type":  "blob"
                      },
                      {
@@ -12369,15 +10209,7 @@
                          "type":  "blob"
                      },
                      {
-                         "path":  "AR-ImageTracking/Assets/Images/cat2.png",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "AR-ImageTracking/Assets/Images/cat2.png.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "AR-ImageTracking/Assets/Images/dog2.png",
                          "type":  "blob"
                      },
                      {
@@ -12517,15 +10349,7 @@
                          "type":  "blob"
                      },
                      {
-                         "path":  "AR-PortfolioCard/Assets/Material/icons8-github-64.png",
-                         "type":  "blob"
-                     },
-                     {
                          "path":  "AR-PortfolioCard/Assets/Material/icons8-github-64.png.meta",
-                         "type":  "blob"
-                     },
-                     {
-                         "path":  "AR-PortfolioCard/Assets/Material/icons8-gmail-48.png",
                          "type":  "blob"
                      },
                      {
