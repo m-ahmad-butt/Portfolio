@@ -33,7 +33,7 @@ A formal monochrome (**Black / Gray / White**) engineering portfolio built with 
 | **SWE Agents** | Python, LangGraph, FastAPI, ChromaDB, React | ![SWE Agents](./public/demos/potfolio-01.png) |
 | **UnCooked** | AWS 2 AZ, Terraform, Ansible, Docker, 12 Stage CI/CD | ![UnCooked](./public/demos/uncooked.png) |
 | **VETO: WP Spectra** | PHP, YARA, Docker Sandbox Security Scanner | ![VETO](./public/demos/vetoimage.png) |
-| **No Cap (TA Platform)** | TypeScript, Groq, Uplift AI, GitHub API | ![No Cap](./public/demos/nocap-v2.jpeg) |
+| **No Cap (TA Platform v1 & v2)** | TypeScript, Groq, Uplift AI, GitHub API | ![No Cap v1](./public/demos/nocap.jpeg) ![No Cap v2](./public/demos/nocap-v2.jpeg) |
 | **AI Wrapped** | Python, Prompt Analytics, JSON Recap | ![AI Wrapped](./public/demos/ai-wrapped.png) |
 | **Captain Co** | Qwen2.5 1.5B, QLoRA, Unsloth, FastAPI, Edge TTS | ![Captain Co](./public/demos/captain-co.png) |
 | **MBTI Co. (PersonaFlow)** | XLM RoBERTa, PyTorch, PEFT (82.8% Acc) | ![MBTI Co](./public/demos/mbti-co.png) |
