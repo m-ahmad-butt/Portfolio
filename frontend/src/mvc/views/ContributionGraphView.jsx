@@ -1,6 +1,6 @@
 ﻿import { useMemo, useState } from 'react';
 import { ArrowUpRight, GitCommitHorizontal } from 'lucide-react';
-import calendarData from '../../data/githubContributions.json';
+import calendarData from '@context/githubContributions.json';
 
 const LEVEL_STYLES = {
   NONE: 'bg-zinc-100 border-zinc-200/70',

@@ -2,19 +2,22 @@ import { useMemo, useState } from 'react';
 import { ArrowLeft, ChevronDown, ChevronRight, FileCode2, Folder, FolderOpen, Lock, Menu, Plus, RotateCcw, Search, Send, X } from 'lucide-react';
 import { SUGGESTED_PROMPTS } from '../models/agentModel';
 import { PROJECTS } from '../models/projectsModel';
-import projectTrees from '../../data/projectTrees.json';
+import projectTrees from '@context/projectTrees.json';
 
 const PORTFOLIO_TREE = [
-  { path: 'src/mvc', type: 'tree' },
-  { path: 'src/mvc/models', type: 'tree' },
-  { path: 'src/mvc/controllers', type: 'tree' },
-  { path: 'src/mvc/views', type: 'tree' },
-  { path: 'modal_backend', type: 'tree' },
-  { path: 'modal_backend/app.py', type: 'blob' },
-  { path: 'modal_backend/distill_and_finetune.py', type: 'blob' },
-  { path: 'modal_backend/guardrails.py', type: 'blob' },
-  { path: 'cloudflare-worker', type: 'tree' },
-  { path: 'cloudflare-worker/worker.js', type: 'blob' },
+  { path: 'frontend/src/mvc', type: 'tree' },
+  { path: 'frontend/src/mvc/models', type: 'tree' },
+  { path: 'frontend/src/mvc/controllers', type: 'tree' },
+  { path: 'frontend/src/mvc/views', type: 'tree' },
+  { path: 'backend', type: 'tree' },
+  { path: 'backend/app.py', type: 'blob' },
+  { path: 'backend/distill_and_finetune.py', type: 'blob' },
+  { path: 'backend/guardrails.py', type: 'blob' },
+  { path: 'cloudflare', type: 'tree' },
+  { path: 'cloudflare/worker.js', type: 'blob' },
+  { path: 'context', type: 'tree' },
+  { path: 'context/projectTrees.json', type: 'blob' },
+  { path: 'context/taOrgData.json', type: 'blob' },
 ];
 
 const AVATAR_COLORS = [

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { ArrowUpRight, Bot, GitCommitHorizontal, Search, ShieldCheck, Users } from 'lucide-react';
-import taOrgData from '../../data/taOrgData.json';
+import taOrgData from '@context/taOrgData.json';
 import { PROJECTS } from '../models/projectsModel';
 
 const TA_KPIS = [

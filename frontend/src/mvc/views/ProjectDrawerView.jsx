@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { ArrowUpRight, Bot, CheckCircle2, Cpu, FileText, Layers, Lock, Target, Users, X } from 'lucide-react';
-import projectContributors from '../../data/projectContributors.json';
+import projectContributors from '@context/projectContributors.json';
 
 export function ProjectDrawerView({ project, onClose, onAskAboutProject }) {
   const isOpen = Boolean(project);
