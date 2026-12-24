@@ -3,10 +3,25 @@ import { ArrowUpRight, Bot, GitCommitHorizontal, Search, ShieldCheck, Users } fr
 import taOrgData from '../../data/taOrgData.json';
 
 const TA_KPIS = [
-  { label: 'Students Supervised', value: '36', detail: 'FAST NUCES Lahore · SCD-5B-9A' },
-  { label: 'Repositories Managed', value: '23', detail: '21 Private · 2 Public · Java/JavaFX' },
-  { label: 'Student Commits Tracked', value: '1,718', detail: 'Verified across all 23 org repos' },
-  { label: 'No Cap AI Agents', value: '5 Agents', detail: 'Deployed on AWS EC2 (Next.js + Python)' },
+  { label: 'Students on No Cap', value: '40', detail: '36 in SCD-5B-9A · 14 Project Groups' },
+  { label: 'Repositories Managed', value: '23', detail: '1,718 Commits Tracked · Java/JavaFX' },
+  { label: 'AI Agent Runs', value: '70', detail: '129 LLM Calls · 14 Evaluation Jobs' },
+  { label: 'Automated Findings', value: '784', detail: '2,136 Code Fingerprints Indexed' },
+];
+
+const SERVER_FINDINGS = [
+  { severity: 'CRITICAL', count: 26, bar: 'bg-zinc-950' },
+  { severity: 'HIGH', count: 371, bar: 'bg-zinc-800' },
+  { severity: 'MEDIUM', count: 288, bar: 'bg-zinc-500' },
+  { severity: 'LOW', count: 99, bar: 'bg-zinc-300' },
+];
+
+const AGENT_TELEMETRY = [
+  { agent: 'GITHUB', runs: 14, avgMs: '20 ms', score: 'Commit Audit' },
+  { agent: 'CODE_QUALITY', runs: 14, avgMs: '5.98 s', score: '1.1 / 10 avg' },
+  { agent: 'REQUIREMENTS', runs: 14, avgMs: '8.02 s', score: '22.7 / 29 avg' },
+  { agent: 'FEATURE_CRASH', runs: 14, avgMs: '8.19 s', score: '5.9 / 10 avg' },
+  { agent: 'SIMILARITY', runs: 14, avgMs: '10.68 s', score: '2,136 hashes' },
 ];
 
 const TOP_REPOS_BY_COMMITS = [
@@ -174,6 +189,58 @@ export function TaOrgView() {
                 </div>
               );
             })}
+          </div>
+        </div>
+      </div>
+
+      <div className="mb-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
+        <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs lg:col-span-6">
+          <div className="mb-4 flex items-center justify-between">
+            <h2 className="text-sm font-bold text-zinc-950">
+              No Cap Server Report: Findings by Severity
+            </h2>
+            <span className="font-mono text-[11px] text-zinc-500">784 total · 29 TA reviews</span>
+          </div>
+          <div className="space-y-3">
+            {SERVER_FINDINGS.map((f) => {
+              const pct = Math.max(6, Math.round((f.count / 371) * 100));
+              return (
+                <div key={f.severity}>
+                  <div className="flex items-center justify-between text-xs">
+                    <span className="font-mono text-[11px] font-semibold text-zinc-800">
+                      {f.severity}
+                    </span>
+                    <span className="font-mono text-[11px] text-zinc-600">{f.count}</span>
+                  </div>
+                  <div className="mt-1 h-2 w-full overflow-hidden rounded-full bg-zinc-100">
+                    <div style={{ width: `${pct}%` }} className={`h-full rounded-full ${f.bar}`} />
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+
+        <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs lg:col-span-6">
+          <div className="mb-4 flex items-center justify-between">
+            <h2 className="text-sm font-bold text-zinc-950">
+              No Cap Server Report: Agent Pipeline Telemetry
+            </h2>
+            <span className="font-mono text-[11px] text-zinc-500">129 LLM calls · 12 quiz attempts</span>
+          </div>
+          <div className="divide-y divide-zinc-100">
+            {AGENT_TELEMETRY.map((row) => (
+              <div key={row.agent} className="flex items-center justify-between py-2 text-xs">
+                <span className="font-mono text-[11px] font-semibold text-zinc-950">{row.agent}</span>
+                <div className="flex items-center gap-4 font-mono text-[11px] text-zinc-600">
+                  <span>{row.runs} runs</span>
+                  <span>{row.avgMs}</span>
+                  <span className="rounded bg-zinc-100 px-2 py-0.5 text-[10px] text-zinc-800">
+                    {row.score}
+                  </span>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </div>
