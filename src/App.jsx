@@ -63,7 +63,9 @@ export default function App() {
           />
         )}
 
-        {portfolio.activePage === 'ta-org' && <TaOrgView />}
+        {portfolio.activePage === 'ta-org' && (
+          <TaOrgView onSelectProject={portfolio.setActiveProject} />
+        )}
 
         {portfolio.activePage === 'experience' && <ExperienceSkillsView />}
 
