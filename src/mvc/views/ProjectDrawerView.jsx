@@ -1,7 +1,10 @@
-import { ArrowUpRight, Bot, CheckCircle2, Cpu, FileText, Lock, X } from 'lucide-react';
+import { ArrowUpRight, Bot, CheckCircle2, Cpu, FileText, Lock, Users, X } from 'lucide-react';
+import projectContributors from '../../data/projectContributors.json';
 
 export function ProjectDrawerView({ project, onClose, onAskAboutProject }) {
   if (!project) return null;
+
+  const contributors = projectContributors[project.id] || [];
 
   const images = project.demoImages?.length
     ? project.demoImages
@@ -112,6 +115,38 @@ export function ProjectDrawerView({ project, onClose, onAskAboutProject }) {
               ))}
             </div>
           </div>
+
+          {contributors.length > 0 && (
+            <div>
+              <div className="flex items-center gap-1.5">
+                <Users className="h-3.5 w-3.5 text-zinc-400" />
+                <h4 className="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">
+                  Contributors ({contributors.length})
+                </h4>
+              </div>
+              <div className="mt-2.5 flex flex-wrap gap-2">
+                {contributors.map((c) => (
+                  <a
+                    key={c.login}
+                    href={c.html_url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900 py-1 pl-1.5 pr-3 text-xs text-zinc-200 transition-colors hover:border-white hover:text-white"
+                  >
+                    <img
+                      src={c.avatar_url}
+                      alt={c.login}
+                      className="h-5 w-5 rounded-full border border-zinc-700"
+                    />
+                    <span className="font-mono text-[11px]">{c.login}</span>
+                    <span className="font-mono text-[10px] text-zinc-500">
+                      {c.contributions}
+                    </span>
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
 
         <div className="mt-8 flex flex-wrap items-center gap-2.5 border-t border-zinc-800 pt-5">
