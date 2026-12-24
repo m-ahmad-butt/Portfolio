@@ -82,15 +82,16 @@ export function HomePageView({ onNavigate }) {
             )}
           </button>
         </div>
-        <div className="relative z-10 mt-6 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+        <div className="relative z-10 mt-8 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
           {MENU_LINKS.map((item) => (
             <button
               key={item.id}
               type="button"
               onClick={() => onNavigate(item.id)}
-              className="rounded-full border border-zinc-200 bg-zinc-50 px-5 py-2 text-sm font-medium text-zinc-800 transition-colors hover:border-zinc-950 hover:bg-zinc-950 hover:text-white"
+              className="group inline-flex items-center gap-2 rounded-full border-2 border-zinc-950 bg-white px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-950 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-zinc-950 hover:text-white hover:shadow-md sm:text-sm"
             >
-              {item.label}
+              <span>{item.label}</span>
+              <ArrowRight className="h-3.5 w-3.5 text-zinc-400 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-white" />
             </button>
           ))}
         </div>
