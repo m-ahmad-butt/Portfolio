@@ -38,6 +38,26 @@ export const TA_ORG_REPOS = [
 
 export const PROJECTS = [
   {
+    id: 'portfolio-handdrawn',
+    title: 'Portfolio (Hand-Drawn Edition)',
+    category: 'AI & Agentic',
+    featured: true,
+    isPrivateClient: false,
+    roleType: 'Interactive React & Physics Portfolio',
+    summary:
+      'Previous hand-drawn developer portfolio featuring Matter.js physics skills playground, custom interactive terminal, and EmailJS integration.',
+    architecture:
+      'React + Vite -> Matter.js 2D Physics Engine -> Custom Terminal UI & EmailJS Contact Pipeline.',
+    highlights: [
+      'Interactive hand-drawn aesthetic with physics-enabled skill blocks',
+      'Terminal-style navigation and responsive project showcase',
+    ],
+    tags: ['React', 'Matter.js', 'Vite', 'EmailJS', 'CSS'],
+    githubUrl: 'https://github.com/m-ahmad-butt/Portfolio-HandDrawn',
+    demoImage: '/demos/potfolio-01.png',
+    demoImages: ['/demos/potfolio-01.png', '/demos/portfolio-2.png', '/demos/portfolio-3.png'],
+  },
+  {
     id: 'municipal-lien',
     title: 'Municipal Lien Search App',
     category: 'Client Work',
@@ -136,8 +156,7 @@ export const PROJECTS = [
     ],
     tags: ['Python', 'LangGraph', 'LangChain', 'FastAPI', 'ChromaDB', 'React'],
     githubUrl: 'https://github.com/m-ahmad-butt/SWE-Agents',
-    demoImage: '/demos/potfolio-01.png',
-    demoImages: ['/demos/potfolio-01.png', '/demos/portfolio-2.png', '/demos/portfolio-3.png'],
+    demoImage: null,
   },
   {
     id: 'uncooked',

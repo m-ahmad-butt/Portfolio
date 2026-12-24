@@ -69,7 +69,7 @@ export function ProjectDrawerView({ project, onClose, onAskAboutProject }) {
           </div>
 
           <div className="my-auto grid grid-cols-1 gap-8 py-8 lg:grid-cols-12">
-            <div className="space-y-6 lg:col-span-7">
+            <div className={`space-y-6 ${images.length > 0 ? 'lg:col-span-7' : 'lg:col-span-12 max-w-4xl'}`}>
               <div>
                 <p className="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">
                   01 / Description
@@ -164,11 +164,11 @@ export function ProjectDrawerView({ project, onClose, onAskAboutProject }) {
               )}
             </div>
 
-            <div className="space-y-4 lg:col-span-5">
-              <p className="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">
-                Visual Demos ({images.length})
-              </p>
-              {images.length > 0 ? (
+            {images.length > 0 && (
+              <div className="space-y-4 lg:col-span-5">
+                <p className="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">
+                  Visual Demos ({images.length})
+                </p>
                 <div className="space-y-3">
                   {images.map((src, idx) => (
                     <div key={src} className="overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900">
@@ -178,17 +178,13 @@ export function ProjectDrawerView({ project, onClose, onAskAboutProject }) {
                         onError={(e) => {
                           e.currentTarget.parentElement.style.display = 'none';
                         }}
-                        className="h-auto max-h-80 w-full object-contain bg-zinc-900"
+                        className="h-auto max-h-80 w-full bg-zinc-900 object-contain"
                       />
                     </div>
                   ))}
                 </div>
-              ) : (
-                <div className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 font-mono text-xs text-zinc-500">
-                  Architecture &amp; repository telemetry verified via GitHub.
-                </div>
-              )}
-            </div>
+              </div>
+            )}
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-800 pt-6">

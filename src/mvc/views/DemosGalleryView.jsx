@@ -4,6 +4,16 @@ import { PROJECTS } from '../models/projectsModel';
 
 const DEMO_GROUPS = [
   {
+    id: 'portfolio-handdrawn',
+    title: 'Portfolio (Hand-Drawn Edition)',
+    category: 'AI & Agentic',
+    images: [
+      { src: '/demos/potfolio-01.png', label: 'Landing' },
+      { src: '/demos/portfolio-2.png', label: 'About' },
+      { src: '/demos/portfolio-3.png', label: 'Projects' },
+    ],
+  },
+  {
     id: 'municipal-lien',
     title: 'Municipal Lien Search App',
     category: 'Client Work',
@@ -39,16 +49,6 @@ const DEMO_GROUPS = [
       { src: '/demos/JUDGEX-1.png', label: 'Dashboard' },
       { src: '/demos/JUDGEX-2.png', label: 'Pipeline' },
       { src: '/demos/JUDEGX-3.png', label: 'Verification' },
-    ],
-  },
-  {
-    id: 'swe-agents',
-    title: 'SWE Agents: Multi-Agent SDLC',
-    category: 'AI & Agentic',
-    images: [
-      { src: '/demos/potfolio-01.png', label: 'View 1' },
-      { src: '/demos/portfolio-2.png', label: 'View 2' },
-      { src: '/demos/portfolio-3.png', label: 'View 3' },
     ],
   },
   {
