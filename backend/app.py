@@ -109,6 +109,52 @@ def health():
     return {"status": "ok"}
 
 
+@web_app.get("/contributions")
+def contributions():
+    import urllib.request
+    import json
+
+    token = os.environ.get("GITHUB_TOKEN")
+    username = "m-ahmad-butt"
+    query = """
+    query($login: String!) {
+      user(login: $login) {
+        contributionsCollection {
+          contributionCalendar {
+            totalContributions
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    payload = json.dumps({"query": query, "variables": {"login": username}}).encode()
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"bearer {token}",
+            "Content-Type": "application/json",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=10) as resp:
+        data = json.loads(resp.read())
+
+    calendar = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    weeks = calendar["weeks"]
+    days = [day for week in weeks for day in week["contributionDays"]]
+    return {
+        "totalContributions": calendar["totalContributions"],
+        "weeks": weeks,
+        "days": days,
+    }
+
+
 @web_app.post("/chat")
 def chat(req: ChatRequest, x_worker_secret: str | None = Header(default=None)):
     expected_secret = os.environ.get("WORKER_PROXY_SECRET")

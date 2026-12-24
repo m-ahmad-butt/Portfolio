@@ -6,7 +6,7 @@
 - **Editorial Home (`HomePageView`):** Bold `AHMAD.` wordmark with cursor following **Click me** pill, full page black slide in **Executive Summary**, `MENU ::` navigation drawer, and direct links to `Resume (PDF)` and `ME`.
 - **KPI & Revenue Analytics (`KpiGridView` + `ContributionGraphView`):**
   - **US$1,500+** freelance revenue across 9 US client engagements with interactive **Jun to Nov 2026** timeline curve, hover `US$` tooltips, bidirectional client block highlights, and mobile horizontal bar chart.
-  - **2,689** GitHub contributions heatmap and 12 month commit velocity chart.
+  - **2,791** GitHub contributions heatmap and 12 month commit velocity chart.
 - **Pinterest Style Demos Gallery (`DemosGalleryView`):** Masonry layout grouping multi screenshot projects (`JudgeX`, `SWE Agents`, `No Cap`, `Vytal Peptides`) into single cards with thumbnail switchers and full screen lightbox.
 - **Projects Catalog (`ProjectsView` + `ProjectDrawerView`):** Prioritized by **Client Work** first, **AI & Flagship Systems** second, followed by **DevOps & Security**, **TA Supervision**, **Hackathons**, **Semester**, and **XR & Games**, with a dark slide over Case Study drawer.
 - **TA Organization (`TaOrgView`):** Dedicated `SCD-5B-9A` GitHub organization view (`70%` repositories / `30%` members on desktop, tab toggle on mobile) showcasing all **23** student repositories and **36** members with `m-ahmad-butt (TA)` highlighted.
