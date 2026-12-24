@@ -136,18 +136,20 @@ export function ProjectsView({
                 </button>
 
                 <div className="flex items-center gap-2">
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      onAskAboutProject(project.id);
-                    }}
-                    title="Ask AI Agent about this project"
-                    className="inline-flex items-center gap-1 rounded-md border border-zinc-200 px-2 py-1 text-[11px] font-medium text-zinc-700 transition-colors hover:border-zinc-950 hover:text-zinc-950"
-                  >
-                    <Bot className="h-3 w-3" />
-                    <span>Ask AI</span>
-                  </button>
+                  {!project.isPrivateClient && (
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onAskAboutProject(project.id);
+                      }}
+                      title="Ask AI Agent about this project"
+                      className="inline-flex items-center gap-1 rounded-md border border-zinc-200 px-2 py-1 text-[11px] font-medium text-zinc-700 transition-colors hover:border-zinc-950 hover:text-zinc-950"
+                    >
+                      <Bot className="h-3 w-3" />
+                      <span>Ask AI</span>
+                    </button>
+                  )}
                   {project.githubUrl && (
                     <a
                       href={project.githubUrl}
