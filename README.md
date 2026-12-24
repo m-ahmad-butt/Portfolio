@@ -1,4 +1,4 @@
-# Muhammad Ahmad Butt: Engineering Portfolio
+﻿# Muhammad Ahmad Butt: Engineering Portfolio
 
 A formal monochrome (**Black / Gray / White**) engineering portfolio built with **React 19**, **Vite**, **Tailwind CSS v4**, **BoardUI components**, **Modal (FastAPI, Groq, and vLLM QLoRA)**, and **Cloudflare Pages / Workers** using a clean **MVC architecture**.
 
@@ -21,33 +21,33 @@ A formal monochrome (**Black / Gray / White**) engineering portfolio built with 
 ### Client Work
 | Project | Scope | Preview |
 |---|---|---|
-| **Municipal Lien Search App** | Complete Full Stack Build ($350) | ![Municipal Lien](./public/demos/municipal.png) |
-| **Park Planet** | Production Bugs & DevOps ($400) | ![Park Planet](./public/demos/park-planet.png) |
-| **Vytal Peptides** | Production Bugs & DevOps ($200) | ![Vytal Peptides](./public/demos/vytal-2.png) |
-| **Top Peak Bio** | Production Bugs & DevOps ($80) | ![Top Peak Bio](./public/demos/toppeak.png) |
+| **Municipal Lien Search App** | Complete Full Stack Build ($350) | ![Municipal Lien](./frontend/public/demos/municipal.png) |
+| **Park Planet** | Production Bugs & DevOps ($400) | ![Park Planet](./frontend/public/demos/park-planet.png) |
+| **Vytal Peptides** | Production Bugs & DevOps ($200) | ![Vytal Peptides](./frontend/public/demos/vytal-2.png) |
+| **Top Peak Bio** | Production Bugs & DevOps ($80) | ![Top Peak Bio](./frontend/public/demos/toppeak.png) |
 
 ### AI, Agentic & Flagship Engineering
 | Project | Stack | Preview |
 |---|---|---|
-| **JudgeX (FYP)** | TypeScript, Multi Agent AI, Browser Evidence | ![JudgeX](./public/demos/JUDGEX-1.png) |
-| **SWE Agents** | Python, LangGraph, FastAPI, ChromaDB, React | ![SWE Agents](./public/demos/potfolio-01.png) |
-| **UnCooked** | AWS 2 AZ, Terraform, Ansible, Docker, 12 Stage CI/CD | ![UnCooked](./public/demos/uncooked.png) |
-| **VETO: WP Spectra** | PHP, YARA, Docker Sandbox Security Scanner | ![VETO](./public/demos/vetoimage.png) |
-| **No Cap (TA Platform v1 & v2)** | TypeScript, Groq, Uplift AI, GitHub API | ![No Cap v1](./public/demos/nocap.jpeg) ![No Cap v2](./public/demos/nocap-v2.jpeg) |
-| **AI Wrapped** | Python, Prompt Analytics, JSON Recap | ![AI Wrapped](./public/demos/ai-wrapped.png) |
-| **Captain Co** | Qwen2.5 1.5B, QLoRA, Unsloth, FastAPI, Edge TTS | ![Captain Co](./public/demos/captain-co.png) |
-| **MBTI Co. (PersonaFlow)** | XLM RoBERTa, PyTorch, PEFT (82.8% Acc) | ![MBTI Co](./public/demos/mbti-co.png) |
-| **Awaz e Khidmat** | Qwen3 1.7B 4 bit GGUF, Android, OCR, Urdu NLP | ![Awaz e Khidmat](./public/demos/awaz-e-khidmat.png) |
+| **JudgeX (FYP)** | TypeScript, Multi Agent AI, Browser Evidence | ![JudgeX](./frontend/public/demos/JUDGEX-1.png) |
+| **SWE Agents** | Python, LangGraph, FastAPI, ChromaDB, React | ![SWE Agents](./frontend/public/demos/potfolio-01.png) |
+| **UnCooked** | AWS 2 AZ, Terraform, Ansible, Docker, 12 Stage CI/CD | ![UnCooked](./frontend/public/demos/uncooked.png) |
+| **VETO: WP Spectra** | PHP, YARA, Docker Sandbox Security Scanner | ![VETO](./frontend/public/demos/vetoimage.png) |
+| **No Cap (TA Platform v1 & v2)** | TypeScript, Groq, Uplift AI, GitHub API | ![No Cap v1](./frontend/public/demos/nocap.jpeg) ![No Cap v2](./frontend/public/demos/nocap-v2.jpeg) |
+| **AI Wrapped** | Python, Prompt Analytics, JSON Recap | ![AI Wrapped](./frontend/public/demos/ai-wrapped.png) |
+| **Captain Co** | Qwen2.5 1.5B, QLoRA, Unsloth, FastAPI, Edge TTS | ![Captain Co](./frontend/public/demos/captain-co.png) |
+| **MBTI Co. (PersonaFlow)** | XLM RoBERTa, PyTorch, PEFT (82.8% Acc) | ![MBTI Co](./frontend/public/demos/mbti-co.png) |
+| **Awaz e Khidmat** | Qwen3 1.7B 4 bit GGUF, Android, OCR, Urdu NLP | ![Awaz e Khidmat](./frontend/public/demos/awaz-e-khidmat.png) |
 
 ### Semester & Systems Projects
 | Project | Stack | Preview |
 |---|---|---|
-| **FAST Car Pooling** | Microservices, Kafka, Eureka, Docker, AWS | ![Car Pooling](./public/demos/car-pooling.png) |
-| **Apex Career Assistant** | Ollama, Microservices, Kafka, Selenium | ![Apex](./public/demos/apex.png) |
-| **Quizify** | Spring Boot, Java, React, GoF Patterns | ![Quizify](./public/demos/quizify.jpg) |
-| **LogiSim** | Java Swing, Maven, JUnit | ![LogiSim](./public/demos/logisim.png) |
-| **Codigram** | JavaFX, Maven, Gemini API | ![Codigram](./public/demos/codigram.png) |
-| **COAL Ping Pong** | 8088 x86 Assembly, Text Mode Display | ![COAL Ping Pong](./public/demos/ping-pong.gif) |
+| **FAST Car Pooling** | Microservices, Kafka, Eureka, Docker, AWS | ![Car Pooling](./frontend/public/demos/car-pooling.png) |
+| **Apex Career Assistant** | Ollama, Microservices, Kafka, Selenium | ![Apex](./frontend/public/demos/apex.png) |
+| **Quizify** | Spring Boot, Java, React, GoF Patterns | ![Quizify](./frontend/public/demos/quizify.jpg) |
+| **LogiSim** | Java Swing, Maven, JUnit | ![LogiSim](./frontend/public/demos/logisim.png) |
+| **Codigram** | JavaFX, Maven, Gemini API | ![Codigram](./frontend/public/demos/codigram.png) |
+| **COAL Ping Pong** | 8088 x86 Assembly, Text Mode Display | ![COAL Ping Pong](./frontend/public/demos/ping-pong.gif) |
 
 ## Local Development
 
