@@ -35,6 +35,18 @@ function buildLocalFallback(question, scopeId, modelId) {
   return `[Local Preview · ${modelLabel}]\n\n**${PROFILE.name}**: ${PROFILE.title} (${PROFILE.subtitle}).\n${PROFILE.intro}\n\n**Core Skills:** ${SKILLS.map((s) => `${s.group}: ${s.items.slice(0, 5).join(', ')}`).join(' | ')}\n\nConfigure \`VITE_AGENT_API_URL\` to connect to the live Modal + Cloudflare Worker backend.`;
 }
 
+function createWelcomeMessage(scopeId, modelId) {
+  const project = scopeId === 'about' ? null : PROJECTS.find((p) => p.id === scopeId);
+  return {
+    id: `welcome-${scopeId}-${Date.now()}`,
+    role: 'assistant',
+    model: modelId,
+    content: project
+      ? `Scoped to **${project.title}** (${project.roleType}). Ask about its architecture, implementation, or outcomes.`
+      : 'Ask anything about Muhammad Ahmad Butt’s engineering experience, US$1,500+ freelance delivery, or select any project from the left sidebar for a scoped technical deep-dive. Client source code and environment secrets are strictly isolated.',
+  };
+}
+
 export function useAgentController() {
   const [selectedModel, setSelectedModel] = useState(AGENT_MODELS[0].id);
   const [selectedScope, setSelectedScope] = useState('about');
@@ -42,20 +54,33 @@ export function useAgentController() {
   const [isLoading, setIsLoading] = useState(false);
   const [rateLimitRemaining, setRateLimitRemaining] = useState(null);
   const inFlightRef = useRef(false);
-  const [messages, setMessages] = useState([
-    {
-      id: 'welcome',
-      role: 'assistant',
-      model: AGENT_MODELS[0].id,
-      content:
-        'Ask anything about Muhammad Ahmad Butt’s engineering experience, US$1,500+ freelance delivery, or select any project from the left sidebar for a scoped technical deep-dive. Client source code and environment secrets are strictly isolated.',
-    },
-  ]);
+  const [threads, setThreads] = useState(() => ({
+    about: [createWelcomeMessage('about', AGENT_MODELS[0].id)],
+  }));
+
+  const messages = threads[selectedScope] || [createWelcomeMessage(selectedScope, selectedModel)];
+
+  const selectScope = (scopeId) => {
+    setSelectedScope(scopeId);
+    setThreads((prev) => {
+      if (prev[scopeId]) return prev;
+      return { ...prev, [scopeId]: [createWelcomeMessage(scopeId, selectedModel)] };
+    });
+  };
+
+  const appendMessage = (scopeId, msg) => {
+    setThreads((prev) => {
+      const existing = prev[scopeId] || [createWelcomeMessage(scopeId, selectedModel)];
+      return { ...prev, [scopeId]: [...existing, msg] };
+    });
+  };
 
   const sendMessage = async (customText) => {
     const text = (customText ?? input).trim();
     if (!text || isLoading || inFlightRef.current) return;
 
+    const scopeAtSend = selectedScope;
+    const historySnapshot = threads[scopeAtSend] || [];
     inFlightRef.current = true;
     const userMsg = {
       id: `u-${Date.now()}`,
@@ -63,7 +88,7 @@ export function useAgentController() {
       content: text,
     };
 
-    setMessages((prev) => [...prev, userMsg]);
+    appendMessage(scopeAtSend, userMsg);
     if (!customText) setInput('');
     setIsLoading(true);
 
@@ -72,11 +97,13 @@ export function useAgentController() {
 
     try {
       if (!API_URL) {
-        const reply = buildLocalFallback(text, selectedScope, selectedModel);
-        setMessages((prev) => [
-          ...prev,
-          { id: `a-${Date.now()}`, role: 'assistant', model: selectedModel, content: reply },
-        ]);
+        const reply = buildLocalFallback(text, scopeAtSend, selectedModel);
+        appendMessage(scopeAtSend, {
+          id: `a-${Date.now()}`,
+          role: 'assistant',
+          model: selectedModel,
+          content: reply,
+        });
         return;
       }
 
@@ -87,8 +114,8 @@ export function useAgentController() {
         body: JSON.stringify({
           message: text,
           model: selectedModel,
-          project_id: selectedScope === 'about' ? null : selectedScope,
-          history: messages.slice(-6).map((m) => ({ role: m.role, content: m.content })),
+          project_id: scopeAtSend === 'about' ? null : scopeAtSend,
+          history: historySnapshot.slice(-6).map((m) => ({ role: m.role, content: m.content })),
         }),
       });
 
@@ -101,25 +128,19 @@ export function useAgentController() {
       }
 
       const data = await response.json();
-      setMessages((prev) => [
-        ...prev,
-        {
-          id: `a-${Date.now()}`,
-          role: 'assistant',
-          model: data.model || selectedModel,
-          content: data.reply,
-        },
-      ]);
+      appendMessage(scopeAtSend, {
+        id: `a-${Date.now()}`,
+        role: 'assistant',
+        model: data.model || selectedModel,
+        content: data.reply,
+      });
     } catch (err) {
-      setMessages((prev) => [
-        ...prev,
-        {
-          id: `e-${Date.now()}`,
-          role: 'assistant',
-          model: selectedModel,
-          content: `Unable to reach live agent (${err.message}). Showing local summary instead:\n\n${buildLocalFallback(text, selectedScope, selectedModel)}`,
-        },
-      ]);
+      appendMessage(scopeAtSend, {
+        id: `e-${Date.now()}`,
+        role: 'assistant',
+        model: selectedModel,
+        content: `Unable to reach live agent (${err.message}). Showing local summary instead:\n\n${buildLocalFallback(text, scopeAtSend, selectedModel)}`,
+      });
     } finally {
       clearTimeout(timer);
       inFlightRef.current = false;
@@ -128,17 +149,10 @@ export function useAgentController() {
   };
 
   const resetChat = () => {
-    setMessages([
-      {
-        id: 'welcome',
-        role: 'assistant',
-        model: selectedModel,
-        content:
-          selectedScope === 'about'
-            ? 'Context reset to General Profile. Ask about Ahmad’s experience, skills, or KPIs.'
-            : `Context scoped to **${PROJECTS.find((p) => p.id === selectedScope)?.title || selectedScope}**. Ask about its architecture, stack, or outcomes.`,
-      },
-    ]);
+    setThreads((prev) => ({
+      ...prev,
+      [selectedScope]: [createWelcomeMessage(selectedScope, selectedModel)],
+    }));
   };
 
   return {
@@ -146,7 +160,7 @@ export function useAgentController() {
     selectedModel,
     setSelectedModel,
     selectedScope,
-    setSelectedScope,
+    setSelectedScope: selectScope,
     input,
     setInput,
     isLoading,
