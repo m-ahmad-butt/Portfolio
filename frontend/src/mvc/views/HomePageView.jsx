@@ -54,7 +54,7 @@ export function HomePageView({ onNavigate }) {
       </div>
 
       <div className="my-auto py-4">
-        <div className="group relative flex justify-center">
+        <div className="group relative z-20 flex justify-center">
           <button
             type="button"
             onClick={() => setSummaryOpen(true)}
@@ -62,7 +62,7 @@ export function HomePageView({ onNavigate }) {
               const rect = e.currentTarget.getBoundingClientRect();
               setCursorPos({
                 x: e.clientX - rect.left,
-                y: e.clientY - rect.top,
+                y: Math.min(e.clientY - rect.top, rect.height - 8),
                 visible: true,
               });
             }}
@@ -75,7 +75,7 @@ export function HomePageView({ onNavigate }) {
             {cursorPos.visible && (
               <span
                 style={{ left: `${cursorPos.x}px`, top: `${cursorPos.y}px` }}
-                className="pointer-events-none absolute -translate-x-1/2 -translate-y-full -mt-3 rounded-full bg-zinc-950 px-4 py-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-lg"
+                className="pointer-events-none absolute z-30 -translate-x-1/2 -translate-y-full -mt-3 rounded-full bg-zinc-950 px-4 py-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-lg"
               >
                 Click me
               </span>
@@ -88,10 +88,9 @@ export function HomePageView({ onNavigate }) {
               key={item.id}
               type="button"
               onClick={() => onNavigate(item.id)}
-              className="group inline-flex items-center gap-2 rounded-full border-2 border-zinc-950 bg-white px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-950 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-zinc-950 hover:text-white hover:shadow-md sm:text-sm"
+              className="rounded-full border-2 border-zinc-950 bg-white px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-950 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-zinc-950 hover:text-white hover:shadow-md sm:text-sm"
             >
-              <span>{item.label}</span>
-              <ArrowRight className="h-3.5 w-3.5 text-zinc-400 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-white" />
+              {item.label}
             </button>
           ))}
         </div>
