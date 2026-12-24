@@ -93,7 +93,7 @@ export function useAgentController() {
     setIsLoading(true);
 
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 90000);
+    const timer = setTimeout(() => controller.abort(), 240000);
 
     try {
       if (!API_URL) {
