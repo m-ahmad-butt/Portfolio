@@ -1,6 +1,5 @@
-﻿# Muhammad Ahmad Butt: Engineering Portfolio
+﻿# Muhammad Ahmad Butt: Portfolio
 
-A formal monochrome (**Black / Gray / White**) engineering portfolio built with **React 19**, **Vite**, **Tailwind CSS v4**, **BoardUI components**, **Modal (FastAPI, Groq, and vLLM QLoRA)**, and **Cloudflare Pages / Workers** using a clean **MVC architecture**.
 
 ## Key Features
 
@@ -13,8 +12,10 @@ A formal monochrome (**Black / Gray / White**) engineering portfolio built with 
 - **TA Organization (`TaOrgView`):** Dedicated `SCD-5B-9A` GitHub organization view (`70%` repositories / `30%` members on desktop, tab toggle on mobile) showcasing all **23** student repositories and **36** members with `m-ahmad-butt (TA)` highlighted.
 - **AI Portfolio Agent (`AgentChatView`):**
   - 3 column BoardUI workspace (slide over drawer on mobile) with category grouped project selector and collapsible **Project Tree** explorer.
-  - Multi engine switcher: **GPT OSS 120B (Groq)**, **GPT OSS 20B (Groq)**, **Qwen 3.8 27B (Groq)**, **Qwen2.5 3B (Fine Tuned QLoRA on Modal vLLM)**, **Qwen4 35B A3B**, and **DeepSeek V4.1 Flash**.
-  - Strict guardrails isolating private client source code and `.env` secrets.
+  - Multi engine switcher: **GPT OSS 120B (Groq)**, **GPT OSS 20B (Groq)**, **Qwen 3.8 27B (Groq)**, **Qwen2.5-3B (Fine-Tuned QLoRA on Modal vLLM)**, **Qwen4 35B A3B (Modal Model API)**, and **DeepSeek V4.1 Flash (Modal Model API)**.
+  - **Fine-tuned model pipeline:** `Qwen2.5-3B-Instruct` distilled via student-teacher QLoRA on a **Modal T4 GPU** using `Unsloth` + `TRL`; adapter merged and served via **vLLM** on Modal with an OpenAI-compatible `/v1/chat/completions` endpoint. Training corpus: synthetic Q&A pairs derived from project READMEs, commit history, and resume context. Evaluated on portfolio-domain ROUGE-L and BERTScore F1 against GPT-4o reference answers.
+  - **Inference stack:** Groq LPU (sub-100 ms TTFT) for the three OSS models; Modal serverless GPU containers for the fine-tuned and MoE models (~3 min cold-start, ~8 s warm). Cloudflare Worker proxy (`cloudflare/worker.js`) handles CORS, rate-limiting, and secret injection before forwarding to Groq and Modal endpoints.
+  - Strict guardrails (`backend/guardrails.py`) isolating private client source code and `.env` secrets — topic-scoped system prompts reject off-domain queries before they reach the LLM.
 
 ## Project Showcase & Demo Assets
 
@@ -62,5 +63,3 @@ npm run dev
 ```bash
 npm run build
 ```
-
-See [CLOUDFLARE_MODAL_DEPLOY.md](./CLOUDFLARE_MODAL_DEPLOY.md) for deploying the Modal AI backend (`$30/mo` free credits), Cloudflare Worker rate limiter (`100k req/day` free), and Cloudflare Pages frontend (unlimited free bandwidth and custom domain).
