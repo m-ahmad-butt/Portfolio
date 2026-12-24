@@ -1,5 +1,6 @@
 const WINDOW_SECONDS = 60;
 const MAX_REQUESTS_PER_WINDOW = 15;
+const CONTRIB_TTL_SECONDS = 21600;
 
 function corsHeaders(origin) {
   return {
@@ -8,6 +9,81 @@ function corsHeaders(origin) {
     'Access-Control-Allow-Headers': 'Content-Type',
     'Access-Control-Expose-Headers': 'X-RateLimit-Remaining',
   };
+}
+
+async function handleContributions(env, headers) {
+  const cache = caches.default;
+  const cacheKey = new Request('https://contributions-cache.internal/m-ahmad-butt');
+  const cached = await cache.match(cacheKey);
+  if (cached) {
+    const body = await cached.text();
+    return new Response(body, {
+      status: 200,
+      headers: {
+        ...headers,
+        'Content-Type': 'application/json',
+        'Cache-Control': `public, max-age=${CONTRIB_TTL_SECONDS}`,
+        'X-Cache': 'HIT',
+      },
+    });
+  }
+
+  if (!env.GITHUB_TOKEN) {
+    return new Response(JSON.stringify({ detail: 'GITHUB_TOKEN not configured' }), {
+      status: 503,
+      headers: { ...headers, 'Content-Type': 'application/json' },
+    });
+  }
+
+  const ghResp = await fetch('https://api.github.com/graphql', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      'Content-Type': 'application/json',
+      'User-Agent': 'ahmad-portfolio-worker',
+    },
+    body: JSON.stringify({
+      query:
+        '{ user(login: "m-ahmad-butt") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { contributionCount date contributionLevel } } } } } }',
+    }),
+  });
+
+  if (!ghResp.ok) {
+    return new Response(JSON.stringify({ detail: 'GitHub API error' }), {
+      status: ghResp.status,
+      headers: { ...headers, 'Content-Type': 'application/json' },
+    });
+  }
+
+  const data = await ghResp.json();
+  const calendar = data?.data?.user?.contributionsCollection?.contributionCalendar;
+  if (!calendar) {
+    return new Response(JSON.stringify({ detail: 'Invalid GitHub response' }), {
+      status: 502,
+      headers: { ...headers, 'Content-Type': 'application/json' },
+    });
+  }
+
+  const payload = JSON.stringify(calendar);
+  await cache.put(
+    cacheKey,
+    new Response(payload, {
+      headers: {
+        'Content-Type': 'application/json',
+        'Cache-Control': `public, max-age=${CONTRIB_TTL_SECONDS}`,
+      },
+    })
+  );
+
+  return new Response(payload, {
+    status: 200,
+    headers: {
+      ...headers,
+      'Content-Type': 'application/json',
+      'Cache-Control': `public, max-age=${CONTRIB_TTL_SECONDS}`,
+      'X-Cache': 'MISS',
+    },
+  });
 }
 
 export default {
@@ -20,6 +96,11 @@ export default {
     }
 
     const url = new URL(request.url);
+
+    if (url.pathname === '/contributions' && request.method === 'GET') {
+      return handleContributions(env, headers);
+    }
+
     if (url.pathname !== '/chat' || request.method !== 'POST') {
       return new Response(JSON.stringify({ detail: 'Not found' }), {
         status: 404,

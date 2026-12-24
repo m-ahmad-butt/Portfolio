@@ -1,6 +1,10 @@
-﻿import { useMemo, useState } from 'react';
+﻿import { useEffect, useMemo, useState } from 'react';
 import { ArrowUpRight, GitCommitHorizontal } from 'lucide-react';
-import calendarData from '@context/githubContributions.json';
+import initialCalendarData from '@context/githubContributions.json';
+
+const API_URL = import.meta.env.VITE_AGENT_API_URL || '';
+const CACHE_KEY = 'gh_contrib_cache_v1';
+const CACHE_TTL_MS = 3600 * 1000;
 
 const LEVEL_STYLES = {
   NONE: 'bg-zinc-100 border-zinc-200/70',
@@ -12,6 +16,43 @@ const LEVEL_STYLES = {
 
 export function ContributionGraphView() {
   const [hoveredDay, setHoveredDay] = useState(null);
+  const [calendarData, setCalendarData] = useState(initialCalendarData);
+
+  useEffect(() => {
+    if (!API_URL) return;
+    try {
+      const saved = localStorage.getItem(CACHE_KEY);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (parsed?.ts && Date.now() - parsed.ts < CACHE_TTL_MS && parsed?.data?.weeks) {
+          setCalendarData(parsed.data);
+          return;
+        }
+      }
+    } catch {
+      // ignore storage errors
+    }
+
+    let cancelled = false;
+    fetch(`${API_URL.replace(/\/$/, '')}/contributions`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!cancelled && data?.weeks) {
+          setCalendarData(data);
+          try {
+            localStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), data }));
+          } catch {
+            // ignore storage errors
+          }
+        }
+      })
+      .catch(() => {});
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
   const weeks = calendarData?.weeks || [];
   const total = calendarData?.totalContributions || 0;
 
