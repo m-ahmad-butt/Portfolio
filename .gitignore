@@ -23,3 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 .env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+__pycache__/
+*.pyc

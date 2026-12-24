@@ -1,7 +1,23 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
 
-// https://vite.dev/config/
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
 export default defineConfig({
-  plugins: [react()],
-})
+  root: path.resolve(__dirname, 'frontend'),
+  envDir: __dirname,
+  publicDir: path.resolve(__dirname, 'frontend/public'),
+  plugins: [react(), tailwindcss()],
+  resolve: {
+    alias: {
+      '@context': path.resolve(__dirname, 'context'),
+    },
+  },
+  build: {
+    outDir: path.resolve(__dirname, 'dist'),
+    emptyOutDir: true,
+  },
+});
