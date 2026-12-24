@@ -521,7 +521,9 @@ export function AgentChatView({
                 >
                   {msg.role === 'assistant' && msg.model && (
                     <p className="mb-1 font-mono text-[10px] uppercase tracking-wider text-zinc-400">
-                      {models.find((m) => m.id === msg.model)?.name || msg.model}
+                      {msg.model === 'instant-cache'
+                        ? 'Instant Reply · Zero AI Latency'
+                        : models.find((m) => m.id === msg.model)?.name || msg.model}
                     </p>
                   )}
                   {msg.role === 'assistant' ? (

@@ -1,5 +1,5 @@
 ﻿import { useRef, useState } from 'react';
-import { AGENT_MODELS } from '../models/agentModel';
+import { AGENT_MODELS, SUGGESTED_PROMPTS } from '../models/agentModel';
 import { PROJECTS } from '../models/projectsModel';
 import { PROFILE, EXPERIENCE, RESEARCH, SKILLS, CLIENT_REVENUE_BREAKDOWN } from '../models/portfolioModel';
 
@@ -33,6 +33,43 @@ function buildLocalFallback(question, scopeId, modelId) {
   }
 
   return `[Local Preview · ${modelLabel}]\n\n**${PROFILE.name}**: ${PROFILE.title} (${PROFILE.subtitle}).\n${PROFILE.intro}\n\n**Core Skills:** ${SKILLS.map((s) => `${s.group}: ${s.items.slice(0, 5).join(', ')}`).join(' | ')}\n\nConfigure \`VITE_AGENT_API_URL\` to connect to the live Modal + Cloudflare Worker backend.`;
+}
+
+function buildInstantReply(question, scopeId) {
+  const q = question.trim();
+  const isSuggested =
+    SUGGESTED_PROMPTS.about.includes(q) || SUGGESTED_PROMPTS.project.includes(q);
+  if (!isSuggested) return null;
+
+  if (scopeId !== 'about') {
+    const project = PROJECTS.find((p) => p.id === scopeId);
+    if (!project) return null;
+
+    if (q === SUGGESTED_PROMPTS.project[0]) {
+      return `**${project.title} — System Architecture**\n\n- **Pipeline:** ${project.architecture}\n- **Core Stack:** ${project.tags.join(', ')}\n- **Summary:** ${project.summary}`;
+    }
+    if (q === SUGGESTED_PROMPTS.project[1]) {
+      return `**${project.title} — Engineering Contribution (${project.roleType})**\n\n${project.summary}\n\n**Stack Used:** ${project.tags.join(', ')}`;
+    }
+    return `**${project.title} — Key Outcomes & Metrics**\n\n${project.highlights.map((h) => `- ${h}`).join('\n')}`;
+  }
+
+  if (q === SUGGESTED_PROMPTS.about[0]) {
+    return `**DevOps & AWS Production Experience**\n\n- **UnCooked (AWS 2-AZ):** Deployed exam-scheduling microservices across 2 AWS Availability Zones using **Terraform**, **Ansible**, **Docker**, and a 12-stage **GitHub Actions** DevSecOps CI/CD pipeline with automated rollback.\n- **No Cap (AWS EC2):** Hosted live coursework evaluation platform on AWS EC2 with Docker, Caddy, and PostgreSQL.\n- **Observability & Cloud:** Experienced with **Grafana**, **Prometheus**, **Jaeger**, **Kubernetes**, **Argo CD**, **Cloudflare**, **Cloudways**, and **Hostinger**.`;
+  }
+
+  if (q === SUGGESTED_PROMPTS.about[1]) {
+    const list = CLIENT_REVENUE_BREAKDOWN.map(
+      (c) => `- **${c.client}:** US$${c.amount} (${c.scope})`
+    ).join('\n');
+    return `**US$1,500+ Freelance Delivery Breakdown**\n\n${list}\n\nNote: Client source repositories are private under NDA.`;
+  }
+
+  if (q === SUGGESTED_PROMPTS.about[2]) {
+    return `**Teaching Assistant — FAST NUCES Lahore (SCD-5B-9A)**\n\n${EXPERIENCE[0].points.map((p) => `- ${p}`).join('\n')}\n\n- **Live Server Telemetry:** 40 students, 23 repos, 1,718 commits, 70 AI agent runs, 784 automated findings.`;
+  }
+
+  return `**Production Readiness: Terraform, Docker & Next.js**\n\n- **Terraform & IaC:** Built multi-AZ AWS VPCs, subnets, and ALB infrastructure in **UnCooked**.\n- **Docker & Containers:** Containerized microservices across **UnCooked**, **VETO** (isolated security sandbox), and **No Cap** (Docker Compose + Caddy).\n- **Next.js & Full Stack:** Delivered end-to-end Next.js/React/Express production platforms including **Municipal Lien Search App** ($350) and **No Cap**.`;
 }
 
 function createWelcomeMessage(scopeId, modelId) {
@@ -90,6 +127,19 @@ export function useAgentController() {
 
     appendMessage(scopeAtSend, userMsg);
     if (!customText) setInput('');
+
+    const instantReply = buildInstantReply(text, scopeAtSend);
+    if (instantReply) {
+      inFlightRef.current = false;
+      appendMessage(scopeAtSend, {
+        id: `a-${Date.now()}`,
+        role: 'assistant',
+        model: 'instant-cache',
+        content: instantReply,
+      });
+      return;
+    }
+
     setIsLoading(true);
 
     const controller = new AbortController();
