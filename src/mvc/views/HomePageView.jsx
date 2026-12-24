@@ -134,7 +134,7 @@ export function HomePageView({ onNavigate }) {
       </div>
 
       <div
-        className={`dark-scroll fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-zinc-950 px-6 py-8 text-white transition-transform duration-300 ease-out sm:px-10 sm:py-10 ${
+        className={`no-scrollbar fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-zinc-950 px-6 py-8 text-white transition-transform duration-300 ease-out sm:px-10 sm:py-10 ${
           summaryOpen ? 'translate-x-0' : 'pointer-events-none translate-x-full'
         }`}
       >

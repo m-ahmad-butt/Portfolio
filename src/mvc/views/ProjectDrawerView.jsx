@@ -1,8 +1,18 @@
+import { useEffect } from 'react';
 import { ArrowUpRight, Bot, CheckCircle2, Cpu, FileText, Layers, Lock, Target, Users, X } from 'lucide-react';
 import projectContributors from '../../data/projectContributors.json';
 
 export function ProjectDrawerView({ project, onClose, onAskAboutProject }) {
   const isOpen = Boolean(project);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [isOpen]);
   const contributors = project ? projectContributors[project.id] || [] : [];
 
   const images = project
@@ -26,7 +36,7 @@ export function ProjectDrawerView({ project, onClose, onAskAboutProject }) {
 
   return (
     <div
-      className={`dark-scroll fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-zinc-950 px-6 py-8 text-white transition-transform duration-300 ease-out sm:px-10 sm:py-10 ${
+      className={`no-scrollbar fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-zinc-950 px-6 py-8 text-white transition-transform duration-300 ease-out sm:px-10 sm:py-10 ${
         isOpen ? 'translate-x-0' : 'pointer-events-none translate-x-full'
       }`}
     >
