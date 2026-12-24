@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ArrowLeft, Bot, ChevronDown, ChevronRight, FileCode2, Folder, FolderOpen, Lock, Menu, Plus, RotateCcw, Search, Send, X } from 'lucide-react';
+import { ArrowLeft, ChevronDown, ChevronRight, FileCode2, Folder, FolderOpen, Lock, Menu, Plus, RotateCcw, Search, Send, X } from 'lucide-react';
 import { SUGGESTED_PROMPTS } from '../models/agentModel';
 import { PROJECTS } from '../models/projectsModel';
 import projectTrees from '../../data/projectTrees.json';
@@ -644,16 +644,6 @@ export function AgentChatView({
                 ))
               )}
             </div>
-          </div>
-
-          <div className="shrink-0 rounded-xl border border-zinc-200 bg-white p-3 text-[11px] text-zinc-600">
-            <div className="flex items-center gap-1.5 font-semibold text-zinc-900">
-              <Bot className="h-3.5 w-3.5 text-zinc-950" />
-              <span>Guardrails Active</span>
-            </div>
-            <p className="mt-1 text-[10px] text-zinc-500">
-              NDA client source &amp; env secrets are never exposed or used in QLoRA training.
-            </p>
           </div>
         </aside>
       </div>
