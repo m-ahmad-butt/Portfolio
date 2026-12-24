@@ -111,6 +111,63 @@ function TreeNode({ node, depth, expanded, toggleFolder }) {
   );
 }
 
+function renderInlineMarkdown(text) {
+  const tokens = text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g);
+  return tokens.map((tok, i) => {
+    if (tok.startsWith('**') && tok.endsWith('**')) {
+      return (
+        <strong key={i} className="font-semibold text-zinc-950">
+          {tok.slice(2, -2)}
+        </strong>
+      );
+    }
+    if (tok.startsWith('`') && tok.endsWith('`')) {
+      return (
+        <code key={i} className="rounded bg-zinc-200/70 px-1 py-0.5 font-mono text-[11px] text-zinc-900">
+          {tok.slice(1, -1)}
+        </code>
+      );
+    }
+    return tok;
+  });
+}
+
+function FormattedMessage({ content }) {
+  const lines = (content || '').replace(/<br\s*\/?>/gi, '\n').split('\n');
+  return (
+    <div className="space-y-1.5">
+      {lines.map((line, idx) => {
+        const trimmed = line.trim();
+        if (!trimmed) return <div key={idx} className="h-1" />;
+        if (/^\|[-\s|:]+\|$/.test(trimmed)) return null;
+        if (trimmed.startsWith('### ')) {
+          return (
+            <p key={idx} className="pt-1 text-xs font-bold text-zinc-950">
+              {renderInlineMarkdown(trimmed.slice(4))}
+            </p>
+          );
+        }
+        if (trimmed.startsWith('## ')) {
+          return (
+            <p key={idx} className="pt-1.5 text-[13px] font-bold text-zinc-950">
+              {renderInlineMarkdown(trimmed.slice(3))}
+            </p>
+          );
+        }
+        if (trimmed.startsWith('- ') || trimmed.startsWith('• ') || trimmed.startsWith('* ')) {
+          return (
+            <div key={idx} className="flex items-start gap-2 pl-1">
+              <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-zinc-500" />
+              <span>{renderInlineMarkdown(trimmed.slice(2))}</span>
+            </div>
+          );
+        }
+        return <p key={idx}>{renderInlineMarkdown(trimmed)}</p>;
+      })}
+    </div>
+  );
+}
+
 function AgentAvatar({ color = '#09090b', size = 28 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 36 36" className="shrink-0">
@@ -404,7 +461,11 @@ export function AgentChatView({
                       {models.find((m) => m.id === msg.model)?.name || msg.model}
                     </p>
                   )}
-                  {msg.content}
+                  {msg.role === 'assistant' ? (
+                    <FormattedMessage content={msg.content} />
+                  ) : (
+                    msg.content
+                  )}
                 </div>
               </div>
             ))}

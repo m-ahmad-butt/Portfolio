@@ -86,7 +86,7 @@ class StudentVLLM:
     def generate(self, messages: list[dict[str, str]]) -> str:
         from vllm import SamplingParams
 
-        params = SamplingParams(temperature=0.3, max_tokens=512, top_p=0.9)
+        params = SamplingParams(temperature=0.3, max_tokens=1024, top_p=0.9)
         outputs = self.llm.chat(
             messages=messages,
             sampling_params=params,
@@ -138,7 +138,7 @@ def chat(req: ChatRequest, x_worker_secret: str | None = Header(default=None)):
             model=GROQ_MODEL_MAP[req.model],
             messages=messages,
             temperature=0.3,
-            max_tokens=700,
+            max_tokens=1500,
         )
         raw_reply = resp.choices[0].message.content or ""
         return {"reply": redact_secrets(raw_reply), "model": req.model}
@@ -159,7 +159,7 @@ def chat(req: ChatRequest, x_worker_secret: str | None = Header(default=None)):
         model=target_model,
         messages=messages,
         temperature=0.3,
-        max_tokens=600,
+        max_tokens=1500,
     )
     raw_reply = resp.choices[0].message.content or ""
     return {"reply": redact_secrets(raw_reply), "model": req.model}
