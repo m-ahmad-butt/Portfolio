@@ -54,7 +54,7 @@ export function HomePageView({ onNavigate }) {
       </div>
 
       <div className="my-auto py-4">
-        <div className="group relative z-20 flex justify-center">
+        <div className="group relative z-10 flex justify-center">
           <button
             type="button"
             onClick={() => setSummaryOpen(true)}
@@ -69,20 +69,23 @@ export function HomePageView({ onNavigate }) {
             onMouseLeave={() => setCursorPos((prev) => ({ ...prev, visible: false }))}
             className="relative cursor-pointer focus:outline-none"
           >
-            <h1 className="select-none text-center font-extrabold uppercase leading-[0.8] tracking-[-0.06em] text-zinc-950 transition-opacity group-hover:opacity-85 text-[22vw] sm:text-[21vw]">
+            <h1 className="select-none text-center font-extrabold uppercase leading-[0.82] tracking-[-0.06em] text-zinc-950 transition-opacity group-hover:opacity-85 text-[22vw] sm:text-[21vw]">
               AHMAD.
             </h1>
             {cursorPos.visible && (
               <span
                 style={{ left: `${cursorPos.x}px`, top: `${cursorPos.y}px` }}
-                className="pointer-events-none absolute z-30 -translate-x-1/2 -translate-y-full -mt-3 rounded-full bg-zinc-950 px-4 py-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-lg"
+                className="pointer-events-none absolute z-20 -translate-x-1/2 -translate-y-full -mt-3 rounded-full bg-zinc-950 px-4 py-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-lg"
               >
                 Click me
               </span>
             )}
           </button>
         </div>
-        <div className="relative z-10 mt-8 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+        <div
+          onMouseEnter={() => setCursorPos((prev) => ({ ...prev, visible: false }))}
+          className="relative z-30 mt-10 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3"
+        >
           {MENU_LINKS.map((item) => (
             <button
               key={item.id}
