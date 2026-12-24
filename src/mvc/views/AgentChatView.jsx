@@ -133,13 +133,71 @@ function renderInlineMarkdown(text) {
 }
 
 function FormattedMessage({ content }) {
-  const lines = (content || '').replace(/<br\s*\/?>/gi, '\n').split('\n');
+  const rawLines = (content || '').replace(/<br\s*\/?>/gi, '\n').split('\n');
+  const blocks = [];
+  let i = 0;
+
+  while (i < rawLines.length) {
+    const line = rawLines[i].trim();
+    if (line.startsWith('|') && line.endsWith('|')) {
+      const tableLines = [];
+      while (i < rawLines.length && rawLines[i].trim().startsWith('|') && rawLines[i].trim().endsWith('|')) {
+        tableLines.push(rawLines[i].trim());
+        i++;
+      }
+      const rows = tableLines
+        .filter((l) => !/^\|[\s\-:|]+\|$/.test(l))
+        .map((l) =>
+          l
+            .slice(1, -1)
+            .split('|')
+            .map((cell) => cell.trim())
+        );
+      if (rows.length > 0) {
+        blocks.push({ type: 'table', rows });
+      }
+      continue;
+    }
+    blocks.push({ type: 'line', text: line });
+    i++;
+  }
+
   return (
     <div className="space-y-1.5">
-      {lines.map((line, idx) => {
-        const trimmed = line.trim();
+      {blocks.map((block, idx) => {
+        if (block.type === 'table') {
+          const [header, ...body] = block.rows;
+          return (
+            <div key={idx} className="my-2 overflow-x-auto rounded-lg border border-zinc-200 bg-white">
+              <table className="w-full border-collapse text-left text-[11px]">
+                <thead className="border-b border-zinc-200 bg-zinc-100/80 text-zinc-950">
+                  <tr>
+                    {header.map((cell, ci) => (
+                      <th key={ci} className="px-2.5 py-1.5 font-semibold">
+                        {renderInlineMarkdown(cell)}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-zinc-100">
+                  {body.map((row, ri) => (
+                    <tr key={ri}>
+                      {row.map((cell, ci) => (
+                        <td key={ci} className="px-2.5 py-1.5 align-top text-zinc-700">
+                          {renderInlineMarkdown(cell)}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        }
+
+        const trimmed = block.text;
         if (!trimmed) return <div key={idx} className="h-1" />;
-        if (/^\|[-\s|:]+\|$/.test(trimmed)) return null;
+        if (/^[-*_]{3,}$/.test(trimmed)) return <hr key={idx} className="my-2 border-zinc-200" />;
         if (trimmed.startsWith('### ')) {
           return (
             <p key={idx} className="pt-1 text-xs font-bold text-zinc-950">
@@ -205,6 +263,11 @@ export function AgentChatView({
     'XR & Games': true,
   });
   const activeProject = selectedScope === 'about' ? null : PROJECTS.find((p) => p.id === selectedScope);
+  const activeModelObj = models.find((m) => m.id === selectedModel);
+  const isModalGpuModel =
+    selectedModel === 'ahmad-3b-qlora' ||
+    selectedModel === 'qwen4-35b-a3b' ||
+    selectedModel === 'deepseek-v4.1-flash';
   const activeIndex = selectedScope === 'about' ? 0 : PROJECTS.findIndex((p) => p.id === selectedScope) + 1;
   const activeColor = AVATAR_COLORS[Math.max(0, activeIndex) % AVATAR_COLORS.length];
   const prompts = selectedScope === 'about' ? SUGGESTED_PROMPTS.about : SUGGESTED_PROMPTS.project;
@@ -473,7 +536,9 @@ export function AgentChatView({
             {isLoading && (
               <div className="flex justify-start">
                 <div className="rounded-2xl border border-zinc-200 bg-zinc-50 px-4 py-2.5 font-mono text-xs text-zinc-500">
-                  Generating grounded response...
+                  {isModalGpuModel
+                    ? 'Warming Modal GPU container (~3 min avg on cold start)...'
+                    : 'Generating grounded response...'}
                 </div>
               </div>
             )}
@@ -547,6 +612,11 @@ export function AgentChatView({
                   </option>
                 ))}
               </select>
+              {isModalGpuModel && (
+                <p className="mt-2 rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1.5 text-[11px] leading-snug text-zinc-600">
+                  Note: {activeModelObj?.name} runs on Modal GPU container architecture and takes ~3 min on average on cold start. For instant replies, use Groq models.
+                </p>
+              )}
             </div>
           </div>
 
