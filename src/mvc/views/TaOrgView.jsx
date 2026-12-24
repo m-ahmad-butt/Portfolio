@@ -1,6 +1,45 @@
 import { useMemo, useState } from 'react';
-import { ArrowUpRight, Search, Users } from 'lucide-react';
+import { ArrowUpRight, Bot, GitCommitHorizontal, Search, ShieldCheck, Users } from 'lucide-react';
 import taOrgData from '../../data/taOrgData.json';
+
+const TA_KPIS = [
+  { label: 'Students Supervised', value: '36', detail: 'FAST NUCES Lahore · SCD-5B-9A' },
+  { label: 'Repositories Managed', value: '23', detail: '21 Private · 2 Public · Java/JavaFX' },
+  { label: 'Student Commits Tracked', value: '1,718', detail: 'Verified across all 23 org repos' },
+  { label: 'No Cap AI Agents', value: '5 Agents', detail: 'Deployed on AWS EC2 (Next.js + Python)' },
+];
+
+const TOP_REPOS_BY_COMMITS = [
+  { name: 'G01-Viscera', commits: 262 },
+  { name: 'G07-P', commits: 172 },
+  { name: 'G08-P', commits: 161 },
+  { name: 'G05-FleetOps', commits: 140 },
+  { name: 'Group10-Hackmate', commits: 119 },
+  { name: 'ParaLives', commits: 104 },
+  { name: 'block-burst-challenge', commits: 102 },
+  { name: 'G13-FYPMatch', commits: 101 },
+];
+
+const COURSE_WORKFLOW = [
+  {
+    step: '01 / GitHub Org Governance',
+    title: 'Centralized 36 Students & 23 Repos',
+    detail:
+      'Structured individual assignments and team semester projects under SCD-5B-9A, enforcing clean commit history, MVC separation, and Hibernate/JavaFX/Swing standards.',
+  },
+  {
+    step: '02 / No Cap Evaluation Pipeline',
+    title: '5 Automated AI Agents on AWS EC2',
+    detail:
+      'Built and deployed No Cap (Next.js + Python worker + Caddy/Docker) running Code Quality, Feature Crash, GitHub Contribution, Requirements, and Similarity detection agents.',
+  },
+  {
+    step: '03 / Labs, Banks & Voice Approvals',
+    title: 'Structured Assessments & Proposal Reviews',
+    detail:
+      'Managed hands-on evaluation banks (Java UI, Fix-Error debugging, Git error recovery, MCQs) and voice-based project proposal approvals using Groq and Uplift AI.',
+  },
+];
 
 export function TaOrgView() {
   const [repoQuery, setRepoQuery] = useState('');
@@ -8,6 +47,7 @@ export function TaOrgView() {
   const [mobileTab, setMobileTab] = useState('repos');
 
   const { org, members, repos } = taOrgData;
+  const maxCommits = TOP_REPOS_BY_COMMITS[0].commits;
 
   const filteredRepos = useMemo(() => {
     const q = repoQuery.trim().toLowerCase();
@@ -62,6 +102,80 @@ export function TaOrgView() {
           <span>View on GitHub</span>
           <ArrowUpRight className="h-3.5 w-3.5" />
         </a>
+      </div>
+
+      <div className="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {TA_KPIS.map((kpi) => (
+          <div key={kpi.label} className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs">
+            <span className="text-xs font-medium text-zinc-500">{kpi.label}</span>
+            <p className="mt-2 text-2xl font-bold tracking-tight text-zinc-950">{kpi.value}</p>
+            <p className="mt-1.5 text-xs text-zinc-500">{kpi.detail}</p>
+          </div>
+        ))}
+      </div>
+
+      <div className="mb-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
+        <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs lg:col-span-7">
+          <div className="mb-4 flex items-center gap-2">
+            <ShieldCheck className="h-4 w-4 text-zinc-950" />
+            <h2 className="text-sm font-bold text-zinc-950">
+              How I Managed the SCD Course (No Cap + GitHub Org)
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+            {COURSE_WORKFLOW.map((item) => (
+              <div key={item.step} className="rounded-xl border border-zinc-200 bg-zinc-50/60 p-4">
+                <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
+                  {item.step}
+                </p>
+                <h3 className="mt-1.5 text-xs font-bold text-zinc-950">{item.title}</h3>
+                <p className="mt-2 text-[11px] leading-relaxed text-zinc-600">{item.detail}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-zinc-100 pt-3 font-mono text-[11px] text-zinc-600">
+            <Bot className="h-3.5 w-3.5 text-zinc-950" />
+            <span>No Cap Agents:</span>
+            {['code_quality', 'feature_crash', 'github_agent', 'requirements', 'similarity'].map((ag) => (
+              <span key={ag} className="rounded border border-zinc-200 bg-zinc-50 px-2 py-0.5 text-[10px] text-zinc-800">
+                {ag}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xs lg:col-span-5">
+          <div className="mb-4 flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <GitCommitHorizontal className="h-4 w-4 text-zinc-950" />
+              <h2 className="text-sm font-bold text-zinc-950">Top Repos by Commits</h2>
+            </div>
+            <span className="font-mono text-[11px] text-zinc-500">1,718 total</span>
+          </div>
+
+          <div className="space-y-2.5">
+            {TOP_REPOS_BY_COMMITS.map((r) => {
+              const pct = Math.max(12, Math.round((r.commits / maxCommits) * 100));
+              return (
+                <div key={r.name}>
+                  <div className="flex items-center justify-between text-xs">
+                    <span className="truncate font-mono text-[11px] font-medium text-zinc-800">
+                      {r.name}
+                    </span>
+                    <span className="font-mono text-[11px] font-semibold text-zinc-950">
+                      {r.commits}
+                    </span>
+                  </div>
+                  <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-zinc-100">
+                    <div style={{ width: `${pct}%` }} className="h-full rounded-full bg-zinc-950" />
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
       </div>
 
       <div className="mb-4 flex gap-2 lg:hidden">
